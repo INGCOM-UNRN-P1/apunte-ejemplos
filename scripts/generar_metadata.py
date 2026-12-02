@@ -80,7 +80,7 @@ def parse_ejemplos_md() -> dict[str, dict[str, str]]:
 
     def flush() -> None:
         nonlocal current_files, buffer
-        desc = " ".join(line.strip() for line in buffer if line.strip()).strip()
+        desc = "\n".join(buffer).strip()
         if current_files and desc:
             for f in current_files:
                 if f not in info:
@@ -107,23 +107,43 @@ def parse_ejemplos_md() -> dict[str, dict[str, str]]:
     return info
 
 
+STATIC_DESCRIPTIONS = {
+    "11_memoria/ulimit": "Salida de ejemplo del comando `ulimit -a` mostrando los límites de recursos del proceso (tamaño de stack, memoria virtual, descriptores de archivo, etc.).",
+    "8_archivos/archivo": "Archivo de datos de texto de prueba utilizado por los ejemplos de lectura y escritura de archivos.",
+    "8_archivos/entrada": "Archivo de entrada de texto para probar lectura secuencial y manejo de flujos en `8_archivos`.",
+    "8_archivos/errores.txt": "Archivo de texto de ejemplo usado para demostrar mensajes y manejo de errores en operaciones con archivos.",
+    "8_archivos/lectura": "Archivo de prueba destinado a los ejemplos de lectura de archivos en C.",
+    "8_archivos/salida": "Archivo de salida generado como referencia para los ejemplos de escritura en disco.",
+    "5_compilacion/expandido.s": "Código ensamblador generado tras la expansión de macros/preprocesamiento para analizar la salida del compilador.",
+    "5_compilacion/hola.s": "Código ensamblador x86-64 generado por `gcc -S hola.c`.",
+    "5_compilacion/normal.s": "Código ensamblador generado sin optimizaciones (`-O0`) para comparar contra versiones optimizadas.",
+    "5_compilacion/optimiza.s": "Código ensamblador generado a partir de `optimiza.c` para observar la eliminación de código muerto.",
+    "5_compilacion/optimiza_base.s": "Salida en ensamblador de `optimiza.c` compilado sin flags de optimización (`-O0`).",
+    "5_compilacion/optimiza_optimo.s": "Salida en ensamblador de `optimiza.c` compilado con optimizaciones (`-O2` / `-O3`), donde el compilador elimina ramas inalcanzables.",
+    "5_compilacion/preproc.s": "Código ensamblador correspondiente al archivo preprocesado `preproc.c`.",
+    "5_compilacion/separado.s": "Código ensamblador generado al compilar `separado.c` de forma independiente antes del enlazado.",
+}
+
+
 def extract_leading_comment(text: str, lang: str) -> str:
     """Extrae el primer comentario descriptivo o @description."""
     m_meta = re.search(r"@description:\s*(.+)", text)
     if m_meta:
-        return m_meta.group(1).strip()
+        return re.sub(r"\s*\*/\s*$", "", m_meta.group(1)).strip()
 
     if lang in {"c", "c-header"}:
         # Bloque /* ... */ inicial
         m_block = re.match(r"^\s*/\*\*?(.*?)\*/", text, re.DOTALL)
         if m_block:
             lines = [
-                re.sub(r"^\s*\*\s?", "", ln).strip()
+                re.sub(r"^\s*\*\s?", "", ln).rstrip()
                 for ln in m_block.group(1).splitlines()
             ]
-            cleaned = " ".join(ln for ln in lines if ln and not ln.startswith("@"))
+            cleaned = "\n".join(
+                ln for ln in lines if not ln.strip().startswith("@")
+            ).strip()
             if cleaned:
-                return cleaned[:260]
+                return cleaned
         # Comentarios // iniciales
         lines = []
         for ln in text.splitlines()[:15]:
@@ -137,7 +157,7 @@ def extract_leading_comment(text: str, lang: str) -> str:
             else:
                 break
         if lines:
-            return " ".join(lines)[:260]
+            return " ".join(lines)
     elif lang in {"dibu", "makefile"}:
         lines = []
         for ln in text.splitlines()[:10]:
@@ -149,13 +169,23 @@ def extract_leading_comment(text: str, lang: str) -> str:
             else:
                 break
         if lines:
-            return " ".join(lines)[:260]
+            return " ".join(lines)
     elif lang == "plantuml":
         m_title = re.search(r"^\s*title\s+(.+)$", text, re.MULTILINE)
         if m_title:
             return f"Diagrama PlantUML: {m_title.group(1).strip()}"
 
     return ""
+
+
+def detect_description_diagram_engines(description: str) -> list[str]:
+    """Detecta motores de diagramas usados dentro del texto de una descripción."""
+    engines: list[str] = []
+    if re.search(r"```(?:dibu|estructura)\b|@dibu\b", description):
+        engines.append("dibu")
+    if re.search(r"```plantuml\b|@startuml\b", description):
+        engines.append("plantuml")
+    return engines
 
 
 def extract_c_metadata(text: str) -> dict[str, list[str]]:
@@ -275,7 +305,11 @@ def main() -> None:
 
         md_entry = md_info.get(rel, {})
         comment_desc = extract_leading_comment(text, lang)
-        description = md_entry.get("description") or comment_desc
+        md_desc = md_entry.get("description", "")
+        if md_desc and ("```" in md_desc or not comment_desc):
+            description = md_desc
+        else:
+            description = comment_desc or md_desc or STATIC_DESCRIPTIONS.get(rel, "")
         if not description:
             description = f"Archivo {lang.upper()} en {category}."
 
@@ -288,12 +322,17 @@ def main() -> None:
             for sc in sidecar_map.get(stem_key, []):
                 diagrams.append(sc)
 
+        desc_engines = detect_description_diagram_engines(description)
+
         tags: list[str] = [category, lang]
         if md_entry.get("section"):
             tags.append(md_entry["section"])
         for d in diagrams:
             if d["engine"] not in tags:
                 tags.append(d["engine"])
+        for eng in desc_engines:
+            if eng not in tags:
+                tags.append(eng)
         m_tags = re.search(r"@tags:\s*(.+)", text)
         if m_tags:
             for t in m_tags.group(1).split(","):

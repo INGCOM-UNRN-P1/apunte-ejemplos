@@ -107,10 +107,19 @@ async function downloadBundleZip(examples, zipName) {
   triggerDownload(zipBlob, zipName);
 }
 
+function hasEngine(ex, engine) {
+  return (
+    ex.diagrams.some((d) => d.engine === engine) ||
+    (ex.tags && ex.tags.includes(engine))
+  );
+}
+
 function matchesFilter(ex) {
-  if (state.filter === "diagrams" && ex.diagrams.length === 0) return false;
-  if (state.filter === "dibu" && !ex.diagrams.some((d) => d.engine === "dibu")) return false;
-  if (state.filter === "plantuml" && !ex.diagrams.some((d) => d.engine === "plantuml")) return false;
+  if (state.filter === "diagrams" && !hasEngine(ex, "dibu") && !hasEngine(ex, "plantuml")) {
+    return false;
+  }
+  if (state.filter === "dibu" && !hasEngine(ex, "dibu")) return false;
+  if (state.filter === "plantuml" && !hasEngine(ex, "plantuml")) return false;
   if (state.filter === "c" && !["c", "c-header"].includes(ex.language)) return false;
 
   if (!state.query) return true;
@@ -166,8 +175,11 @@ function renderSidebar() {
     for (const ex of cat.items) {
       const btn = document.createElement("button");
       btn.className = `example-link${ex.id === state.selectedId ? " active" : ""}`;
-      const badges = ex.diagrams
-        .map((d) => `<span class="badge ${d.engine}">${d.engine}</span>`)
+      const engines = [];
+      if (hasEngine(ex, "dibu")) engines.push("dibu");
+      if (hasEngine(ex, "plantuml")) engines.push("plantuml");
+      const badges = engines
+        .map((eng) => `<span class="badge ${eng}">${eng}</span>`)
         .join("");
       btn.innerHTML = `<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${escapeHtml(
         ex.subfolder ? `${ex.subfolder}/${ex.name}` : ex.name
@@ -183,12 +195,8 @@ function renderSidebar() {
 }
 
 function renderWelcomeStats() {
-  const dibuCount = state.data.examples.filter((e) =>
-    e.diagrams.some((d) => d.engine === "dibu")
-  ).length;
-  const pumlCount = state.data.examples.filter((e) =>
-    e.diagrams.some((d) => d.engine === "plantuml")
-  ).length;
+  const dibuCount = state.data.examples.filter((e) => hasEngine(e, "dibu")).length;
+  const pumlCount = state.data.examples.filter((e) => hasEngine(e, "plantuml")).length;
 
   els.statsRow.innerHTML = `
     <div class="stat-box"><div class="stat-num">${state.data.totalExamples}</div><div>Archivos totales</div></div>
@@ -278,6 +286,66 @@ async function renderDiagramBlock(diag, container) {
   }
 }
 
+function formatInlineText(text) {
+  return escapeHtml(text).replace(/`([^`]+)`/g, "<code>$1</code>");
+}
+
+async function renderDescription(description, container) {
+  container.innerHTML = "";
+  const pattern =
+    /```(dibu|estructura|plantuml)\s*\n([\s\S]*?)```|(@startuml[\s\S]*?@enduml)|(@dibu\b[\s\S]*?@enddibu)/g;
+
+  let lastIndex = 0;
+  let diagIdx = 0;
+  let match;
+
+  const appendText = (chunk) => {
+    const trimmed = chunk.trim();
+    if (!trimmed) return;
+    for (const para of trimmed.split(/\n{2,}/)) {
+      const p = document.createElement("p");
+      p.style.margin = "0.35rem 0";
+      p.style.color = "var(--text-muted)";
+      p.innerHTML = formatInlineText(para.replace(/\n/g, " "));
+      container.appendChild(p);
+    }
+  };
+
+  while ((match = pattern.exec(description)) !== null) {
+    appendText(description.slice(lastIndex, match.index));
+    lastIndex = pattern.lastIndex;
+    diagIdx += 1;
+
+    let engine = "dibu";
+    let code = "";
+    if (match[1]) {
+      engine = match[1] === "plantuml" ? "plantuml" : "dibu";
+      code = match[2].trim();
+    } else if (match[3]) {
+      engine = "plantuml";
+      code = match[3].trim();
+    } else if (match[4]) {
+      engine = "dibu";
+      code = match[4].replace(/^@dibu\b/, "").replace(/@enddibu$/, "").trim();
+    }
+
+    const wrap = document.createElement("div");
+    wrap.style.margin = "0.65rem 0";
+    container.appendChild(wrap);
+    await renderDiagramBlock(
+      {
+        engine,
+        sourceType: "inline",
+        title: `Diagrama en descripción #${diagIdx}`,
+        code,
+      },
+      wrap
+    );
+  }
+
+  appendText(description.slice(lastIndex));
+}
+
 async function selectExample(id) {
   const ex = state.data.examples.find((e) => e.id === id);
   if (!ex) return;
@@ -299,10 +367,10 @@ async function selectExample(id) {
   els.exampleView.innerHTML = `
     <div class="card">
       <div class="example-header">
-        <div>
+        <div style="flex:1;min-width:260px;">
           <div class="breadcrumb">${escapeHtml(ex.path)}</div>
           <h2>${escapeHtml(ex.title)}</h2>
-          <p style="margin: 0.35rem 0 0; color: var(--text-muted);">${escapeHtml(ex.description)}</p>
+          <div id="example-description"></div>
         </div>
         <div class="actions">
           <button id="btn-copy-code" class="btn">Copiar</button>
@@ -403,6 +471,9 @@ async function selectExample(id) {
   } catch (err) {
     codeEl.textContent = `Error al cargar el archivo: ${err.message}`;
   }
+
+  const descEl = document.getElementById("example-description");
+  renderDescription(ex.description, descEl);
 
   const diagramsContainer = document.getElementById("diagrams-container");
   for (const diag of ex.diagrams) {
