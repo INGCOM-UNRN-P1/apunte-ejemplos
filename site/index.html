@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navegador de Ejemplos — Programación 1 (C)</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.10.0/styles/github-dark.min.css"
+  />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div>
+        <h1>Navegador de Ejemplos en C</h1>
+        <span>Programación 1 · UNRN · Metadata, Descargas, Dibu &amp; PlantUML</span>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button id="btn-home" class="btn">Inicio</button>
+      <button id="btn-playground" class="btn">Playground de Diagramas</button>
+      <button id="btn-download-all" class="btn btn-primary">Descargar todo (.zip)</button>
+      <button id="btn-theme" class="btn" title="Cambiar tema">Tema</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <input
+        id="search-input"
+        class="search-box"
+        type="search"
+        placeholder="Buscar por nombre, tag, función, #include..."
+        aria-label="Buscar ejemplos"
+      />
+      <div class="filters" id="filter-chips">
+        <button class="chip active" data-filter="all">Todos</button>
+        <button class="chip" data-filter="diagrams">Con diagramas</button>
+        <button class="chip" data-filter="dibu">Dibu</button>
+        <button class="chip" data-filter="plantuml">PlantUML</button>
+        <button class="chip" data-filter="c">Solo C/H</button>
+      </div>
+      <div id="results-count" class="breadcrumb"></div>
+      <nav id="category-list" class="category-list" aria-label="Categorías de ejemplos"></nav>
+    </aside>
+
+    <main class="content">
+      <section id="welcome-view" class="card">
+        <h2>Explorador de ejemplos y diagramas</h2>
+        <p>
+          Seleccioná un ejemplo del panel izquierdo para ver su código fuente, su metadata
+          (descripción, comando de compilación, funciones, includes), descargar archivos individuales
+          o carpetas completas en <code>.zip</code>, y renderizar diagramas <strong>Dibu</strong>
+          (ejecutado localmente en WebAssembly) y <strong>PlantUML</strong>.
+        </p>
+        <div id="stats-row" class="stats-row"></div>
+      </section>
+
+      <section id="example-view" class="hidden"></section>
+
+      <section id="playground-view" class="card hidden">
+        <div class="diagram-header">
+          <h2>Playground de Diagramas (Dibu &amp; PlantUML)</h2>
+          <div class="actions">
+            <select id="pg-engine" class="btn">
+              <option value="dibu">Dibu (WASM local)</option>
+              <option value="plantuml">PlantUML (SVG)</option>
+            </select>
+            <button id="pg-render" class="btn btn-primary">Renderizar</button>
+            <button id="pg-download-src" class="btn">Descargar fuente</button>
+            <button id="pg-download-svg" class="btn">Descargar SVG</button>
+          </div>
+        </div>
+        <div class="playground-grid" style="margin-top: 0.75rem;">
+          <div>
+            <textarea id="pg-editor" class="playground-editor" spellcheck="false"></textarea>
+          </div>
+          <div id="pg-output" class="diagram-canvas">
+            <span>Presioná Renderizar para ver el diagrama.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.10.0/highlight.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
