@@ -1,0 +1,11 @@
+# Representación row-major de una matriz 2D en memoria lineal
+- id: matriz-row-major
+  type: matrix
+  title: Disposición row-major en memoria
+  values:
+    - [1, 2, 3]
+    - [4, 5, 6]
+  baseAddr: "0x1000"
+  typeSize: 4
+  showAddresses: true
+  showLinear: true

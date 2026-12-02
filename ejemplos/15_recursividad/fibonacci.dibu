@@ -1,0 +1,18 @@
+# Árbol de llamadas recursivas para Fibonacci(3)
+- id: fib-call-tree
+  type: call_tree
+  title: Árbol de llamadas de fibonacci(3)
+  showOrder: true
+  root:
+    call: "fib(3)"
+    returns: 2
+    children:
+      - call: "fib(2)"
+        returns: 1
+        children:
+          - call: "fib(1)"
+            returns: 1
+          - call: "fib(0)"
+            returns: 0
+      - call: "fib(1)"
+        returns: 1

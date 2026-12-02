@@ -1,0 +1,8 @@
+# Diagrama de degradación de arreglo a puntero al primer elemento
+- id: array-decay
+  type: array
+  title: Degradación de arreglo (array decay)
+  values: [10, 20, 30, 40]
+  pointers: "arr:0"
+  showAddresses: true
+  showOffsets: true

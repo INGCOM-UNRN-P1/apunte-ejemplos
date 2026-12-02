@@ -1,0 +1,16 @@
+# Pila de llamadas mostrando modificación mediante punteros dobles
+- id: call-stack-indirecto
+  type: call_stack
+  title: Pila de llamadas en indirección
+  showAddresses: true
+  showTypes: true
+  frames:
+    - function: main
+      vars:
+        - { name: x, value: 10, type: int }
+        - { name: y, value: 20, type: int }
+        - { name: p, value: "&x", type: "int*" }
+    - function: indirecto
+      vars:
+        - { name: a, value: "&p", type: "int**" }
+        - { name: b, value: "&q", type: "int**" }

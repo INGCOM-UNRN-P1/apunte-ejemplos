@@ -137,6 +137,19 @@ Este archivo muestra cuatro ejemplos diferentes de lazos `for`: un lazo básico,
 un lazo con múltiples variables de control, un lazo `for` sin cuerpo y un lazo
 infinito con una condición de ruptura.
 
+```plantuml
+@startuml
+title Flujo de un lazo for en C
+start
+:Inicialización (i = 0);
+while (Condición (i < n)?) is (verdadero)
+  :Cuerpo del lazo;
+  :Actualización (i++);
+endwhile (falso)
+stop
+@enduml
+```
+
 ### [`5_compilacion/hola.c`](5_compilacion/hola.c)
 
 El clásico "Hola Mundo" en C. Simplemente imprime "Hola mundo C." en la consola.
@@ -196,6 +209,15 @@ demostrar el proceso de construcción.
 Este ejemplo muestra el uso de `calloc` y `realloc` para manejar memoria
 dinámica. Se reserva memoria para un arreglo, se rellena con valores, se
 imprime, y luego se redimensiona con `realloc` a un tamaño mayor y menor.
+
+```dibu
+- id: maloco-realloc
+  type: array
+  title: Redimensionamiento dinámico en Heap con realloc
+  values: [10, 20, 30, 40, 50]
+  pointers: "ptr:0"
+  showAddresses: true
+```
 
 ### [`11_memoria/reloco.c`](11_memoria/reloco.c)
 

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T15:26:06.221219+00:00",
-  "totalExamples": 154,
+  "generatedAt": "2026-12-02T15:34:35.113811+00:00",
+  "totalExamples": 161,
   "categories": [
     {
       "id": "1_base",
@@ -20,7 +20,7 @@
     {
       "id": "4_secuencias",
       "title": "4. Secuencias, arreglos y cadenas",
-      "count": 12
+      "count": 13
     },
     {
       "id": "5_compilacion",
@@ -30,12 +30,12 @@
     {
       "id": "6_matrices",
       "title": "6. Matrices",
-      "count": 6
+      "count": 7
     },
     {
       "id": "7_punteros",
       "title": "7. Punteros y memoria",
-      "count": 13
+      "count": 14
     },
     {
       "id": "8_archivos",
@@ -55,7 +55,7 @@
     {
       "id": "11_memoria",
       "title": "11. Memoria dinámica",
-      "count": 22
+      "count": 23
     },
     {
       "id": "12_complejidad",
@@ -65,7 +65,7 @@
     {
       "id": "13_tad",
       "title": "13. Tipos Abstractos de Datos (TAD)",
-      "count": 7
+      "count": 8
     },
     {
       "id": "14_estructuras",
@@ -75,7 +75,7 @@
     {
       "id": "15_recursividad",
       "title": "15. Recursividad",
-      "count": 7
+      "count": 9
     },
     {
       "id": "diagramas",
@@ -100,9 +100,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Uso práctico de enumeraciones: días de la semana",
-      "lines": 76,
-      "sizeBytes": 1472,
+      "description": "Ejemplo de uso de enum para representar los días de la semana y operar sobre ellos con funciones auxiliares.",
+      "lines": 77,
+      "sizeBytes": 1603,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>"
@@ -131,9 +131,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 10_enums.",
-      "lines": 86,
-      "sizeBytes": 3072,
+      "description": "Uso de enumeraciones con potencias de dos como máscara de bits (bitmask) para gestionar permisos con operadores &, | y ~.",
+      "lines": 88,
+      "sizeBytes": 3217,
       "includes": [
         "<stdio.h>"
       ],
@@ -160,9 +160,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Enumeraciones para máquinas de estado",
-      "lines": 115,
-      "sizeBytes": 2325,
+      "description": "Implementación de una máquina de estados finitos para un dispositivo utilizando enum y struct.",
+      "lines": 116,
+      "sizeBytes": 2443,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>"
@@ -194,9 +194,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 39,
-      "sizeBytes": 1091,
+      "description": "Provoca un desbordamiento de pila (stack overflow) mediante recursión infinita con arreglos de tamaño variable (VLA).",
+      "lines": 43,
+      "sizeBytes": 1414,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -224,9 +224,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 61,
-      "sizeBytes": 2068,
+      "description": "Demostración de puntero colgante (dangling pointer) tras llamar a free() y cómo prevenirlo asignando NULL.",
+      "lines": 63,
+      "sizeBytes": 2199,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -235,10 +235,49 @@
         "main"
       ],
       "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic dangling.c -o dangling",
-      "diagrams": [],
+      "diagrams": [
+        {
+          "engine": "plantuml",
+          "sourceType": "file",
+          "path": "11_memoria/dangling.puml",
+          "title": "dangling.puml (plantuml)"
+        }
+      ],
       "tags": [
         "11_memoria",
-        "c"
+        "c",
+        "plantuml"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/dangling.puml",
+      "path": "11_memoria/dangling.puml",
+      "name": "dangling.puml",
+      "title": "Dangling",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "plantuml",
+      "extension": "puml",
+      "description": "Diagrama PlantUML: Ciclo de vida de un puntero colgante (dangling pointer)",
+      "lines": 9,
+      "sizeBytes": 321,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [
+        {
+          "engine": "plantuml",
+          "sourceType": "file",
+          "path": "11_memoria/dangling.puml",
+          "title": "dangling"
+        }
+      ],
+      "tags": [
+        "11_memoria",
+        "plantuml"
       ],
       "hasTodo": false
     },
@@ -253,9 +292,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 81,
-      "sizeBytes": 2610,
+      "description": "Simulación de fragmentación del heap mediante asignaciones alternadas y liberación parcial antes de pedir un bloque grande.",
+      "lines": 83,
+      "sizeBytes": 2759,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -282,9 +321,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 29,
-      "sizeBytes": 1166,
+      "description": "Ejemplo del error grave de invocar free() sobre una dirección perteneciente al stack en lugar del heap.",
+      "lines": 31,
+      "sizeBytes": 1293,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -311,9 +350,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Ejemplo de fuga de memoria (memory leak)",
-      "lines": 98,
-      "sizeBytes": 2179,
+      "description": "Comparación entre fugas de memoria (memory leaks) y liberación correcta en bloques simples y estructuras anidadas.",
+      "lines": 99,
+      "sizeBytes": 2317,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>",
@@ -345,9 +384,9 @@
       "section": "Memoria Dinámica",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo muestra el uso de `calloc` y `realloc` para manejar memoria dinámica. Se reserva memoria para un arreglo, se rellena con valores, se imprime, y luego se redimensiona con `realloc` a un tamaño mayor y menor.",
-      "lines": 44,
-      "sizeBytes": 812,
+      "description": "Este ejemplo muestra el uso de `calloc` y `realloc` para manejar memoria\ndinámica. Se reserva memoria para un arreglo, se rellena con valores, se\nimprime, y luego se redimensiona con `realloc` a un tamaño mayor y menor.\n\n```dibu\n- id: maloco-realloc\n  type: array\n  title: Redimensionamiento dinámico en Heap con realloc\n  values: [10, 20, 30, 40, 50]\n  pointers: \"ptr:0\"\n  showAddresses: true\n```",
+      "lines": 52,
+      "sizeBytes": 1367,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -362,7 +401,8 @@
       "tags": [
         "11_memoria",
         "c",
-        "Memoria Dinámica"
+        "Memoria Dinámica",
+        "dibu"
       ],
       "hasTodo": false
     },
@@ -377,9 +417,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 96,
-      "sizeBytes": 3592,
+      "description": "Explicación de compatibilidad de punteros con matrices 2D: int ** vs int (*)[N] vs puntero plano int *.",
+      "lines": 98,
+      "sizeBytes": 3719,
       "includes": [
         "<stdio.h>"
       ],
@@ -405,9 +445,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 128,
-      "sizeBytes": 3932,
+      "description": "Creación y liberación ordenada de una matriz irregular (jagged array) dinámica usando un arreglo de punteros int **.",
+      "lines": 130,
+      "sizeBytes": 4074,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>",
@@ -437,9 +477,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 95,
-      "sizeBytes": 3107,
+      "description": "Simulación de una matriz 2D dinámica en un único bloque contiguo de memoria mediante un puntero simple int *.",
+      "lines": 97,
+      "sizeBytes": 3242,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -468,9 +508,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 95,
-      "sizeBytes": 3269,
+      "description": "Asignación dinámica de una matriz 2D contigua usando puntero a VLA (int (*)[columnas]) y liberación con un solo free().",
+      "lines": 97,
+      "sizeBytes": 3414,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -499,9 +539,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 32,
-      "sizeBytes": 659,
+      "description": "Copia de un arreglo estático a un bloque dinámico en el heap usando malloc y memcpy.",
+      "lines": 37,
+      "sizeBytes": 997,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>",
@@ -529,9 +569,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 29,
-      "sizeBytes": 698,
+      "description": "Prueba de asignación de memoria grande con malloc, inicialización con memset y demostración de doble free().",
+      "lines": 33,
+      "sizeBytes": 1043,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>",
@@ -559,9 +599,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 135,
-      "sizeBytes": 4318,
+      "description": "Búsqueda binaria con malloc() y free() para determinar el bloque contiguo máximo asignable en el heap.",
+      "lines": 137,
+      "sizeBytes": 4445,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>",
@@ -589,9 +629,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 11,
-      "sizeBytes": 168,
+      "description": "Demostración de desbordamiento de búfer (buffer overflow) al usar memset con un tamaño mayor al arreglo.",
+      "lines": 15,
+      "sizeBytes": 478,
       "includes": [
         "<stdio.h>",
         "<string.h>"
@@ -618,9 +658,9 @@
       "section": "Memoria",
       "language": "c",
       "extension": "c",
-      "description": "Este programa demuestra el efecto de la asignación continua de memoria en un lazo. En cada iteración, duplica la cantidad de memoria reservada con `malloc`, mostrando cómo se puede consumir la memoria disponible del sistema.",
-      "lines": 15,
-      "sizeBytes": 266,
+      "description": "Bucle infinito de reservas con malloc() sin free() para agotar la memoria del sistema (fuga masiva).",
+      "lines": 18,
+      "sizeBytes": 477,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -648,9 +688,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 61,
-      "sizeBytes": 2365,
+      "description": "Demostración de desbordamiento en el heap (heap overflow) con strcpy sobrescribiendo un bloque contiguo.",
+      "lines": 63,
+      "sizeBytes": 2493,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>",
@@ -678,9 +718,9 @@
       "section": "Memoria Dinámica",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo contiene varias demostraciones sobre el manejo de memoria. Incluye un lazo que explora la escritura en la memoria, una función recursiva para observar el comportamiento de la pila, y un bloque que demuestra el uso de `malloc`, `memcpy` y `memset`. TODO: REVISAR",
-      "lines": 61,
-      "sizeBytes": 1131,
+      "description": "Experimentos de desbordamiento de puntero en el stack y ejemplos con VLA, malloc, memcpy y memset.",
+      "lines": 68,
+      "sizeBytes": 1637,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>",
@@ -699,7 +739,7 @@
         "c",
         "Memoria Dinámica"
       ],
-      "hasTodo": true
+      "hasTodo": false
     },
     {
       "id": "11_memoria/segmentos.c",
@@ -712,9 +752,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 11_memoria.",
-      "lines": 108,
-      "sizeBytes": 2942,
+      "description": "Inspección y ordenamiento de direcciones de memoria según su segmento (Text, R/O Data, Data, BSS, Heap y Stack).",
+      "lines": 113,
+      "sizeBytes": 3547,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -742,9 +782,9 @@
       "section": "Memoria",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo explora el ciclo de vida de las variables en la pila (stack). La `funcionA` muestra lo que sucede al devolver un puntero a una variable local. Las otras funciones, `funcionB`, `funcionC` y `funcionD`, ilustran el estado de las variables locales no inicializadas. TODO: REVISAR",
-      "lines": 38,
-      "sizeBytes": 550,
+      "description": "Demostración de variables locales sin inicializar en el stack (basura residual) y retorno de puntero colgante a variable local.",
+      "lines": 42,
+      "sizeBytes": 967,
       "includes": [
         "<stdio.h>"
       ],
@@ -761,7 +801,7 @@
         "c",
         "Memoria"
       ],
-      "hasTodo": true
+      "hasTodo": false
     },
     {
       "id": "11_memoria/stack_2.c",
@@ -774,9 +814,9 @@
       "section": "Memoria",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo explora el uso de variables locales en la pila. Las funciones `func_1` y `func_2` utilizan variables locales en sus cálculos para mostrar cómo el estado de la pila puede influir en los resultados. TODO: REVISAR",
-      "lines": 46,
-      "sizeBytes": 872,
+      "description": "Efecto de la reutilización de marcos del stack sobre variables locales no inicializadas entre llamadas a funciones.",
+      "lines": 51,
+      "sizeBytes": 1238,
       "includes": [
         "<stdio.h>"
       ],
@@ -792,7 +832,7 @@
         "c",
         "Memoria"
       ],
-      "hasTodo": true
+      "hasTodo": false
     },
     {
       "id": "11_memoria/ulimit",
@@ -805,7 +845,7 @@
       "section": "",
       "language": "text",
       "extension": "sin-ext",
-      "description": "Archivo TEXT en 11_memoria.",
+      "description": "Salida de ejemplo del comando `ulimit -a` mostrando los límites de recursos del proceso (tamaño de stack, memoria virtual, descriptores de archivo, etc.).",
       "lines": 5,
       "sizeBytes": 91,
       "includes": [],
@@ -829,9 +869,9 @@
       "section": "Memoria Dinámica",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo demuestra el uso de punteros `void` con `malloc` para una gestión de memoria genérica. Ilustra cómo se puede reservar memoria, convertirla a un tipo específico para su uso, y explora el comportamiento de `free` al ser llamado con un puntero desplazado. TODO: REVISAR",
-      "lines": 27,
-      "sizeBytes": 525,
+      "description": "Uso de punteros genéricos (void *), casteo a tipos concretos, fugas de memoria y error al liberar un puntero desplazado con free().",
+      "lines": 32,
+      "sizeBytes": 979,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -846,7 +886,7 @@
         "c",
         "Memoria Dinámica"
       ],
-      "hasTodo": true
+      "hasTodo": false
     },
     {
       "id": "12_complejidad/burbuja.c",
@@ -859,9 +899,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Ordenamiento burbuja - O(n²) Demuestra una complejidad temporal cuadrática",
-      "lines": 57,
-      "sizeBytes": 1248,
+      "description": "Implementación del algoritmo de ordenamiento burbuja (Bubble Sort) con optimización de corte temprano para demostrar complejidad temporal O(n²).",
+      "lines": 62,
+      "sizeBytes": 1727,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>"
@@ -890,9 +930,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Búsqueda binaria - O(log n) Demuestra una complejidad temporal logarítmica",
-      "lines": 67,
-      "sizeBytes": 1435,
+      "description": "Implementación iterativa de búsqueda binaria en un arreglo ordenado y medición de su tiempo de ejecución para demostrar complejidad O(log n).",
+      "lines": 71,
+      "sizeBytes": 1843,
       "includes": [
         "<stdio.h>",
         "<time.h>"
@@ -920,9 +960,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Búsqueda lineal - O(n) Demuestra una complejidad temporal lineal",
-      "lines": 51,
-      "sizeBytes": 1112,
+      "description": "Implementación de búsqueda lineal secuencial y medición de su tiempo de ejecución para demostrar complejidad temporal O(n).",
+      "lines": 53,
+      "sizeBytes": 1405,
       "includes": [
         "<stdio.h>",
         "<time.h>"
@@ -950,9 +990,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Comparación de complejidades Visualiza el crecimiento de diferentes complejidades",
-      "lines": 31,
-      "sizeBytes": 900,
+      "description": "Compara numéricamente la cantidad de operaciones estimadas para distintas clases de complejidad algorítmica al variar el tamaño de entrada n.",
+      "lines": 34,
+      "sizeBytes": 1388,
       "includes": [
         "<math.h>",
         "<stdio.h>"
@@ -980,9 +1020,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Operaciones de tiempo constante - O(1) Demuestra complejidad constante",
-      "lines": 43,
-      "sizeBytes": 977,
+      "description": "Ejemplifica operaciones de complejidad temporal constante O(1) mediante acceso indexado, asignación directa y suma aritmética.",
+      "lines": 44,
+      "sizeBytes": 1127,
       "includes": [
         "<stdio.h>"
       ],
@@ -1011,9 +1051,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "TAD Cola (Queue) - Implementación con lista enlazada",
-      "lines": 167,
-      "sizeBytes": 3020,
+      "description": "Implementación del TAD Cola (FIFO) mediante lista enlazada con punteros al frente y al final para encolar y desencolar en O(1).",
+      "lines": 173,
+      "sizeBytes": 3513,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>",
@@ -1030,10 +1070,49 @@
         "main"
       ],
       "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic cola.c -o cola",
-      "diagrams": [],
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "13_tad/cola.dibu",
+          "title": "cola.dibu (dibu)"
+        }
+      ],
       "tags": [
         "13_tad",
-        "c"
+        "c",
+        "dibu"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "13_tad/cola.dibu",
+      "path": "13_tad/cola.dibu",
+      "name": "cola.dibu",
+      "title": "Cola",
+      "category": "13_tad",
+      "categoryTitle": "13. Tipos Abstractos de Datos (TAD)",
+      "subfolder": "",
+      "section": "",
+      "language": "dibu",
+      "extension": "dibu",
+      "description": "Cola lineal (FIFO) mostrando frente y final",
+      "lines": 9,
+      "sizeBytes": 202,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "13_tad/cola.dibu",
+          "title": "cola"
+        }
+      ],
+      "tags": [
+        "13_tad",
+        "dibu"
       ],
       "hasTodo": false
     },
@@ -1048,9 +1127,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "TAD Lista Enlazada Simple Estructura de datos dinámica básica",
-      "lines": 149,
-      "sizeBytes": 2888,
+      "description": "Implementación del TAD Lista Enlazada Simple con inserción al inicio y al final, eliminación al inicio, impresión y liberación de memoria.",
+      "lines": 151,
+      "sizeBytes": 3237,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>",
@@ -1122,9 +1201,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "TAD Pila (Stack) - Implementación con lista enlazada",
-      "lines": 148,
-      "sizeBytes": 2697,
+      "description": "Implementación del TAD Pila (LIFO) mediante lista enlazada con operaciones apilar, desapilar y consultar tope en O(1).",
+      "lines": 151,
+      "sizeBytes": 3018,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>",
@@ -1198,9 +1277,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "TAD Secuencia - Implementación Dinámica Usa memoria dinámica con redimensionamiento automático",
-      "lines": 126,
-      "sizeBytes": 2598,
+      "description": "Implementación del TAD Secuencia mediante un arreglo dinámico que duplica su capacidad automáticamente con realloc al llenarse.",
+      "lines": 130,
+      "sizeBytes": 3064,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>",
@@ -1233,9 +1312,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "TAD Secuencia - Implementación Estática Usa un arreglo de tamaño fijo",
-      "lines": 108,
-      "sizeBytes": 2222,
+      "description": "Implementación del TAD Secuencia con capacidad fija mediante un arreglo estático y control de límites.",
+      "lines": 110,
+      "sizeBytes": 2418,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>"
@@ -1269,9 +1348,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Calculadora RPN usando una pila",
-      "lines": 151,
-      "sizeBytes": 3011,
+      "description": "Calculadora de expresiones en Notación Polaca Inversa (RPN) implementada sobre una pila estática de números reales.",
+      "lines": 158,
+      "sizeBytes": 3484,
       "includes": [
         "<ctype.h>",
         "<stdio.h>",
@@ -1306,9 +1385,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 14_estructuras.",
-      "lines": 29,
-      "sizeBytes": 735,
+      "description": "Muestra las direcciones de memoria de variables globales, estáticas, locales y dinámicas para ilustrar los segmentos de memoria (Data, BSS, Stack y Heap).",
+      "lines": 32,
+      "sizeBytes": 1310,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -1335,9 +1414,9 @@
       "section": "Estructuras",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo define una estructura `cadena_t` para manejar cadenas de forma más segura, almacenando la capacidad junto con el puntero a los datos. También muestra el uso de `enum` para definir tipos enumerados.",
-      "lines": 47,
-      "sizeBytes": 708,
+      "description": "Demuestra la definición de structs con memoria dinámica (cadena segura) y el uso de enumeraciones (enum) con valores iniciales personalizados y typedef.",
+      "lines": 54,
+      "sizeBytes": 1342,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -1366,9 +1445,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 14_estructuras.",
-      "lines": 143,
-      "sizeBytes": 4541,
+      "description": "Recopila direcciones de memoria de los distintos segmentos del programa (Text, R/O Data, Data, BSS, Heap y Stack) y las ordena con qsort para visualizar el mapa de memoria.",
+      "lines": 144,
+      "sizeBytes": 4735,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -1396,9 +1475,9 @@
       "section": "Recursividad",
       "language": "c",
       "extension": "c",
-      "description": "Implementación de la función de Ackermann, un ejemplo clásico de una función recursiva que no es primitivamente recursiva. Crece muy rápidamente y es una excelente manera de observar el comportamiento de la pila con recursividad profunda.",
-      "lines": 27,
-      "sizeBytes": 479,
+      "description": "Implementación de la función recursiva de Ackermann, ejemplo clásico de función computable de crecimiento extremadamente rápido (no primitiva recursiva).",
+      "lines": 33,
+      "sizeBytes": 1004,
       "includes": [
         "<stdio.h>"
       ],
@@ -1426,9 +1505,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Backtracking: Generación de combinaciones",
-      "lines": 121,
-      "sizeBytes": 2655,
+      "description": "Ejemplos de recursividad con backtracking: generación de combinaciones, permutaciones y resolución del problema de las N reinas.",
+      "lines": 126,
+      "sizeBytes": 3143,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>"
@@ -1460,9 +1539,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Búsqueda binaria recursiva",
-      "lines": 121,
-      "sizeBytes": 2482,
+      "description": "Implementación recursiva de algoritmos divide y vencerás: búsqueda binaria O(log n) y ordenamiento MergeSort O(n log n).",
+      "lines": 129,
+      "sizeBytes": 3188,
       "includes": [
         "<stdio.h>"
       ],
@@ -1493,9 +1572,9 @@
       "section": "Recursividad",
       "language": "c",
       "extension": "c",
-      "description": "Una implementación recursiva de la función factorial.",
-      "lines": 25,
-      "sizeBytes": 368,
+      "description": "Cálculo recursivo del factorial de un número entero imprimiendo el descenso de las llamadas hasta el caso base.",
+      "lines": 29,
+      "sizeBytes": 695,
       "includes": [
         "<stdio.h>"
       ],
@@ -1504,11 +1583,50 @@
         "main"
       ],
       "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic factorial.c -o factorial",
-      "diagrams": [],
+      "diagrams": [
+        {
+          "engine": "plantuml",
+          "sourceType": "file",
+          "path": "15_recursividad/factorial.puml",
+          "title": "factorial.puml (plantuml)"
+        }
+      ],
       "tags": [
         "15_recursividad",
         "c",
-        "Recursividad"
+        "Recursividad",
+        "plantuml"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "15_recursividad/factorial.puml",
+      "path": "15_recursividad/factorial.puml",
+      "name": "factorial.puml",
+      "title": "Factorial",
+      "category": "15_recursividad",
+      "categoryTitle": "15. Recursividad",
+      "subfolder": "",
+      "section": "",
+      "language": "plantuml",
+      "extension": "puml",
+      "description": "Diagrama PlantUML: Llamadas recursivas de factorial(3)",
+      "lines": 20,
+      "sizeBytes": 404,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [
+        {
+          "engine": "plantuml",
+          "sourceType": "file",
+          "path": "15_recursividad/factorial.puml",
+          "title": "factorial"
+        }
+      ],
+      "tags": [
+        "15_recursividad",
+        "plantuml"
       ],
       "hasTodo": false
     },
@@ -1523,9 +1641,9 @@
       "section": "Recursividad",
       "language": "c",
       "extension": "c",
-      "description": "Una implementación recursiva para calcular un término de la secuencia de Fibonacci. Es útil para analizar la complejidad y eficiencia de los algoritmos recursivos.",
-      "lines": 35,
-      "sizeBytes": 608,
+      "description": "Cálculo recursivo del n-ésimo término de la sucesión de Fibonacci recibido por línea de comandos (complejidad exponencial O(2^n)).",
+      "lines": 39,
+      "sizeBytes": 999,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -1535,11 +1653,50 @@
         "main"
       ],
       "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic fibonacci.c -o fibonacci",
-      "diagrams": [],
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "15_recursividad/fibonacci.dibu",
+          "title": "fibonacci.dibu (dibu)"
+        }
+      ],
       "tags": [
         "15_recursividad",
         "c",
-        "Recursividad"
+        "Recursividad",
+        "dibu"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "15_recursividad/fibonacci.dibu",
+      "path": "15_recursividad/fibonacci.dibu",
+      "name": "fibonacci.dibu",
+      "title": "Fibonacci",
+      "category": "15_recursividad",
+      "categoryTitle": "15. Recursividad",
+      "subfolder": "",
+      "section": "",
+      "language": "dibu",
+      "extension": "dibu",
+      "description": "Árbol de llamadas recursivas para Fibonacci(3)",
+      "lines": 18,
+      "sizeBytes": 408,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "15_recursividad/fibonacci.dibu",
+          "title": "fibonacci"
+        }
+      ],
+      "tags": [
+        "15_recursividad",
+        "dibu"
       ],
       "hasTodo": false
     },
@@ -1554,9 +1711,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Torres de Hanoi - Ejemplo clásico de recursión",
-      "lines": 43,
-      "sizeBytes": 1060,
+      "description": "Resolución recursiva del problema de las Torres de Hanoi mostrando cada movimiento y verificando la cantidad total 2^n - 1 (complejidad O(2^n)).",
+      "lines": 46,
+      "sizeBytes": 1364,
       "includes": [
         "<stdio.h>"
       ],
@@ -1583,9 +1740,9 @@
       "section": "Recursividad",
       "language": "c",
       "extension": "c",
-      "description": "Contiene dos funciones recursivas: `factorial` y `suma`. El `main` solo usa `factorial`. La función `suma` calcula la suma de los números desde `n` hasta 1 e imprime el flujo de la recursión.",
-      "lines": 68,
-      "sizeBytes": 1252,
+      "description": "Demuestra recursividad mediante el cálculo del factorial y una función suma que traza el apilamiento y desapilamiento de llamadas.",
+      "lines": 73,
+      "sizeBytes": 1616,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -1615,9 +1772,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Estructuras de control condicionales",
-      "lines": 57,
-      "sizeBytes": 1018,
+      "description": "Demostración de estructuras condicionales en C (if/else if/else, operador ternario y switch con fall-through).",
+      "lines": 58,
+      "sizeBytes": 1151,
       "includes": [
         "<stdio.h>"
       ],
@@ -1643,9 +1800,9 @@
       "section": "Base",
       "language": "c",
       "extension": "c",
-      "description": "Este archivo muestra cuatro ejemplos diferentes de lazos `for`: un lazo básico, un lazo con múltiples variables de control, un lazo `for` sin cuerpo y un lazo infinito con una condición de ruptura.",
-      "lines": 33,
-      "sizeBytes": 760,
+      "description": "Este archivo muestra cuatro ejemplos diferentes de lazos `for`: un lazo básico,\nun lazo con múltiples variables de control, un lazo `for` sin cuerpo y un lazo\ninfinito con una condición de ruptura.\n\n```plantuml\n@startuml\ntitle Flujo de un lazo for en C\nstart\n:Inicialización (i = 0);\nwhile (Condición (i < n)?) is (verdadero)\n  :Cuerpo del lazo;\n  :Actualización (i++);\nendwhile (falso)\nstop\n@enduml\n```",
+      "lines": 34,
+      "sizeBytes": 890,
       "includes": [
         "<stdio.h>"
       ],
@@ -1657,7 +1814,8 @@
       "tags": [
         "1_base",
         "c",
-        "Base"
+        "Base",
+        "plantuml"
       ],
       "hasTodo": false
     },
@@ -1672,9 +1830,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 1_base.",
+      "description": "Programa mínimo \"Hola mundo\" en C con la firma completa de main (argc y argv).",
       "lines": 9,
-      "sizeBytes": 105,
+      "sizeBytes": 357,
       "includes": [
         "<stdio.h>"
       ],
@@ -1700,9 +1858,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Lazos (lazos) en C",
-      "lines": 62,
-      "sizeBytes": 1250,
+      "description": "Ejemplos de lazos en C (for, while, do-while), control de flujo con break/continue y lazos anidados.",
+      "lines": 63,
+      "sizeBytes": 1372,
       "includes": [
         "<stdio.h>"
       ],
@@ -1728,9 +1886,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 1_base.",
-      "lines": 8,
-      "sizeBytes": 130,
+      "description": "Uso de las constantes estándar EXIT_SUCCESS y EXIT_FAILURE de stdlib.h en main.",
+      "lines": 10,
+      "sizeBytes": 363,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -1757,9 +1915,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Operadores aritméticos, lógicos y relacionales",
-      "lines": 44,
-      "sizeBytes": 1405,
+      "description": "Demostración de operadores aritméticos, relacionales, lógicos (stdbool.h) y de pre/post incremento y decremento.",
+      "lines": 45,
+      "sizeBytes": 1542,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>"
@@ -1786,9 +1944,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Tipos de datos básicos y variables en C",
-      "lines": 39,
-      "sizeBytes": 1039,
+      "description": "Declaración, inicialización, formato de impresión (printf) y tamaño en bytes (sizeof) de tipos primitivos en C.",
+      "lines": 40,
+      "sizeBytes": 1176,
       "includes": [
         "<stdio.h>"
       ],
@@ -1814,9 +1972,9 @@
       "section": "Código Ofuscado",
       "language": "c",
       "extension": "c",
-      "description": "Un ejemplo clásico de código ofuscado. Este programa, a pesar de su apariencia confusa, genera una animación de un donut girando en 3D en la terminal.",
-      "lines": 41,
-      "sizeBytes": 1295,
+      "description": "Implementación ofuscada clásica (donut.c) en C estilo K&R que dibuja una dona 3D giratoria en consola usando z-buffer y secuencias ANSI.",
+      "lines": 42,
+      "sizeBytes": 1455,
       "includes": [],
       "functions": [],
       "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic donut.c -o donut",
@@ -1839,9 +1997,9 @@
       "section": "Código Ofuscado",
       "language": "c",
       "extension": "c",
-      "description": "Otra versión del donut en C, aún más ofuscada y con algunas características adicionales.",
-      "lines": 110,
-      "sizeBytes": 2825,
+      "description": "Programa ofuscado en C estilo K&R que renderiza una dona 3D giratoria en ASCII con fondo animado.",
+      "lines": 111,
+      "sizeBytes": 2944,
       "includes": [],
       "functions": [],
       "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic donut2.c -o donut2",
@@ -1864,9 +2022,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Entrada y salida básica en C",
-      "lines": 56,
-      "sizeBytes": 1176,
+      "description": "Ejemplo de entrada y salida estándar en C combinando fgets para cadenas y scanf para números, con limpieza del buffer stdin.",
+      "lines": 57,
+      "sizeBytes": 1324,
       "includes": [
         "<stdio.h>"
       ],
@@ -1892,9 +2050,9 @@
       "section": "Comportamiento Indefinido",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo demuestra el concepto de código inalcanzable. La función `suma` tiene una sentencia `printf` después de la declaración `return`, mostrando que cualquier código después de un `return` en una función no será ejecutado.",
-      "lines": 15,
-      "sizeBytes": 222,
+      "description": "Ejemplo que ilustra código inalcanzable: toda instrucción posterior a un return dentro de una función no se ejecuta.",
+      "lines": 17,
+      "sizeBytes": 465,
       "includes": [
         "<stdio.h>"
       ],
@@ -1922,9 +2080,9 @@
       "section": "Comportamiento Indefinido",
       "language": "c",
       "extension": "c",
-      "description": "Similar a `memoria/stack.c`, este ejemplo explora el resultado de devolver un puntero a una variable local. La función `puntero_a_cadena` devuelve un puntero a un arreglo en la pila, ilustrando el ciclo de vida de la memoria de la pila. TODO: REVISAR",
-      "lines": 13,
-      "sizeBytes": 189,
+      "description": "Demostración de puntero colgante (dangling pointer): retornar la dirección de un arreglo local en el stack produce comportamiento indefinido.",
+      "lines": 17,
+      "sizeBytes": 607,
       "includes": [
         "<stdio.h>"
       ],
@@ -1938,7 +2096,7 @@
         "c",
         "Comportamiento Indefinido"
       ],
-      "hasTodo": true
+      "hasTodo": false
     },
     {
       "id": "3_funciones/ejemplo.c",
@@ -1951,9 +2109,9 @@
       "section": "Recursividad",
       "language": "c",
       "extension": "c",
-      "description": "Una función recursiva simple que calcula la suma de los números desde `valor` hasta 1. Imprime mensajes para mostrar el flujo de la recursividad.",
-      "lines": 27,
-      "sizeBytes": 469,
+      "description": "Demostración de recursión trazando la ejecución antes (ida) y después (vuelta) de la llamada recursiva.",
+      "lines": 29,
+      "sizeBytes": 756,
       "includes": [
         "<stdio.h>"
       ],
@@ -1981,9 +2139,9 @@
       "section": "Funciones",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo ilustra el uso de variables estáticas dentro de una función. La variable `veces` se declara como `static`, por lo que conserva su valor entre llamadas a la función `incremento`.",
-      "lines": 20,
-      "sizeBytes": 349,
+      "description": "Uso de variables locales static que conservan su valor entre invocaciones sucesivas de la función.",
+      "lines": 21,
+      "sizeBytes": 554,
       "includes": [
         "<stdio.h>"
       ],
@@ -2011,9 +2169,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Paso de parámetros por valor",
-      "lines": 63,
-      "sizeBytes": 1162,
+      "description": "Demostración de paso de parámetros por valor, múltiples argumentos, valores de retorno y recursión simple.",
+      "lines": 64,
+      "sizeBytes": 1294,
       "includes": [
         "<stdio.h>"
       ],
@@ -2043,9 +2201,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Simulando retorno múltiple con punteros",
-      "lines": 86,
-      "sizeBytes": 1860,
+      "description": "Simulación de retorno múltiple en C mediante punteros usados como parámetros de salida.",
+      "lines": 87,
+      "sizeBytes": 1972,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>"
@@ -2075,9 +2233,9 @@
       "section": "Ámbito (Scope)",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo muestra cómo las variables declaradas dentro de bloques `{}` tienen un ámbito local a ese bloque. También ilustra el estado de una variable no inicializada.",
-      "lines": 17,
-      "sizeBytes": 207,
+      "description": "Demostración de alcance de bloques independientes y lectura de una variable automática sin inicializar.",
+      "lines": 19,
+      "sizeBytes": 463,
       "includes": [
         "<stdio.h>"
       ],
@@ -2104,9 +2262,9 @@
       "section": "Ámbito (Scope)",
       "language": "c",
       "extension": "c",
-      "description": "Un ejemplo más complejo de ámbito de variables, que involucra variables globales, locales y estáticas. Muestra cómo el compilador resuelve a qué variable se refiere cada nombre según el ámbito.",
-      "lines": 34,
-      "sizeBytes": 704,
+      "description": "Ejemplo de alcance (scope), sombreado (shadowing) de variables globales en bloques anidados y variables static locales.",
+      "lines": 41,
+      "sizeBytes": 1322,
       "includes": [
         "<stdio.h>"
       ],
@@ -2134,9 +2292,9 @@
       "section": "Ámbito (Scope)",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo ilustra el \"ocultamiento de nombres\" (name hiding). Dentro del lazo `for`, se declara una nueva variable `a` que oculta la `a` del ámbito exterior.",
-      "lines": 18,
-      "sizeBytes": 271,
+      "description": "Ejemplo de sombreado (shadowing) dentro de un lazo for donde una variable interna oculta a la externa tras su declaración.",
+      "lines": 20,
+      "sizeBytes": 635,
       "includes": [
         "<stdio.h>"
       ],
@@ -2163,9 +2321,9 @@
       "section": "Arreglos",
       "language": "c",
       "extension": "c",
-      "description": "Estos ejemplos muestran el uso de \"Arreglos de Longitud Variable\" (Variable Length Arrays o VLAs), una característica de C99. El tamaño del arreglo se determina en tiempo de ejecución a partir de la entrada del usuario. Luego, imprime el tamaño del arreglo en bytes.",
+      "description": "Ejemplo de arreglo de longitud variable (VLA) y cálculo de su tamaño en bytes con sizeof (nota: inicializar un VLA con {4} no es válido en C estándar).",
       "lines": 15,
-      "sizeBytes": 286,
+      "sizeBytes": 558,
       "includes": [
         "<stdio.h>"
       ],
@@ -2192,9 +2350,9 @@
       "section": "Arreglos",
       "language": "c",
       "extension": "c",
-      "description": "Estos ejemplos muestran el uso de \"Arreglos de Longitud Variable\" (Variable Length Arrays o VLAs), una característica de C99. El tamaño del arreglo se determina en tiempo de ejecución a partir de la entrada del usuario. Luego, imprime el tamaño del arreglo en bytes.",
-      "lines": 14,
-      "sizeBytes": 285,
+      "description": "Ejemplo de arreglo de longitud variable (VLA) y cálculo de su tamaño en bytes con sizeof (nota: inicializar un VLA con {4} no es válido en C estándar).",
+      "lines": 15,
+      "sizeBytes": 616,
       "includes": [
         "<stdio.h>"
       ],
@@ -2221,9 +2379,9 @@
       "section": "Arreglos",
       "language": "c",
       "extension": "c",
-      "description": "Estos ejemplos muestran una función que ordena una cadena de caracteres alfabéticamente. La función `ordena_caracteres` toma un arreglo de caracteres y lo ordena en el lugar. El `main` demuestra cómo usar la función y también explora el comportamiento al pasar un literal de cadena a una función que lo modifica. TODO: REVISAR",
-      "lines": 44,
-      "sizeBytes": 1160,
+      "description": "Ordenamiento burbuja de caracteres en una cadena mutable vs. intento inválido de modificar un literal de cadena (solo lectura).",
+      "lines": 46,
+      "sizeBytes": 1455,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>",
@@ -2240,7 +2398,7 @@
         "c",
         "Arreglos"
       ],
-      "hasTodo": true
+      "hasTodo": false
     },
     {
       "id": "4_secuencias/busqueda.c",
@@ -2253,9 +2411,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Búsqueda en arreglos",
-      "lines": 93,
-      "sizeBytes": 1877,
+      "description": "Algoritmos básicos sobre arreglos: búsqueda lineal, verificación de orden, conteo de ocurrencias e índice del máximo.",
+      "lines": 94,
+      "sizeBytes": 2021,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>"
@@ -2286,9 +2444,9 @@
       "section": "Arreglos",
       "language": "c",
       "extension": "c",
-      "description": "Estos ejemplos muestran una función que ordena una cadena de caracteres alfabéticamente. La función `ordena_caracteres` toma un arreglo de caracteres y lo ordena en el lugar. El `main` demuestra cómo usar la función y también explora el comportamiento al pasar un literal de cadena a una función que lo modifica. TODO: REVISAR",
-      "lines": 46,
-      "sizeBytes": 708,
+      "description": "Ejemplos de recorrido de cadenas hasta '\\0', modificación de arreglos de enteros y error común de asignación en if (x = 0).",
+      "lines": 48,
+      "sizeBytes": 1062,
       "includes": [
         "<stdio.h>"
       ],
@@ -2303,7 +2461,7 @@
         "c",
         "Arreglos"
       ],
-      "hasTodo": true
+      "hasTodo": false
     },
     {
       "id": "4_secuencias/decay.c",
@@ -2316,9 +2474,9 @@
       "section": "Arreglos",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo ilustra el concepto de \"degradación de arreglos\" (array decay). Cuando un arreglo se pasa a una función, se \"degrada\" a un puntero al primer elemento. Esto significa que `sizeof` dentro de la función devuelve el tamaño de un puntero, no el tamaño total del arreglo.",
-      "lines": 28,
-      "sizeBytes": 570,
+      "description": "Demostración de degradación de arreglos a punteros (array decay): sizeof dentro de una función mide el puntero, no el arreglo completo.",
+      "lines": 31,
+      "sizeBytes": 891,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -2329,11 +2487,50 @@
         "main"
       ],
       "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic decay.c -o decay",
-      "diagrams": [],
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "4_secuencias/decay.dibu",
+          "title": "decay.dibu (dibu)"
+        }
+      ],
       "tags": [
         "4_secuencias",
         "c",
-        "Arreglos"
+        "Arreglos",
+        "dibu"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "4_secuencias/decay.dibu",
+      "path": "4_secuencias/decay.dibu",
+      "name": "decay.dibu",
+      "title": "Decay",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "",
+      "language": "dibu",
+      "extension": "dibu",
+      "description": "Diagrama de degradación de arreglo a puntero al primer elemento",
+      "lines": 8,
+      "sizeBytes": 235,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "4_secuencias/decay.dibu",
+          "title": "decay"
+        }
+      ],
+      "tags": [
+        "4_secuencias",
+        "dibu"
       ],
       "hasTodo": false
     },
@@ -2348,9 +2545,9 @@
       "section": "Arreglos",
       "language": "c",
       "extension": "c",
-      "description": "Otro ejemplo de degradación de arreglos. La función `generador` recibe un arreglo de caracteres y al imprimir su `sizeof` se observa que es el tamaño de un puntero. La función modifica el primer carácter del arreglo, demostrando que el cambio se refleja en el `main`.",
-      "lines": 18,
-      "sizeBytes": 325,
+      "description": "Demostración de degradación de arreglo a puntero (char cad[] -> char *) y modificación in-place del arreglo original.",
+      "lines": 21,
+      "sizeBytes": 613,
       "includes": [
         "<stdio.h>"
       ],
@@ -2378,9 +2575,9 @@
       "section": "Arreglos",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo muestra una función `imprimidor` que imprime los caracteres de una cadena junto con su índice, hasta que encuentra el carácter nulo.",
-      "lines": 26,
-      "sizeBytes": 480,
+      "description": "Recorrido seguro de una cadena usando parámetros const, límite de capacidad y corte al encontrar '\\0'.",
+      "lines": 29,
+      "sizeBytes": 757,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -2409,9 +2606,9 @@
       "section": "Arreglos",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo explora el comportamiento de los arreglos cuando se accede a índices fuera de sus límites definidos. El lazo `for` itera más allá del tamaño del arreglo para mostrar la importancia de un manejo cuidadoso de los límites. TODO: REVISAR",
-      "lines": 18,
-      "sizeBytes": 312,
+      "description": "Demostración de escritura fuera de límites (buffer overflow): C no verifica los límites de un arreglo en tiempo de ejecución.",
+      "lines": 20,
+      "sizeBytes": 584,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -2426,7 +2623,7 @@
         "c",
         "Arreglos"
       ],
-      "hasTodo": true
+      "hasTodo": false
     },
     {
       "id": "4_secuencias/ordenamiento.c",
@@ -2439,9 +2636,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Algoritmos de ordenamiento simples",
-      "lines": 79,
-      "sizeBytes": 1634,
+      "description": "Implementación de los algoritmos de ordenamiento por selección y por inserción sobre arreglos de enteros.",
+      "lines": 80,
+      "sizeBytes": 1764,
       "includes": [
         "<stdio.h>"
       ],
@@ -2470,9 +2667,9 @@
       "section": "Arreglos",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo presenta una función `maximo` que, además de encontrar el valor máximo en un arreglo, utiliza el primer elemento del mismo para almacenar dicho máximo. El `main` muestra el estado del arreglo antes y después de la llamada para ilustrar este interesante efecto secundario.",
-      "lines": 35,
-      "sizeBytes": 666,
+      "description": "Ejemplo de efecto secundario no deseado: maximo() modifica arreglo[0] in-place alterando el arreglo original en main.",
+      "lines": 37,
+      "sizeBytes": 896,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -2502,9 +2699,9 @@
       "section": "Arreglos",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo imprime el tamaño en bytes de varios tipos de datos fundamentales en C: `char`, `int`, `float`, `double` y `long long`. Es útil para entender cómo se almacena cada tipo en la memoria.",
-      "lines": 13,
-      "sizeBytes": 364,
+      "description": "Imprime el tamaño en bytes de los tipos primitivos char, int, float, double y long long usando sizeof.",
+      "lines": 14,
+      "sizeBytes": 562,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -2532,9 +2729,9 @@
       "section": "",
       "language": "makefile",
       "extension": "sin-ext",
-      "description": "Variables generales",
-      "lines": 48,
-      "sizeBytes": 1015,
+      "description": "Makefile para compilar el programa principal (ejercicio.c + main.c -> programa) y el ejecutable de pruebas (ejercicio.c + prueba.c -> test). Variables generales",
+      "lines": 50,
+      "sizeBytes": 1159,
       "includes": [],
       "functions": [],
       "compileCmd": null,
@@ -2556,9 +2753,9 @@
       "section": "Preprocesador",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo muestra el uso de las directivas de preprocesador `#define` y `#ifndef`. Define una constante `MAXIMUS` y luego define `MAX` solo si no ha sido definido antes.",
-      "lines": 12,
-      "sizeBytes": 195,
+      "description": "Ejemplo de definición de constantes simbólicas y compilación condicional con macros del preprocesador.",
+      "lines": 16,
+      "sizeBytes": 487,
       "includes": [
         "<stdio.h>"
       ],
@@ -2585,9 +2782,9 @@
       "section": "Make",
       "language": "c",
       "extension": "c",
-      "description": "Contiene la función `suma_lenta`, que suma dos números usando lazos `while` en lugar del operador `+`. Es parte de un ejemplo de `Makefile` para un trabajo práctico.",
-      "lines": 31,
-      "sizeBytes": 674,
+      "description": "Implementación de la función suma_lenta que suma dos enteros de forma iterativa de a uno.",
+      "lines": 35,
+      "sizeBytes": 949,
       "includes": [],
       "functions": [
         "suma_lenta"
@@ -2612,9 +2809,9 @@
       "section": "",
       "language": "c-header",
       "extension": "h",
-      "description": "Trabajo Practico 1 - Ejercicio Profesor Martín René Vilugrón - mrvilugron@unrn.edu.ar Programación 1 - Ingenieria en Computación - UNRN Andina Cohorte 2024",
-      "lines": 24,
-      "sizeBytes": 733,
+      "description": "Archivo de cabecera con la declaración del prototipo de suma_lenta y su documentación.",
+      "lines": 25,
+      "sizeBytes": 843,
       "includes": [],
       "functions": [],
       "compileCmd": null,
@@ -2636,7 +2833,7 @@
       "section": "",
       "language": "asm",
       "extension": "s",
-      "description": "Archivo ASM en 5_compilacion.",
+      "description": "Código ensamblador generado tras la expansión de macros/preprocesamiento para analizar la salida del compilador.",
       "lines": 114,
       "sizeBytes": 7638,
       "includes": [],
@@ -2660,9 +2857,9 @@
       "section": "Make",
       "language": "c",
       "extension": "c",
-      "description": "Una función `saludar` simple, diseñada para ser compilada por separado y enlazada con un `main` como parte de un ejemplo de `Makefile` de complejidad media.",
-      "lines": 7,
-      "sizeBytes": 105,
+      "description": "Implementación del módulo funciones con la definición de saludar.",
+      "lines": 10,
+      "sizeBytes": 287,
       "includes": [
         "\"funciones.h\"",
         "<stdio.h>"
@@ -2690,9 +2887,9 @@
       "section": "",
       "language": "c-header",
       "extension": "h",
-      "description": "Archivo C-HEADER en 5_compilacion.",
-      "lines": 6,
-      "sizeBytes": 65,
+      "description": "Archivo de cabecera para el módulo funciones con guardas de inclusión y prototipo de saludar.",
+      "lines": 10,
+      "sizeBytes": 336,
       "includes": [],
       "functions": [],
       "compileCmd": null,
@@ -2714,9 +2911,9 @@
       "section": "",
       "language": "c-header",
       "extension": "h",
-      "description": "Archivo C-HEADER en 5_compilacion.",
-      "lines": 10,
-      "sizeBytes": 184,
+      "description": "Archivo de cabecera con guardas de inclusión que incluye a sin_guarda.h y declara suma_lenta.",
+      "lines": 14,
+      "sizeBytes": 475,
       "includes": [
         "\"sin_guarda.h\""
       ],
@@ -2740,9 +2937,9 @@
       "section": "Base",
       "language": "c",
       "extension": "c",
-      "description": "Una versión modificada de \"Hola Mundo\" donde la llamada a `printf` está comentada. Se utiliza para mostrar cómo el compilador puede generar un ejecutable que realiza operaciones internas sin producir salida visible.",
-      "lines": 9,
-      "sizeBytes": 105,
+      "description": "Programa mínimo \"Hola mundo\" en C para ilustrar las etapas de compilación.",
+      "lines": 10,
+      "sizeBytes": 245,
       "includes": [
         "<stdio.h>"
       ],
@@ -2769,7 +2966,7 @@
       "section": "",
       "language": "asm",
       "extension": "s",
-      "description": "Archivo ASM en 5_compilacion.",
+      "description": "Código ensamblador x86-64 generado por `gcc -S hola.c`.",
       "lines": 42,
       "sizeBytes": 632,
       "includes": [],
@@ -2793,9 +2990,9 @@
       "section": "Preprocesador",
       "language": "c",
       "extension": "c",
-      "description": "Un ejemplo simple de un lazo que suma los elementos de un arreglo. Se usa para demostrar la diferencia en el código ensamblador generado con y sin optimizaciones del compilador.",
-      "lines": 24,
-      "sizeBytes": 384,
+      "description": "Programa con lazos sobre un arreglo para observar optimizaciones del compilador en ensamblador (-O0 vs -O3).",
+      "lines": 29,
+      "sizeBytes": 678,
       "includes": [
         "<stdio.h>"
       ],
@@ -2822,9 +3019,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Macros del preprocesador",
-      "lines": 78,
-      "sizeBytes": 2073,
+      "description": "Demostración de macros del preprocesador: constantes, parámetros, multilínea, condicionales, stringificación y concatenación.",
+      "lines": 80,
+      "sizeBytes": 2575,
       "includes": [
         "<stdio.h>"
       ],
@@ -2850,9 +3047,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Trabajo Practico 1 - Ejercicio Profesor Martín René Vilugrón - mrvilugron@unrn.edu.ar Programación 1 - Ingenieria en Computación - UNRN Andina Cohorte 2024",
-      "lines": 42,
-      "sizeBytes": 944,
+      "description": "Programa principal que ejercita la función suma_lenta con distintos signos de operandos.",
+      "lines": 49,
+      "sizeBytes": 1273,
       "includes": [
         "\"ejercicio.h\"",
         "<stdio.h>"
@@ -2879,9 +3076,9 @@
       "section": "Compilación",
       "language": "c",
       "extension": "c",
-      "description": "Un ejemplo de código ofuscado en C. Usa macros `#define` para reemplazar palabras clave de C con la letra \"e\" repetida, mostrando las capacidades del preprocesador de una forma creativa.",
-      "lines": 21,
-      "sizeBytes": 587,
+      "description": "Ejemplo de ofuscación de código C mediante abuso de macros #define del preprocesador.",
+      "lines": 25,
+      "sizeBytes": 901,
       "includes": [
         "<stdio.h>"
       ],
@@ -2930,9 +3127,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Ejemplo de compilación modular Este es el archivo principal",
-      "lines": 32,
-      "sizeBytes": 853,
+      "description": "Programa principal de ejemplo de compilación modular que utiliza los módulos matematica y utilidades.",
+      "lines": 35,
+      "sizeBytes": 1016,
       "includes": [
         "\"matematica.h\"",
         "\"utilidades.h\"",
@@ -2960,9 +3157,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Implementación de funciones matemáticas",
-      "lines": 28,
-      "sizeBytes": 413,
+      "description": "Implementación de las operaciones aritméticas básicas declaradas en matematica.h.",
+      "lines": 30,
+      "sizeBytes": 520,
       "includes": [
         "\"matematica.h\""
       ],
@@ -2991,9 +3188,9 @@
       "section": "",
       "language": "c-header",
       "extension": "h",
-      "description": "Archivo de cabecera para funciones matemáticas",
-      "lines": 12,
-      "sizeBytes": 255,
+      "description": "Archivo de cabecera del módulo matematica con guardas de inclusión y prototipos aritméticos.",
+      "lines": 15,
+      "sizeBytes": 435,
       "includes": [],
       "functions": [],
       "compileCmd": null,
@@ -3015,9 +3212,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Implementación de utilidades",
-      "lines": 49,
-      "sizeBytes": 752,
+      "description": "Implementación de funciones utilitarias de saludo y recorrido de arreglos declaradas en utilidades.h.",
+      "lines": 51,
+      "sizeBytes": 877,
       "includes": [
         "\"utilidades.h\"",
         "<stdio.h>"
@@ -3047,9 +3244,9 @@
       "section": "",
       "language": "c-header",
       "extension": "h",
-      "description": "Archivo de cabecera para utilidades",
-      "lines": 12,
-      "sizeBytes": 263,
+      "description": "Archivo de cabecera del módulo utilidades con guardas de inclusión y prototipos auxiliares.",
+      "lines": 15,
+      "sizeBytes": 441,
       "includes": [],
       "functions": [],
       "compileCmd": null,
@@ -3071,7 +3268,7 @@
       "section": "",
       "language": "asm",
       "extension": "s",
-      "description": "Archivo ASM en 5_compilacion.",
+      "description": "Código ensamblador generado sin optimizaciones (`-O0`) para comparar contra versiones optimizadas.",
       "lines": 71,
       "sizeBytes": 4661,
       "includes": [],
@@ -3095,9 +3292,9 @@
       "section": "Preprocesador",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo demuestra el concepto de código inalcanzable. La función `suma` tiene una sentencia `printf` después de la declaración `return`, mostrando que cualquier código después de un `return` en una función no será ejecutado.",
-      "lines": 16,
-      "sizeBytes": 208,
+      "description": "Ejemplo de código muerto (inalcanzable) para observar cómo el compilador lo elimina al optimizar.",
+      "lines": 19,
+      "sizeBytes": 427,
       "includes": [
         "<stdio.h>"
       ],
@@ -3125,7 +3322,7 @@
       "section": "",
       "language": "asm",
       "extension": "s",
-      "description": "Archivo ASM en 5_compilacion.",
+      "description": "Código ensamblador generado a partir de `optimiza.c` para observar la eliminación de código muerto.",
       "lines": 34,
       "sizeBytes": 581,
       "includes": [],
@@ -3149,7 +3346,7 @@
       "section": "",
       "language": "asm",
       "extension": "s",
-      "description": "Archivo ASM en 5_compilacion.",
+      "description": "Salida en ensamblador de `optimiza.c` compilado sin flags de optimización (`-O0`).",
       "lines": 47,
       "sizeBytes": 786,
       "includes": [],
@@ -3173,7 +3370,7 @@
       "section": "",
       "language": "asm",
       "extension": "s",
-      "description": "Archivo ASM en 5_compilacion.",
+      "description": "Salida en ensamblador de `optimiza.c` compilado con optimizaciones (`-O2` / `-O3`), donde el compilador elimina ramas inalcanzables.",
       "lines": 36,
       "sizeBytes": 641,
       "includes": [],
@@ -3197,9 +3394,9 @@
       "section": "Compilación",
       "language": "c",
       "extension": "c",
-      "description": "Este archivo muestra la salida del preprocesador de C. Las directivas `#` al principio indican el archivo original y el número de línea.",
-      "lines": 12,
-      "sizeBytes": 179,
+      "description": "Salida generada por el preprocesador de C (gcc -E) sobre hola.c, con marcadores de línea (# <n> \"<archivo>\").",
+      "lines": 14,
+      "sizeBytes": 411,
       "includes": [],
       "functions": [
         "main"
@@ -3224,7 +3421,7 @@
       "section": "",
       "language": "asm",
       "extension": "s",
-      "description": "Archivo ASM en 5_compilacion.",
+      "description": "Código ensamblador correspondiente al archivo preprocesado `preproc.c`.",
       "lines": 40,
       "sizeBytes": 594,
       "includes": [],
@@ -3248,9 +3445,9 @@
       "section": "Base",
       "language": "c",
       "extension": "c",
-      "description": "Estos archivos demuestran la importancia de las guardas de inclusión en los archivos de cabecera. Incluyen `guarda.h` (que tiene guardas) y `sin_guarda.h` (que no las tiene) dos veces, lo que permite observar cómo las guardas previenen errores de doble inclusión.",
-      "lines": 11,
-      "sizeBytes": 154,
+      "description": "Archivo principal de ejemplo de proyecto que incluye guarda.h y sin_guarda.h para mostrar inclusión múltiple.",
+      "lines": 15,
+      "sizeBytes": 427,
       "includes": [
         "\"guarda.h\"",
         "\"sin_guarda.h\""
@@ -3278,9 +3475,9 @@
       "section": "Preprocesador",
       "language": "c",
       "extension": "c",
-      "description": "Estos archivos demuestran la importancia de las guardas de inclusión en los archivos de cabecera. Incluyen `guarda.h` (que tiene guardas) y `sin_guarda.h` (que no las tiene) dos veces, lo que permite observar cómo las guardas previenen errores de doble inclusión.",
-      "lines": 11,
-      "sizeBytes": 154,
+      "description": "Archivo fuente del subdirectorio proyecto que incluye guarda.h y sin_guarda.h para demostrar doble inclusión.",
+      "lines": 15,
+      "sizeBytes": 371,
       "includes": [
         "\"guarda.h\"",
         "\"sin_guarda.h\""
@@ -3308,9 +3505,9 @@
       "section": "",
       "language": "c-header",
       "extension": "h",
-      "description": "Archivo C-HEADER en 5_compilacion.",
-      "lines": 4,
-      "sizeBytes": 62,
+      "description": "Archivo de cabecera del subdirectorio proyecto que incluye guarda.h y declara la función division.",
+      "lines": 7,
+      "sizeBytes": 265,
       "includes": [
         "\"guarda.h\""
       ],
@@ -3334,9 +3531,9 @@
       "section": "Make",
       "language": "c",
       "extension": "c",
-      "description": "Otro `main` para el trabajo práctico, que llama a `suma_lenta` con un solo par de valores.",
-      "lines": 23,
-      "sizeBytes": 460,
+      "description": "Programa de prueba unitaria simple para verificar el funcionamiento de suma_lenta.",
+      "lines": 27,
+      "sizeBytes": 657,
       "includes": [
         "\"ejercicio.h\"",
         "<stdio.h>"
@@ -3364,9 +3561,9 @@
       "section": "Preprocesador",
       "language": "c",
       "extension": "c",
-      "description": "Estos archivos demuestran la importancia de las guardas de inclusión en los archivos de cabecera. Incluyen `guarda.h` (que tiene guardas) y `sin_guarda.h` (que no las tiene) dos veces, lo que permite observar cómo las guardas previenen errores de doble inclusión.",
-      "lines": 11,
-      "sizeBytes": 154,
+      "description": "Ejemplo que demuestra el efecto de incluir una cabecera sin guardas (sin_guarda.h) dos veces, directa e indirectamente.",
+      "lines": 15,
+      "sizeBytes": 433,
       "includes": [
         "\"guarda.h\"",
         "\"sin_guarda.h\""
@@ -3394,7 +3591,7 @@
       "section": "",
       "language": "asm",
       "extension": "s",
-      "description": "Archivo ASM en 5_compilacion.",
+      "description": "Código ensamblador generado al compilar `separado.c` de forma independiente antes del enlazado.",
       "lines": 23,
       "sizeBytes": 419,
       "includes": [],
@@ -3418,9 +3615,9 @@
       "section": "",
       "language": "c-header",
       "extension": "h",
-      "description": "Archivo C-HEADER en 5_compilacion.",
-      "lines": 4,
-      "sizeBytes": 62,
+      "description": "Archivo de cabecera sin guardas de inclusión (#ifndef/#define/#endif), usado para demostrar problemas de inclusión múltiple.",
+      "lines": 7,
+      "sizeBytes": 356,
       "includes": [
         "\"guarda.h\""
       ],
@@ -3444,9 +3641,9 @@
       "section": "Matrices",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo muestra cómo acceder a los elementos de una matriz utilizando aritmética de punteros en lugar de la sintaxis de corchetes `[][]`.",
-      "lines": 34,
-      "sizeBytes": 924,
+      "description": "Demostración de acceso a elementos de una matriz bidimensional usando aritmética de punteros.",
+      "lines": 36,
+      "sizeBytes": 1042,
       "includes": [
         "<stdio.h>"
       ],
@@ -3454,11 +3651,50 @@
         "main"
       ],
       "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic aritmetica.c -o aritmetica",
-      "diagrams": [],
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "6_matrices/aritmetica.dibu",
+          "title": "aritmetica.dibu (dibu)"
+        }
+      ],
       "tags": [
         "6_matrices",
         "c",
-        "Matrices"
+        "Matrices",
+        "dibu"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "6_matrices/aritmetica.dibu",
+      "path": "6_matrices/aritmetica.dibu",
+      "name": "aritmetica.dibu",
+      "title": "Aritmetica",
+      "category": "6_matrices",
+      "categoryTitle": "6. Matrices",
+      "subfolder": "",
+      "section": "",
+      "language": "dibu",
+      "extension": "dibu",
+      "description": "Representación row-major de una matriz 2D en memoria lineal",
+      "lines": 11,
+      "sizeBytes": 262,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "6_matrices/aritmetica.dibu",
+          "title": "aritmetica"
+        }
+      ],
+      "tags": [
+        "6_matrices",
+        "dibu"
       ],
       "hasTodo": false
     },
@@ -3473,9 +3709,9 @@
       "section": "Matrices",
       "language": "c",
       "extension": "c",
-      "description": "Un ejemplo simple que inicializa una matriz de 3x3 con valores del 0 al 8 y luego la imprime en la consola.",
-      "lines": 23,
-      "sizeBytes": 393,
+      "description": "Carga secuencial e impresión formateada de una matriz estática de 3x3 enteros.",
+      "lines": 30,
+      "sizeBytes": 684,
       "includes": [
         "<stdio.h>"
       ],
@@ -3502,9 +3738,9 @@
       "section": "Matrices",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo define una función `imprimir_matriz` que toma una matriz como argumento. Para que funcione, el tamaño de la columna debe ser una constante de preprocesador.",
-      "lines": 37,
-      "sizeBytes": 659,
+      "description": "Ejemplo de pasaje de una matriz bidimensional a una función fijando la dimensión de columnas con una macro.",
+      "lines": 41,
+      "sizeBytes": 953,
       "includes": [
         "<stdio.h>"
       ],
@@ -3532,9 +3768,9 @@
       "section": "Matrices",
       "language": "c",
       "extension": "c",
-      "description": "Similar a `matrix_1.c`, pero la función `imprimir_matriz` toma el número de columnas como un argumento, lo que es una característica de C99 (arreglos de longitud variable). También muestra una forma alternativa de imprimir la matriz tratándola como un solo arreglo unidimensional.",
-      "lines": 45,
-      "sizeBytes": 891,
+      "description": "Pasaje de matrices usando VLA en parámetros (C99+) y recorrido lineal mediante cast a puntero simple (int *).",
+      "lines": 50,
+      "sizeBytes": 1305,
       "includes": [
         "<stdio.h>"
       ],
@@ -3563,9 +3799,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Operaciones con matrices",
-      "lines": 97,
-      "sizeBytes": 1913,
+      "description": "Implementación de operaciones básicas sobre matrices cuadradas: suma, producto por escalar, transpuesta y traza.",
+      "lines": 99,
+      "sizeBytes": 2050,
       "includes": [
         "<stdio.h>"
       ],
@@ -3596,9 +3832,9 @@
       "section": "Matrices",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo demuestra cómo calcular el número de filas, columnas y elementos totales de una matriz utilizando el operador `sizeof`.",
-      "lines": 31,
-      "sizeBytes": 954,
+      "description": "Cálculo de dimensiones (filas, columnas y total de elementos) de una matriz estática usando sizeof.",
+      "lines": 33,
+      "sizeBytes": 1078,
       "includes": [
         "<stdio.h>"
       ],
@@ -3625,9 +3861,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 7_punteros.",
-      "lines": 52,
-      "sizeBytes": 1950,
+      "description": "Demostración de comportamiento indefinido al leer y modificar variables vecinas en el stack mediante aritmética de punteros.",
+      "lines": 54,
+      "sizeBytes": 2099,
       "includes": [
         "<stdio.h>"
       ],
@@ -3653,9 +3889,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Archivo C en 7_punteros.",
-      "lines": 16,
-      "sizeBytes": 407,
+      "description": "Ejemplo de puntero constante a dato constante (const int *const) que falla intencionalmente al intentar modificar el valor apuntado.",
+      "lines": 18,
+      "sizeBytes": 562,
       "includes": [
         "<stdio.h>"
       ],
@@ -3681,9 +3917,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Punteros a punteros (doble indirección)",
-      "lines": 64,
-      "sizeBytes": 1479,
+      "description": "Demostración de punteros a punteros (doble indirección) para reservar memoria, intercambiar punteros y manejar arreglos de cadenas.",
+      "lines": 66,
+      "sizeBytes": 1635,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>",
@@ -3713,9 +3949,9 @@
       "section": "Punteros",
       "language": "c",
       "extension": "c",
-      "description": "Estos ejemplos muestran una técnica para \"esconder\" una cadena de texto dentro de números enteros de 64 bits. Luego, al convertir la dirección de las variables a un puntero a `char`, se puede imprimir la cadena.",
-      "lines": 11,
-      "sizeBytes": 236,
+      "description": "Reinterpretación de variables locales uint64_t en el stack como cadena de texto mediante cast de puntero a (char *).",
+      "lines": 15,
+      "sizeBytes": 586,
       "includes": [
         "<stdint.h>",
         "<stdio.h>"
@@ -3743,9 +3979,9 @@
       "section": "Punteros",
       "language": "c",
       "extension": "c",
-      "description": "Estos ejemplos muestran una técnica para \"esconder\" una cadena de texto dentro de números enteros de 64 bits. Luego, al convertir la dirección de las variables a un puntero a `char`, se puede imprimir la cadena.",
-      "lines": 13,
-      "sizeBytes": 278,
+      "description": "Reinterpretación de la representación binaria de un struct de enteros uint64_t como cadena de caracteres ASCII mediante cast de puntero.",
+      "lines": 17,
+      "sizeBytes": 649,
       "includes": [
         "<stdint.h>",
         "<stdio.h>"
@@ -3773,9 +4009,9 @@
       "section": "Punteros",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo demuestra el uso de punteros dobles para modificar punteros en una función. La función `indirecto` toma dos punteros dobles y hace que el primero apunte a lo que apunta el segundo.",
-      "lines": 21,
-      "sizeBytes": 356,
+      "description": "Ejemplo de indirección con doble puntero (char **) para reasignar a qué cadena apunta un puntero desde una función.",
+      "lines": 28,
+      "sizeBytes": 940,
       "includes": [
         "<stdio.h>"
       ],
@@ -3784,11 +4020,50 @@
         "main"
       ],
       "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic indirecto.c -o indirecto",
-      "diagrams": [],
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "7_punteros/indirecto.dibu",
+          "title": "indirecto.dibu (dibu)"
+        }
+      ],
       "tags": [
         "7_punteros",
         "c",
-        "Punteros"
+        "Punteros",
+        "dibu"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/indirecto.dibu",
+      "path": "7_punteros/indirecto.dibu",
+      "name": "indirecto.dibu",
+      "title": "Indirecto",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "",
+      "language": "dibu",
+      "extension": "dibu",
+      "description": "Pila de llamadas mostrando modificación mediante punteros dobles",
+      "lines": 16,
+      "sizeBytes": 514,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "7_punteros/indirecto.dibu",
+          "title": "indirecto"
+        }
+      ],
+      "tags": [
+        "7_punteros",
+        "dibu"
       ],
       "hasTodo": false
     },
@@ -3803,9 +4078,9 @@
       "section": "Punteros",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo explora el acceso a la memoria más allá de los límites reservados con `malloc`. Se reserva un solo byte y luego se itera mucho más allá de ese límite para observar el comportamiento del programa en esta situación. TODO: REVISAR",
-      "lines": 16,
-      "sizeBytes": 295,
+      "description": "Demostración de acceso fuera de límites (out-of-bounds) sobre memoria dinámica reservada con malloc.",
+      "lines": 19,
+      "sizeBytes": 580,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -3820,7 +4095,7 @@
         "c",
         "Punteros"
       ],
-      "hasTodo": true
+      "hasTodo": false
     },
     {
       "id": "7_punteros/ptr.c",
@@ -3833,9 +4108,9 @@
       "section": "Punteros",
       "language": "c",
       "extension": "c",
-      "description": "Un ejemplo simple de punteros. Muestra cómo declarar un puntero, asignarle la dirección de una variable y cómo modificar el valor de la variable a través del puntero.",
-      "lines": 18,
-      "sizeBytes": 418,
+      "description": "Ejemplo básico de punteros e indirección que incluye intencionalmente una operación inválida (multiplicar un puntero).",
+      "lines": 22,
+      "sizeBytes": 708,
       "includes": [
         "<stdio.h>"
       ],
@@ -3862,9 +4137,9 @@
       "section": "Punteros a Funciones",
       "language": "c",
       "extension": "c",
-      "description": "Un ejemplo de punteros a funciones. Define un tipo `f_operacion_t` para un puntero a una función que toma dos enteros y devuelve un entero. La función `selectora` devuelve un puntero a `suma` o `resta` según el carácter de entrada.",
-      "lines": 60,
-      "sizeBytes": 923,
+      "description": "Uso de typedef para punteros a función y función selectora que retorna un puntero a función según un operador.",
+      "lines": 66,
+      "sizeBytes": 1379,
       "includes": [
         "<stdio.h>"
       ],
@@ -3896,9 +4171,9 @@
       "section": "Punteros a Funciones",
       "language": "c",
       "extension": "c",
-      "description": "Un ejemplo más simple de puntero a función. Un puntero a función se asigna directamente a la dirección de la función `resta` y luego se usa para llamar a la función.",
-      "lines": 35,
-      "sizeBytes": 496,
+      "description": "Ejemplo de punteros a función y paso de funciones como argumento (callback) a otra función.",
+      "lines": 42,
+      "sizeBytes": 978,
       "includes": [
         "<stdio.h>"
       ],
@@ -3929,9 +4204,9 @@
       "section": "Punteros a Funciones",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo muestra cómo usar la función `qsort` de la biblioteca estándar para ordenar un arreglo. Se definen dos funciones de comparación, `compara_menor_mayor` y `compara_mayor_menor`, que se pasan a `qsort` para controlar el orden.",
-      "lines": 33,
-      "sizeBytes": 621,
+      "description": "Ordenamiento de un arreglo de enteros con qsort usando punteros genéricos (const void *) y funciones comparadoras como callbacks.",
+      "lines": 38,
+      "sizeBytes": 1035,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -3962,9 +4237,9 @@
       "section": "Punteros a Funciones",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo demuestra el manejo de señales en C. La función `signal` se usa para registrar un \"manejador\" (`handler`) para la señal `SIGUSR1`. El programa entra en un lazo infinito y cuando recibe la señal `SIGUSR1`, se ejecuta el manejador.",
-      "lines": 26,
-      "sizeBytes": 430,
+      "description": "Registro de un manejador de señales POSIX (SIGUSR1) pasando un puntero a función a signal().",
+      "lines": 30,
+      "sizeBytes": 782,
       "includes": [
         "<signal.h>",
         "<stdio.h>",
@@ -3995,9 +4270,9 @@
       "section": "Punteros",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo contiene una función `swap` genérica que puede intercambiar los valores de dos variables de cualquier tipo. Usa `memcpy` y `malloc` para realizar el intercambio. El `main` de este archivo parece no estar relacionado y muestra el alcance de las variables. TODO: REVISAR",
-      "lines": 32,
-      "sizeBytes": 472,
+      "description": "Implementación de intercambio genérico (swap) con punteros void * y memcpy, más ejemplo de ámbito (scope) de variables.",
+      "lines": 37,
+      "sizeBytes": 880,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>",
@@ -4016,7 +4291,7 @@
         "c",
         "Punteros"
       ],
-      "hasTodo": true
+      "hasTodo": false
     },
     {
       "id": "8_archivos/archivo",
@@ -4029,7 +4304,7 @@
       "section": "",
       "language": "text",
       "extension": "sin-ext",
-      "description": "Archivo TEXT en 8_archivos.",
+      "description": "Archivo de datos de texto de prueba utilizado por los ejemplos de lectura y escritura de archivos.",
       "lines": 3,
       "sizeBytes": 87,
       "includes": [],
@@ -4053,9 +4328,9 @@
       "section": "Archivos",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo muestra cómo abrir y leer un archivo carácter por carácter. Además, demuestra el uso de `perror` y `errno` para un manejo robusto de archivos.",
-      "lines": 25,
-      "sizeBytes": 477,
+      "description": "Ejemplo de lectura de archivo carácter por carácter y manejo de errores con errno, strerror y perror.",
+      "lines": 32,
+      "sizeBytes": 1019,
       "includes": [
         "<errno.h>",
         "<stdio.h>",
@@ -4084,9 +4359,9 @@
       "section": "Archivos",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo demuestra cómo abrir un archivo en modo escritura, interactuando con el usuario para recibir datos. Incluye un manejo de errores para `fopen`, mostrando cómo asegurar que el archivo se abra correctamente.",
-      "lines": 19,
-      "sizeBytes": 299,
+      "description": "Apertura de archivo en modo escritura, verificación de puntero NULL con perror y cierre con fclose.",
+      "lines": 24,
+      "sizeBytes": 597,
       "includes": [
         "<errno.h>",
         "<math.h>",
@@ -4116,9 +4391,9 @@
       "section": "Archivos",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo ilustra el comportamiento del sistema de archivos al intentar escribir en un archivo de solo lectura. Demuestra cómo `errno` y `strerror` pueden usarse para obtener información detallada sobre el estado de las operaciones.",
-      "lines": 19,
-      "sizeBytes": 328,
+      "description": "Demostración de fallo al abrir un archivo en modo escritura e inspección del código errno con strerror y perror.",
+      "lines": 24,
+      "sizeBytes": 690,
       "includes": [
         "<errno.h>",
         "<math.h>",
@@ -4148,9 +4423,9 @@
       "section": "Archivos",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo abre un archivo en modo escritura y escribe un mensaje en él. Incluye manejo de errores tanto para la apertura como para la escritura en el archivo.",
-      "lines": 22,
-      "sizeBytes": 453,
+      "description": "Escritura de texto en un archivo usando fprintf con control de errores en apertura y escritura.",
+      "lines": 27,
+      "sizeBytes": 756,
       "includes": [
         "<errno.h>",
         "<math.h>",
@@ -4180,9 +4455,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Trabajo con archivos binarios",
-      "lines": 105,
-      "sizeBytes": 2388,
+      "description": "Serialización y deserialización de arreglos de structs en archivos binarios usando fwrite, fread, fseek y ftell.",
+      "lines": 106,
+      "sizeBytes": 2524,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>",
@@ -4212,9 +4487,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Lectura y escritura de archivos CSV",
-      "lines": 114,
-      "sizeBytes": 2421,
+      "description": "Escritura y lectura de registros de personas en formato CSV usando fprintf, fgets y strtok.",
+      "lines": 115,
+      "sizeBytes": 2534,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>",
@@ -4244,7 +4519,7 @@
       "section": "",
       "language": "text",
       "extension": "sin-ext",
-      "description": "Archivo TEXT en 8_archivos.",
+      "description": "Archivo de entrada de texto para probar lectura secuencial y manejo de flujos en `8_archivos`.",
       "lines": 0,
       "sizeBytes": 0,
       "includes": [],
@@ -4268,7 +4543,7 @@
       "section": "",
       "language": "text",
       "extension": "txt",
-      "description": "Archivo TEXT en 8_archivos.",
+      "description": "Archivo de texto de ejemplo usado para demostrar mensajes y manejo de errores en operaciones con archivos.",
       "lines": 0,
       "sizeBytes": 0,
       "includes": [],
@@ -4292,7 +4567,7 @@
       "section": "",
       "language": "text",
       "extension": "sin-ext",
-      "description": "Archivo TEXT en 8_archivos.",
+      "description": "Archivo de prueba destinado a los ejemplos de lectura de archivos en C.",
       "lines": 2,
       "sizeBytes": 22,
       "includes": [],
@@ -4316,7 +4591,7 @@
       "section": "",
       "language": "text",
       "extension": "sin-ext",
-      "description": "Archivo TEXT en 8_archivos.",
+      "description": "Archivo de salida generado como referencia para los ejemplos de escritura en disco.",
       "lines": 4,
       "sizeBytes": 164,
       "includes": [],
@@ -4340,9 +4615,9 @@
       "section": "Argumentos",
       "language": "c",
       "extension": "c",
-      "description": "Un ejemplo más avanzado de manejo de argumentos. Muestra cómo convertir un argumento de cadena a un número usando `strtol`, e incluye validación de la conversión. También demuestra una función `implacable` que procesa una cadena.",
-      "lines": 51,
-      "sizeBytes": 958,
+      "description": "Uso de argc y argv para validar cantidad de argumentos, recorrer memoria e interpretar un entero con strtol.",
+      "lines": 59,
+      "sizeBytes": 1619,
       "includes": [
         "<ctype.h>",
         "<errno.h>",
@@ -4374,9 +4649,9 @@
       "section": "Argumentos",
       "language": "c",
       "extension": "c",
-      "description": "Este es un ejemplo básico de cómo acceder a los argumentos de la línea de comandos. Itera sobre `argv` y muestra cada argumento.",
-      "lines": 12,
-      "sizeBytes": 195,
+      "description": "Ejemplo mínimo de lectura y listado de argumentos de línea de comandos usando argc y argv.",
+      "lines": 16,
+      "sizeBytes": 481,
       "includes": [
         "<stdio.h>"
       ],
@@ -4403,9 +4678,9 @@
       "section": "Argumentos",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo muestra cómo implementar una bandera simple, en este caso `--help`. El programa revisa los argumentos y si encuentra `--help`, muestra un mensaje de ayuda y termina.",
-      "lines": 16,
-      "sizeBytes": 403,
+      "description": "Detección de una bandera de línea de comandos (--help) mediante argc, argv y strcmp.",
+      "lines": 19,
+      "sizeBytes": 573,
       "includes": [
         "<stdio.h>",
         "<string.h>"
@@ -4433,9 +4708,9 @@
       "section": "Argumentos",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo enseña cómo acceder a las variables de entorno del sistema. Itera sobre el arreglo `envp` y muestra todas las variables de entorno.",
-      "lines": 13,
-      "sizeBytes": 213,
+      "description": "Acceso e impresión de las variables de entorno del proceso mediante el tercer parámetro envp de main.",
+      "lines": 17,
+      "sizeBytes": 488,
       "includes": [
         "<stdio.h>"
       ],
@@ -4462,9 +4737,9 @@
       "section": "Argumentos",
       "language": "c",
       "extension": "c",
-      "description": "Un ejemplo simple que muestra el número total de argumentos pasados al programa y luego los lista.",
-      "lines": 13,
-      "sizeBytes": 223,
+      "description": "Muestra el total de argumentos recibidos (argc) y el contenido de cada elemento de argv.",
+      "lines": 17,
+      "sizeBytes": 482,
       "includes": [
         "<stdio.h>"
       ],
@@ -4491,9 +4766,9 @@
       "section": "Arreglos",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo toma dos números como argumentos de línea de comandos, los convierte a enteros usando `atoi`, los suma y muestra el resultado. Incluye manejo de errores para la cantidad de argumentos.",
-      "lines": 20,
-      "sizeBytes": 447,
+      "description": "Suma de dos enteros recibidos como argumentos de línea de comandos usando argc, argv y atoi.",
+      "lines": 23,
+      "sizeBytes": 637,
       "includes": [
         "<stdio.h>",
         "<stdlib.h>"
@@ -4521,9 +4796,9 @@
       "section": "",
       "language": "c",
       "extension": "c",
-      "description": "Procesamiento de opciones largas (estilo --opcion)",
-      "lines": 108,
-      "sizeBytes": 2584,
+      "description": "Parseo manual de opciones largas de línea de comandos (--help, --verbose, --input, --output) sobre argc/argv.",
+      "lines": 109,
+      "sizeBytes": 2716,
       "includes": [
         "<stdbool.h>",
         "<stdio.h>",
@@ -4553,9 +4828,9 @@
       "section": "Benchmark",
       "language": "c",
       "extension": "c",
-      "description": "Este es un programa de benchmark simple. Realiza un cálculo intensivo en un lazo anidado para medir el rendimiento. Toma un número de la línea de comandos y lo usa en los cálculos.",
-      "lines": 18,
-      "sizeBytes": 677,
+      "description": "Programa de benchmark con bucles anidados (10^9 iteraciones) que acumula un entero pasado por argumento en un arreglo de 10.000 elementos para medir rendimiento y optimizaciones del compilador.",
+      "lines": 21,
+      "sizeBytes": 1084,
       "includes": [
         "\"stdint.h\"",
         "\"stdio.h\"",
@@ -4646,9 +4921,9 @@
       "section": "Varios",
       "language": "c",
       "extension": "c",
-      "description": "Este ejemplo contiene una función para sumar la diagonal principal de una matriz cuadrada. La función `sumar_diagonal_principal` toma una matriz y su dimensión como entrada y devuelve la suma de los elementos de la diagonal.",
-      "lines": 25,
-      "sizeBytes": 568,
+      "description": "Calcula la suma de los elementos de la diagonal principal de una matriz cuadrada de dimensión fija DIM.",
+      "lines": 28,
+      "sizeBytes": 835,
       "includes": [
         "<stdio.h>"
       ],

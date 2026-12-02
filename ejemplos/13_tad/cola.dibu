@@ -1,0 +1,9 @@
+# Cola lineal (FIFO) mostrando frente y final
+- id: cola-fifo
+  type: queue
+  title: Cola FIFO (frente y final)
+  variant: linear
+  capacity: 6
+  frontIndex: 1
+  rearIndex: 3
+  values: ["", 10, 20, 30]

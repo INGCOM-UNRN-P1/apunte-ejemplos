@@ -1,0 +1,9 @@
+@startuml
+title Ciclo de vida de un puntero colgante (dangling pointer)
+[*] --> NoInicializado : int *p;
+NoInicializado --> Valido : p = malloc(sizeof(int))
+Valido --> Colgante : free(p) sin p = NULL
+Colgante --> ErrorUB : *p = 42 (Comportamiento indefinido)
+Valido --> Seguro : free(p); p = NULL;
+Seguro --> [*]
+@enduml
