@@ -1,0 +1,4524 @@
+{
+  "generatedAt": "2026-12-02T15:25:17.559486+00:00",
+  "totalExamples": 150,
+  "categories": [
+    {
+      "id": "1_base",
+      "title": "1. Base y conceptos iniciales",
+      "count": 7
+    },
+    {
+      "id": "2_gradual",
+      "title": "2. Gradual y herramientas de C",
+      "count": 5
+    },
+    {
+      "id": "3_funciones",
+      "title": "3. Funciones y alcances",
+      "count": 7
+    },
+    {
+      "id": "4_secuencias",
+      "title": "4. Secuencias, arreglos y cadenas",
+      "count": 12
+    },
+    {
+      "id": "5_compilacion",
+      "title": "5. Proceso de compilación",
+      "count": 34
+    },
+    {
+      "id": "6_matrices",
+      "title": "6. Matrices",
+      "count": 6
+    },
+    {
+      "id": "7_punteros",
+      "title": "7. Punteros y memoria",
+      "count": 13
+    },
+    {
+      "id": "8_archivos",
+      "title": "8. Manejo de archivos",
+      "count": 11
+    },
+    {
+      "id": "9_argumentos",
+      "title": "9. Argumentos de línea de comandos",
+      "count": 7
+    },
+    {
+      "id": "10_enums",
+      "title": "10. Enumeraciones",
+      "count": 3
+    },
+    {
+      "id": "11_memoria",
+      "title": "11. Memoria dinámica",
+      "count": 22
+    },
+    {
+      "id": "12_complejidad",
+      "title": "12. Complejidad algorítmica",
+      "count": 5
+    },
+    {
+      "id": "13_tad",
+      "title": "13. Tipos Abstractos de Datos (TAD)",
+      "count": 5
+    },
+    {
+      "id": "14_estructuras",
+      "title": "14. Estructuras de datos",
+      "count": 4
+    },
+    {
+      "id": "15_recursividad",
+      "title": "15. Recursividad",
+      "count": 7
+    },
+    {
+      "id": "general",
+      "title": "General y varios",
+      "count": 2
+    }
+  ],
+  "examples": [
+    {
+      "id": "10_enums/dias_semana.c",
+      "path": "10_enums/dias_semana.c",
+      "name": "dias_semana.c",
+      "title": "Dias semana",
+      "category": "10_enums",
+      "categoryTitle": "10. Enumeraciones",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Uso práctico de enumeraciones: días de la semana",
+      "lines": 76,
+      "sizeBytes": 1472,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "es_dia_laboral",
+        "dia_siguiente",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic dias_semana.c -o dias_semana",
+      "diagrams": [],
+      "tags": [
+        "10_enums",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "10_enums/enum_mask.c",
+      "path": "10_enums/enum_mask.c",
+      "name": "enum_mask.c",
+      "title": "Enum mask",
+      "category": "10_enums",
+      "categoryTitle": "10. Enumeraciones",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 10_enums.",
+      "lines": 86,
+      "sizeBytes": 3072,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "verificar_permiso",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic enum_mask.c -o enum_mask",
+      "diagrams": [],
+      "tags": [
+        "10_enums",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "10_enums/estados.c",
+      "path": "10_enums/estados.c",
+      "name": "estados.c",
+      "title": "Estados",
+      "category": "10_enums",
+      "categoryTitle": "10. Enumeraciones",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Enumeraciones para máquinas de estado",
+      "lines": 115,
+      "sizeBytes": 2325,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "inicializar_dispositivo",
+        "encender",
+        "pausar",
+        "reanudar",
+        "apagar",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic estados.c -o estados",
+      "diagrams": [],
+      "tags": [
+        "10_enums",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/alv_overflow.c",
+      "path": "11_memoria/alv_overflow.c",
+      "name": "alv_overflow.c",
+      "title": "Alv overflow",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 39,
+      "sizeBytes": 1091,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "consumi_stack",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic alv_overflow.c -o alv_overflow",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/dangling.c",
+      "path": "11_memoria/dangling.c",
+      "name": "dangling.c",
+      "title": "Dangling",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 61,
+      "sizeBytes": 2068,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic dangling.c -o dangling",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/frag.c",
+      "path": "11_memoria/frag.c",
+      "name": "frag.c",
+      "title": "Frag",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 81,
+      "sizeBytes": 2610,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic frag.c -o frag",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/free_stack.c",
+      "path": "11_memoria/free_stack.c",
+      "name": "free_stack.c",
+      "title": "Free stack",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 29,
+      "sizeBytes": 1166,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic free_stack.c -o free_stack",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/fuga_memoria.c",
+      "path": "11_memoria/fuga_memoria.c",
+      "name": "fuga_memoria.c",
+      "title": "Fuga memoria",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Ejemplo de fuga de memoria (memory leak)",
+      "lines": 98,
+      "sizeBytes": 2179,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "funcion_con_fuga",
+        "funcion_sin_fuga",
+        "destruir_registro_mal",
+        "destruir_registro_bien",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic fuga_memoria.c -o fuga_memoria",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/maloco.c",
+      "path": "11_memoria/maloco.c",
+      "name": "maloco.c",
+      "title": "Maloco",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "Memoria Dinámica",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo muestra el uso de `calloc` y `realloc` para manejar memoria dinámica. Se reserva memoria para un arreglo, se rellena con valores, se imprime, y luego se redimensiona con `realloc` a un tamaño mayor y menor.",
+      "lines": 44,
+      "sizeBytes": 812,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "rellena",
+        "imprime",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic maloco.c -o maloco",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c",
+        "Memoria Dinámica"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/matriz_casts.c",
+      "path": "11_memoria/matriz_casts.c",
+      "name": "matriz_casts.c",
+      "title": "Matriz casts",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 96,
+      "sizeBytes": 3592,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic matriz_casts.c -o matriz_casts",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/matriz_jagged.c",
+      "path": "11_memoria/matriz_jagged.c",
+      "name": "matriz_jagged.c",
+      "title": "Matriz jagged",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 128,
+      "sizeBytes": 3932,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<time.h>"
+      ],
+      "functions": [
+        "main",
+        "llenar_matriz_jagged",
+        "imprimir_matriz_jagged"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic matriz_jagged.c -o matriz_jagged",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/matriz_simulada.c",
+      "path": "11_memoria/matriz_simulada.c",
+      "name": "matriz_simulada.c",
+      "title": "Matriz simulada",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 95,
+      "sizeBytes": 3107,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main",
+        "llenar_matriz",
+        "imprimir_matriz"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic matriz_simulada.c -o matriz_simulada",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/matriz_vla.c",
+      "path": "11_memoria/matriz_vla.c",
+      "name": "matriz_vla.c",
+      "title": "Matriz vla",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 95,
+      "sizeBytes": 3269,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main",
+        "llenar_matriz",
+        "imprimir_matriz"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic matriz_vla.c -o matriz_vla",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/memcpy.c",
+      "path": "11_memoria/memcpy.c",
+      "name": "memcpy.c",
+      "title": "Memcpy",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 32,
+      "sizeBytes": 659,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic memcpy.c -o memcpy",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/memoria_fail.c",
+      "path": "11_memoria/memoria_fail.c",
+      "name": "memoria_fail.c",
+      "title": "Memoria fail",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 29,
+      "sizeBytes": 698,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic memoria_fail.c -o memoria_fail",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/memoria_max.c",
+      "path": "11_memoria/memoria_max.c",
+      "name": "memoria_max.c",
+      "title": "Memoria max",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 135,
+      "sizeBytes": 4318,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic memoria_max.c -o memoria_max",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/memset.c",
+      "path": "11_memoria/memset.c",
+      "name": "memset.c",
+      "title": "Memset",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 11,
+      "sizeBytes": 168,
+      "includes": [
+        "<stdio.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic memset.c -o memset",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/nuke.c",
+      "path": "11_memoria/nuke.c",
+      "name": "nuke.c",
+      "title": "Nuke",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "Memoria",
+      "language": "c",
+      "extension": "c",
+      "description": "Este programa demuestra el efecto de la asignación continua de memoria en un lazo. En cada iteración, duplica la cantidad de memoria reservada con `malloc`, mostrando cómo se puede consumir la memoria disponible del sistema.",
+      "lines": 15,
+      "sizeBytes": 266,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic nuke.c -o nuke",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c",
+        "Memoria"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/overlap.c",
+      "path": "11_memoria/overlap.c",
+      "name": "overlap.c",
+      "title": "Overlap",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 61,
+      "sizeBytes": 2365,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic overlap.c -o overlap",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/reloco.c",
+      "path": "11_memoria/reloco.c",
+      "name": "reloco.c",
+      "title": "Reloco",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "Memoria Dinámica",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo contiene varias demostraciones sobre el manejo de memoria. Incluye un lazo que explora la escritura en la memoria, una función recursiva para observar el comportamiento de la pila, y un bloque que demuestra el uso de `malloc`, `memcpy` y `memset`. TODO: REVISAR",
+      "lines": 61,
+      "sizeBytes": 1131,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "rellena",
+        "imprime",
+        "alvin",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic reloco.c -o reloco",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c",
+        "Memoria Dinámica"
+      ],
+      "hasTodo": true
+    },
+    {
+      "id": "11_memoria/segmentos.c",
+      "path": "11_memoria/segmentos.c",
+      "name": "segmentos.c",
+      "title": "Segmentos",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 11_memoria.",
+      "lines": 108,
+      "sizeBytes": 2942,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "compara_direcciones",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic segmentos.c -o segmentos",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/stack.c",
+      "path": "11_memoria/stack.c",
+      "name": "stack.c",
+      "title": "Stack",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "Memoria",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo explora el ciclo de vida de las variables en la pila (stack). La `funcionA` muestra lo que sucede al devolver un puntero a una variable local. Las otras funciones, `funcionB`, `funcionC` y `funcionD`, ilustran el estado de las variables locales no inicializadas. TODO: REVISAR",
+      "lines": 38,
+      "sizeBytes": 550,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "funcionB",
+        "funcionC",
+        "funcionD",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic stack.c -o stack",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c",
+        "Memoria"
+      ],
+      "hasTodo": true
+    },
+    {
+      "id": "11_memoria/stack_2.c",
+      "path": "11_memoria/stack_2.c",
+      "name": "stack_2.c",
+      "title": "Stack 2",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "Memoria",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo explora el uso de variables locales en la pila. Las funciones `func_1` y `func_2` utilizan variables locales en sus cálculos para mostrar cómo el estado de la pila puede influir en los resultados. TODO: REVISAR",
+      "lines": 46,
+      "sizeBytes": 872,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "func_1",
+        "func_2",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic stack_2.c -o stack_2",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c",
+        "Memoria"
+      ],
+      "hasTodo": true
+    },
+    {
+      "id": "11_memoria/ulimit",
+      "path": "11_memoria/ulimit",
+      "name": "ulimit",
+      "title": "Ulimit",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "",
+      "language": "text",
+      "extension": "sin-ext",
+      "description": "Archivo TEXT en 11_memoria.",
+      "lines": 5,
+      "sizeBytes": 91,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "text"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "11_memoria/void.c",
+      "path": "11_memoria/void.c",
+      "name": "void.c",
+      "title": "Void",
+      "category": "11_memoria",
+      "categoryTitle": "11. Memoria dinámica",
+      "subfolder": "",
+      "section": "Memoria Dinámica",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo demuestra el uso de punteros `void` con `malloc` para una gestión de memoria genérica. Ilustra cómo se puede reservar memoria, convertirla a un tipo específico para su uso, y explora el comportamiento de `free` al ser llamado con un puntero desplazado. TODO: REVISAR",
+      "lines": 27,
+      "sizeBytes": 525,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic void.c -o void",
+      "diagrams": [],
+      "tags": [
+        "11_memoria",
+        "c",
+        "Memoria Dinámica"
+      ],
+      "hasTodo": true
+    },
+    {
+      "id": "12_complejidad/burbuja.c",
+      "path": "12_complejidad/burbuja.c",
+      "name": "burbuja.c",
+      "title": "Burbuja",
+      "category": "12_complejidad",
+      "categoryTitle": "12. Complejidad algorítmica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Ordenamiento burbuja - O(n²) Demuestra una complejidad temporal cuadrática",
+      "lines": 57,
+      "sizeBytes": 1248,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "bubble_sort",
+        "imprimir_arreglo",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic burbuja.c -o burbuja",
+      "diagrams": [],
+      "tags": [
+        "12_complejidad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "12_complejidad/busqueda_binaria.c",
+      "path": "12_complejidad/busqueda_binaria.c",
+      "name": "busqueda_binaria.c",
+      "title": "Busqueda binaria",
+      "category": "12_complejidad",
+      "categoryTitle": "12. Complejidad algorítmica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Búsqueda binaria - O(log n) Demuestra una complejidad temporal logarítmica",
+      "lines": 67,
+      "sizeBytes": 1435,
+      "includes": [
+        "<stdio.h>",
+        "<time.h>"
+      ],
+      "functions": [
+        "busqueda_binaria",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic busqueda_binaria.c -o busqueda_binaria",
+      "diagrams": [],
+      "tags": [
+        "12_complejidad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "12_complejidad/busqueda_lineal.c",
+      "path": "12_complejidad/busqueda_lineal.c",
+      "name": "busqueda_lineal.c",
+      "title": "Busqueda lineal",
+      "category": "12_complejidad",
+      "categoryTitle": "12. Complejidad algorítmica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Búsqueda lineal - O(n) Demuestra una complejidad temporal lineal",
+      "lines": 51,
+      "sizeBytes": 1112,
+      "includes": [
+        "<stdio.h>",
+        "<time.h>"
+      ],
+      "functions": [
+        "busqueda_lineal",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic busqueda_lineal.c -o busqueda_lineal",
+      "diagrams": [],
+      "tags": [
+        "12_complejidad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "12_complejidad/comparacion.c",
+      "path": "12_complejidad/comparacion.c",
+      "name": "comparacion.c",
+      "title": "Comparacion",
+      "category": "12_complejidad",
+      "categoryTitle": "12. Complejidad algorítmica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Comparación de complejidades Visualiza el crecimiento de diferentes complejidades",
+      "lines": 31,
+      "sizeBytes": 900,
+      "includes": [
+        "<math.h>",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "comparar_complejidades",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic comparacion.c -o comparacion",
+      "diagrams": [],
+      "tags": [
+        "12_complejidad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "12_complejidad/constante.c",
+      "path": "12_complejidad/constante.c",
+      "name": "constante.c",
+      "title": "Constante",
+      "category": "12_complejidad",
+      "categoryTitle": "12. Complejidad algorítmica",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Operaciones de tiempo constante - O(1) Demuestra complejidad constante",
+      "lines": 43,
+      "sizeBytes": 977,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "obtener_elemento",
+        "asignar_elemento",
+        "suma_simple",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic constante.c -o constante",
+      "diagrams": [],
+      "tags": [
+        "12_complejidad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "13_tad/cola.c",
+      "path": "13_tad/cola.c",
+      "name": "cola.c",
+      "title": "Cola",
+      "category": "13_tad",
+      "categoryTitle": "13. Tipos Abstractos de Datos (TAD)",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "TAD Cola (Queue) - Implementación con lista enlazada",
+      "lines": 167,
+      "sizeBytes": 3020,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "cola_vacia",
+        "cola_tamano",
+        "cola_encolar",
+        "cola_desencolar",
+        "cola_frente",
+        "cola_destruir",
+        "cola_imprimir",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic cola.c -o cola",
+      "diagrams": [],
+      "tags": [
+        "13_tad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "13_tad/lista_enlazada.c",
+      "path": "13_tad/lista_enlazada.c",
+      "name": "lista_enlazada.c",
+      "title": "Lista enlazada",
+      "category": "13_tad",
+      "categoryTitle": "13. Tipos Abstractos de Datos (TAD)",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "TAD Lista Enlazada Simple Estructura de datos dinámica básica",
+      "lines": 149,
+      "sizeBytes": 2888,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "lista_agregar_inicio",
+        "lista_agregar_final",
+        "lista_eliminar_inicio",
+        "lista_imprimir",
+        "lista_destruir",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic lista_enlazada.c -o lista_enlazada",
+      "diagrams": [],
+      "tags": [
+        "13_tad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "13_tad/pila.c",
+      "path": "13_tad/pila.c",
+      "name": "pila.c",
+      "title": "Pila",
+      "category": "13_tad",
+      "categoryTitle": "13. Tipos Abstractos de Datos (TAD)",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "TAD Pila (Stack) - Implementación con lista enlazada",
+      "lines": 148,
+      "sizeBytes": 2697,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "pila_vacia",
+        "pila_tamano",
+        "pila_apilar",
+        "pila_desapilar",
+        "pila_tope",
+        "pila_destruir",
+        "pila_imprimir",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic pila.c -o pila",
+      "diagrams": [],
+      "tags": [
+        "13_tad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "13_tad/secuencia_dinamica.c",
+      "path": "13_tad/secuencia_dinamica.c",
+      "name": "secuencia_dinamica.c",
+      "title": "Secuencia dinamica",
+      "category": "13_tad",
+      "categoryTitle": "13. Tipos Abstractos de Datos (TAD)",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "TAD Secuencia - Implementación Dinámica Usa memoria dinámica con redimensionamiento automático",
+      "lines": 126,
+      "sizeBytes": 2598,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "secuencia_destruir",
+        "secuencia_redimensionar",
+        "secuencia_agregar",
+        "secuencia_obtener",
+        "secuencia_imprimir",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic secuencia_dinamica.c -o secuencia_dinamica",
+      "diagrams": [],
+      "tags": [
+        "13_tad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "13_tad/secuencia_estatica.c",
+      "path": "13_tad/secuencia_estatica.c",
+      "name": "secuencia_estatica.c",
+      "title": "Secuencia estatica",
+      "category": "13_tad",
+      "categoryTitle": "13. Tipos Abstractos de Datos (TAD)",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "TAD Secuencia - Implementación Estática Usa un arreglo de tamaño fijo",
+      "lines": 108,
+      "sizeBytes": 2222,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "secuencia_crear",
+        "secuencia_longitud",
+        "secuencia_llena",
+        "secuencia_agregar",
+        "secuencia_obtener",
+        "secuencia_modificar",
+        "secuencia_imprimir",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic secuencia_estatica.c -o secuencia_estatica",
+      "diagrams": [],
+      "tags": [
+        "13_tad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "14_estructuras/pila_calculadora.c",
+      "path": "14_estructuras/pila_calculadora.c",
+      "name": "pila_calculadora.c",
+      "title": "Pila calculadora",
+      "category": "14_estructuras",
+      "categoryTitle": "14. Estructuras de datos",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Calculadora RPN usando una pila",
+      "lines": 151,
+      "sizeBytes": 3011,
+      "includes": [
+        "<ctype.h>",
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "pila_inicializar",
+        "pila_vacia",
+        "pila_llena",
+        "pila_push",
+        "pila_pop",
+        "evaluar_rpn",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic pila_calculadora.c -o pila_calculadora",
+      "diagrams": [],
+      "tags": [
+        "14_estructuras",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "14_estructuras/segmentos.c",
+      "path": "14_estructuras/segmentos.c",
+      "name": "segmentos.c",
+      "title": "Segmentos",
+      "category": "14_estructuras",
+      "categoryTitle": "14. Estructuras de datos",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 14_estructuras.",
+      "lines": 29,
+      "sizeBytes": 735,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic segmentos.c -o segmentos",
+      "diagrams": [],
+      "tags": [
+        "14_estructuras",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "14_estructuras/segura_struct.c",
+      "path": "14_estructuras/segura_struct.c",
+      "name": "segura_struct.c",
+      "title": "Segura struct",
+      "category": "14_estructuras",
+      "categoryTitle": "14. Estructuras de datos",
+      "subfolder": "",
+      "section": "Estructuras",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo define una estructura `cadena_t` para manejar cadenas de forma más segura, almacenando la capacidad junto con el puntero a los datos. También muestra el uso de `enum` para definir tipos enumerados.",
+      "lines": 47,
+      "sizeBytes": 708,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "liberar",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic segura_struct.c -o segura_struct",
+      "diagrams": [],
+      "tags": [
+        "14_estructuras",
+        "c",
+        "Estructuras"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "14_estructuras/sorted.c",
+      "path": "14_estructuras/sorted.c",
+      "name": "sorted.c",
+      "title": "Sorted",
+      "category": "14_estructuras",
+      "categoryTitle": "14. Estructuras de datos",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 14_estructuras.",
+      "lines": 143,
+      "sizeBytes": 4541,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "compara_direcciones",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic sorted.c -o sorted",
+      "diagrams": [],
+      "tags": [
+        "14_estructuras",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "15_recursividad/ackermann.c",
+      "path": "15_recursividad/ackermann.c",
+      "name": "ackermann.c",
+      "title": "Ackermann",
+      "category": "15_recursividad",
+      "categoryTitle": "15. Recursividad",
+      "subfolder": "",
+      "section": "Recursividad",
+      "language": "c",
+      "extension": "c",
+      "description": "Implementación de la función de Ackermann, un ejemplo clásico de una función recursiva que no es primitivamente recursiva. Crece muy rápidamente y es una excelente manera de observar el comportamiento de la pila con recursividad profunda.",
+      "lines": 27,
+      "sizeBytes": 479,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "ackermann",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic ackermann.c -o ackermann",
+      "diagrams": [],
+      "tags": [
+        "15_recursividad",
+        "c",
+        "Recursividad"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "15_recursividad/backtracking.c",
+      "path": "15_recursividad/backtracking.c",
+      "name": "backtracking.c",
+      "title": "Backtracking",
+      "category": "15_recursividad",
+      "categoryTitle": "15. Recursividad",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Backtracking: Generación de combinaciones",
+      "lines": 121,
+      "sizeBytes": 2655,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "imprimir_arreglo",
+        "combinaciones",
+        "permutar",
+        "es_seguro",
+        "n_reinas",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic backtracking.c -o backtracking",
+      "diagrams": [],
+      "tags": [
+        "15_recursividad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "15_recursividad/busqueda_binaria_rec.c",
+      "path": "15_recursividad/busqueda_binaria_rec.c",
+      "name": "busqueda_binaria_rec.c",
+      "title": "Busqueda binaria rec",
+      "category": "15_recursividad",
+      "categoryTitle": "15. Recursividad",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Búsqueda binaria recursiva",
+      "lines": 121,
+      "sizeBytes": 2482,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "busqueda_binaria_rec",
+        "buscar",
+        "merge",
+        "merge_sort",
+        "imprimir_arreglo",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic busqueda_binaria_rec.c -o busqueda_binaria_rec",
+      "diagrams": [],
+      "tags": [
+        "15_recursividad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "15_recursividad/factorial.c",
+      "path": "15_recursividad/factorial.c",
+      "name": "factorial.c",
+      "title": "Factorial",
+      "category": "15_recursividad",
+      "categoryTitle": "15. Recursividad",
+      "subfolder": "",
+      "section": "Recursividad",
+      "language": "c",
+      "extension": "c",
+      "description": "Una implementación recursiva de la función factorial.",
+      "lines": 25,
+      "sizeBytes": 368,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "factorial",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic factorial.c -o factorial",
+      "diagrams": [],
+      "tags": [
+        "15_recursividad",
+        "c",
+        "Recursividad"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "15_recursividad/fibonacci.c",
+      "path": "15_recursividad/fibonacci.c",
+      "name": "fibonacci.c",
+      "title": "Fibonacci",
+      "category": "15_recursividad",
+      "categoryTitle": "15. Recursividad",
+      "subfolder": "",
+      "section": "Recursividad",
+      "language": "c",
+      "extension": "c",
+      "description": "Una implementación recursiva para calcular un término de la secuencia de Fibonacci. Es útil para analizar la complejidad y eficiencia de los algoritmos recursivos.",
+      "lines": 35,
+      "sizeBytes": 608,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "fibonacci",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic fibonacci.c -o fibonacci",
+      "diagrams": [],
+      "tags": [
+        "15_recursividad",
+        "c",
+        "Recursividad"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "15_recursividad/hanoi.c",
+      "path": "15_recursividad/hanoi.c",
+      "name": "hanoi.c",
+      "title": "Hanoi",
+      "category": "15_recursividad",
+      "categoryTitle": "15. Recursividad",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Torres de Hanoi - Ejemplo clásico de recursión",
+      "lines": 43,
+      "sizeBytes": 1060,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "hanoi",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic hanoi.c -o hanoi",
+      "diagrams": [],
+      "tags": [
+        "15_recursividad",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "15_recursividad/suma.c",
+      "path": "15_recursividad/suma.c",
+      "name": "suma.c",
+      "title": "Suma",
+      "category": "15_recursividad",
+      "categoryTitle": "15. Recursividad",
+      "subfolder": "",
+      "section": "Recursividad",
+      "language": "c",
+      "extension": "c",
+      "description": "Contiene dos funciones recursivas: `factorial` y `suma`. El `main` solo usa `factorial`. La función `suma` calcula la suma de los números desde `n` hasta 1 e imprime el flujo de la recursión.",
+      "lines": 68,
+      "sizeBytes": 1252,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "factorial",
+        "suma",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic suma.c -o suma",
+      "diagrams": [],
+      "tags": [
+        "15_recursividad",
+        "c",
+        "Recursividad"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "1_base/condicionales.c",
+      "path": "1_base/condicionales.c",
+      "name": "condicionales.c",
+      "title": "Condicionales",
+      "category": "1_base",
+      "categoryTitle": "1. Base y conceptos iniciales",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Estructuras de control condicionales",
+      "lines": 57,
+      "sizeBytes": 1018,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic condicionales.c -o condicionales",
+      "diagrams": [],
+      "tags": [
+        "1_base",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "1_base/for.c",
+      "path": "1_base/for.c",
+      "name": "for.c",
+      "title": "For",
+      "category": "1_base",
+      "categoryTitle": "1. Base y conceptos iniciales",
+      "subfolder": "",
+      "section": "Base",
+      "language": "c",
+      "extension": "c",
+      "description": "Este archivo muestra cuatro ejemplos diferentes de lazos `for`: un lazo básico, un lazo con múltiples variables de control, un lazo `for` sin cuerpo y un lazo infinito con una condición de ruptura.",
+      "lines": 33,
+      "sizeBytes": 760,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic for.c -o for",
+      "diagrams": [],
+      "tags": [
+        "1_base",
+        "c",
+        "Base"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "1_base/hola.c",
+      "path": "1_base/hola.c",
+      "name": "hola.c",
+      "title": "Hola",
+      "category": "1_base",
+      "categoryTitle": "1. Base y conceptos iniciales",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 1_base.",
+      "lines": 9,
+      "sizeBytes": 105,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic hola.c -o hola",
+      "diagrams": [],
+      "tags": [
+        "1_base",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "1_base/lazos.c",
+      "path": "1_base/lazos.c",
+      "name": "lazos.c",
+      "title": "Lazos",
+      "category": "1_base",
+      "categoryTitle": "1. Base y conceptos iniciales",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Lazos (lazos) en C",
+      "lines": 62,
+      "sizeBytes": 1250,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic lazos.c -o lazos",
+      "diagrams": [],
+      "tags": [
+        "1_base",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "1_base/main.c",
+      "path": "1_base/main.c",
+      "name": "main.c",
+      "title": "Main",
+      "category": "1_base",
+      "categoryTitle": "1. Base y conceptos iniciales",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 1_base.",
+      "lines": 8,
+      "sizeBytes": 130,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic main.c -o main",
+      "diagrams": [],
+      "tags": [
+        "1_base",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "1_base/operadores.c",
+      "path": "1_base/operadores.c",
+      "name": "operadores.c",
+      "title": "Operadores",
+      "category": "1_base",
+      "categoryTitle": "1. Base y conceptos iniciales",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Operadores aritméticos, lógicos y relacionales",
+      "lines": 44,
+      "sizeBytes": 1405,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic operadores.c -o operadores",
+      "diagrams": [],
+      "tags": [
+        "1_base",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "1_base/variables.c",
+      "path": "1_base/variables.c",
+      "name": "variables.c",
+      "title": "Variables",
+      "category": "1_base",
+      "categoryTitle": "1. Base y conceptos iniciales",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Tipos de datos básicos y variables en C",
+      "lines": 39,
+      "sizeBytes": 1039,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic variables.c -o variables",
+      "diagrams": [],
+      "tags": [
+        "1_base",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "2_gradual/donut.c",
+      "path": "2_gradual/donut.c",
+      "name": "donut.c",
+      "title": "Donut",
+      "category": "2_gradual",
+      "categoryTitle": "2. Gradual y herramientas de C",
+      "subfolder": "",
+      "section": "Código Ofuscado",
+      "language": "c",
+      "extension": "c",
+      "description": "Un ejemplo clásico de código ofuscado. Este programa, a pesar de su apariencia confusa, genera una animación de un donut girando en 3D en la terminal.",
+      "lines": 41,
+      "sizeBytes": 1295,
+      "includes": [],
+      "functions": [],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic donut.c -o donut",
+      "diagrams": [],
+      "tags": [
+        "2_gradual",
+        "c",
+        "Código Ofuscado"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "2_gradual/donut2.c",
+      "path": "2_gradual/donut2.c",
+      "name": "donut2.c",
+      "title": "Donut2",
+      "category": "2_gradual",
+      "categoryTitle": "2. Gradual y herramientas de C",
+      "subfolder": "",
+      "section": "Código Ofuscado",
+      "language": "c",
+      "extension": "c",
+      "description": "Otra versión del donut en C, aún más ofuscada y con algunas características adicionales.",
+      "lines": 110,
+      "sizeBytes": 2825,
+      "includes": [],
+      "functions": [],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic donut2.c -o donut2",
+      "diagrams": [],
+      "tags": [
+        "2_gradual",
+        "c",
+        "Código Ofuscado"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "2_gradual/entrada_salida.c",
+      "path": "2_gradual/entrada_salida.c",
+      "name": "entrada_salida.c",
+      "title": "Entrada salida",
+      "category": "2_gradual",
+      "categoryTitle": "2. Gradual y herramientas de C",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Entrada y salida básica en C",
+      "lines": 56,
+      "sizeBytes": 1176,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic entrada_salida.c -o entrada_salida",
+      "diagrams": [],
+      "tags": [
+        "2_gradual",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "2_gradual/side_effects.c",
+      "path": "2_gradual/side_effects.c",
+      "name": "side_effects.c",
+      "title": "Side effects",
+      "category": "2_gradual",
+      "categoryTitle": "2. Gradual y herramientas de C",
+      "subfolder": "",
+      "section": "Comportamiento Indefinido",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo demuestra el concepto de código inalcanzable. La función `suma` tiene una sentencia `printf` después de la declaración `return`, mostrando que cualquier código después de un `return` en una función no será ejecutado.",
+      "lines": 15,
+      "sizeBytes": 222,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "suma",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic side_effects.c -o side_effects",
+      "diagrams": [],
+      "tags": [
+        "2_gradual",
+        "c",
+        "Comportamiento Indefinido"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "2_gradual/stack2.c",
+      "path": "2_gradual/stack2.c",
+      "name": "stack2.c",
+      "title": "Stack2",
+      "category": "2_gradual",
+      "categoryTitle": "2. Gradual y herramientas de C",
+      "subfolder": "",
+      "section": "Comportamiento Indefinido",
+      "language": "c",
+      "extension": "c",
+      "description": "Similar a `memoria/stack.c`, este ejemplo explora el resultado de devolver un puntero a una variable local. La función `puntero_a_cadena` devuelve un puntero a un arreglo en la pila, ilustrando el ciclo de vida de la memoria de la pila. TODO: REVISAR",
+      "lines": 13,
+      "sizeBytes": 189,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic stack2.c -o stack2",
+      "diagrams": [],
+      "tags": [
+        "2_gradual",
+        "c",
+        "Comportamiento Indefinido"
+      ],
+      "hasTodo": true
+    },
+    {
+      "id": "3_funciones/ejemplo.c",
+      "path": "3_funciones/ejemplo.c",
+      "name": "ejemplo.c",
+      "title": "Ejemplo",
+      "category": "3_funciones",
+      "categoryTitle": "3. Funciones y alcances",
+      "subfolder": "",
+      "section": "Recursividad",
+      "language": "c",
+      "extension": "c",
+      "description": "Una función recursiva simple que calcula la suma de los números desde `valor` hasta 1. Imprime mensajes para mostrar el flujo de la recursividad.",
+      "lines": 27,
+      "sizeBytes": 469,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "funcion",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic ejemplo.c -o ejemplo",
+      "diagrams": [],
+      "tags": [
+        "3_funciones",
+        "c",
+        "Recursividad"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "3_funciones/estatico.c",
+      "path": "3_funciones/estatico.c",
+      "name": "estatico.c",
+      "title": "Estatico",
+      "category": "3_funciones",
+      "categoryTitle": "3. Funciones y alcances",
+      "subfolder": "",
+      "section": "Funciones",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo ilustra el uso de variables estáticas dentro de una función. La variable `veces` se declara como `static`, por lo que conserva su valor entre llamadas a la función `incremento`.",
+      "lines": 20,
+      "sizeBytes": 349,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "incremento",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic estatico.c -o estatico",
+      "diagrams": [],
+      "tags": [
+        "3_funciones",
+        "c",
+        "Funciones"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "3_funciones/parametros.c",
+      "path": "3_funciones/parametros.c",
+      "name": "parametros.c",
+      "title": "Parametros",
+      "category": "3_funciones",
+      "categoryTitle": "3. Funciones y alcances",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Paso de parámetros por valor",
+      "lines": 63,
+      "sizeBytes": 1162,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "intentar_modificar",
+        "suma",
+        "maximo",
+        "factorial",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic parametros.c -o parametros",
+      "diagrams": [],
+      "tags": [
+        "3_funciones",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "3_funciones/retorno_multiple.c",
+      "path": "3_funciones/retorno_multiple.c",
+      "name": "retorno_multiple.c",
+      "title": "Retorno multiple",
+      "category": "3_funciones",
+      "categoryTitle": "3. Funciones y alcances",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Simulando retorno múltiple con punteros",
+      "lines": 86,
+      "sizeBytes": 1860,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "division_entera",
+        "raiz_cuadrada_entera",
+        "min_max",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic retorno_multiple.c -o retorno_multiple",
+      "diagrams": [],
+      "tags": [
+        "3_funciones",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "3_funciones/scopes.c",
+      "path": "3_funciones/scopes.c",
+      "name": "scopes.c",
+      "title": "Scopes",
+      "category": "3_funciones",
+      "categoryTitle": "3. Funciones y alcances",
+      "subfolder": "",
+      "section": "Ámbito (Scope)",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo muestra cómo las variables declaradas dentro de bloques `{}` tienen un ámbito local a ese bloque. También ilustra el estado de una variable no inicializada.",
+      "lines": 17,
+      "sizeBytes": 207,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic scopes.c -o scopes",
+      "diagrams": [],
+      "tags": [
+        "3_funciones",
+        "c",
+        "Ámbito (Scope)"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "3_funciones/scopes_2.c",
+      "path": "3_funciones/scopes_2.c",
+      "name": "scopes_2.c",
+      "title": "Scopes 2",
+      "category": "3_funciones",
+      "categoryTitle": "3. Funciones y alcances",
+      "subfolder": "",
+      "section": "Ámbito (Scope)",
+      "language": "c",
+      "extension": "c",
+      "description": "Un ejemplo más complejo de ámbito de variables, que involucra variables globales, locales y estáticas. Muestra cómo el compilador resuelve a qué variable se refiere cada nombre según el ámbito.",
+      "lines": 34,
+      "sizeBytes": 704,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main",
+        "procedimiento"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic scopes_2.c -o scopes_2",
+      "diagrams": [],
+      "tags": [
+        "3_funciones",
+        "c",
+        "Ámbito (Scope)"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "3_funciones/scoping.c",
+      "path": "3_funciones/scoping.c",
+      "name": "scoping.c",
+      "title": "Scoping",
+      "category": "3_funciones",
+      "categoryTitle": "3. Funciones y alcances",
+      "subfolder": "",
+      "section": "Ámbito (Scope)",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo ilustra el \"ocultamiento de nombres\" (name hiding). Dentro del lazo `for`, se declara una nueva variable `a` que oculta la `a` del ámbito exterior.",
+      "lines": 18,
+      "sizeBytes": 271,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic scoping.c -o scoping",
+      "diagrams": [],
+      "tags": [
+        "3_funciones",
+        "c",
+        "Ámbito (Scope)"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "4_secuencias/alv.c",
+      "path": "4_secuencias/alv.c",
+      "name": "alv.c",
+      "title": "Alv",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "Arreglos",
+      "language": "c",
+      "extension": "c",
+      "description": "Estos ejemplos muestran el uso de \"Arreglos de Longitud Variable\" (Variable Length Arrays o VLAs), una característica de C99. El tamaño del arreglo se determina en tiempo de ejecución a partir de la entrada del usuario. Luego, imprime el tamaño del arreglo en bytes.",
+      "lines": 15,
+      "sizeBytes": 286,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic alv.c -o alv",
+      "diagrams": [],
+      "tags": [
+        "4_secuencias",
+        "c",
+        "Arreglos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "4_secuencias/alv_2.c",
+      "path": "4_secuencias/alv_2.c",
+      "name": "alv_2.c",
+      "title": "Alv 2",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "Arreglos",
+      "language": "c",
+      "extension": "c",
+      "description": "Estos ejemplos muestran el uso de \"Arreglos de Longitud Variable\" (Variable Length Arrays o VLAs), una característica de C99. El tamaño del arreglo se determina en tiempo de ejecución a partir de la entrada del usuario. Luego, imprime el tamaño del arreglo en bytes.",
+      "lines": 14,
+      "sizeBytes": 285,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic alv_2.c -o alv_2",
+      "diagrams": [],
+      "tags": [
+        "4_secuencias",
+        "c",
+        "Arreglos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "4_secuencias/arreglo_size.c",
+      "path": "4_secuencias/arreglo_size.c",
+      "name": "arreglo_size.c",
+      "title": "Arreglo size",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "Arreglos",
+      "language": "c",
+      "extension": "c",
+      "description": "Estos ejemplos muestran una función que ordena una cadena de caracteres alfabéticamente. La función `ordena_caracteres` toma un arreglo de caracteres y lo ordena en el lugar. El `main` demuestra cómo usar la función y también explora el comportamiento al pasar un literal de cadena a una función que lo modifica. TODO: REVISAR",
+      "lines": 44,
+      "sizeBytes": 1160,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "ordena_caracteres",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic arreglo_size.c -o arreglo_size",
+      "diagrams": [],
+      "tags": [
+        "4_secuencias",
+        "c",
+        "Arreglos"
+      ],
+      "hasTodo": true
+    },
+    {
+      "id": "4_secuencias/busqueda.c",
+      "path": "4_secuencias/busqueda.c",
+      "name": "busqueda.c",
+      "title": "Busqueda",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Búsqueda en arreglos",
+      "lines": 93,
+      "sizeBytes": 1877,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "buscar_lineal",
+        "esta_ordenado",
+        "contar_ocurrencias",
+        "indice_maximo",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic busqueda.c -o busqueda",
+      "diagrams": [],
+      "tags": [
+        "4_secuencias",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "4_secuencias/cadenas.c",
+      "path": "4_secuencias/cadenas.c",
+      "name": "cadenas.c",
+      "title": "Cadenas",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "Arreglos",
+      "language": "c",
+      "extension": "c",
+      "description": "Estos ejemplos muestran una función que ordena una cadena de caracteres alfabéticamente. La función `ordena_caracteres` toma un arreglo de caracteres y lo ordena en el lugar. El `main` demuestra cómo usar la función y también explora el comportamiento al pasar un literal de cadena a una función que lo modifica. TODO: REVISAR",
+      "lines": 46,
+      "sizeBytes": 708,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "imprime",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic cadenas.c -o cadenas",
+      "diagrams": [],
+      "tags": [
+        "4_secuencias",
+        "c",
+        "Arreglos"
+      ],
+      "hasTodo": true
+    },
+    {
+      "id": "4_secuencias/decay.c",
+      "path": "4_secuencias/decay.c",
+      "name": "decay.c",
+      "title": "Decay",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "Arreglos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo ilustra el concepto de \"degradación de arreglos\" (array decay). Cuando un arreglo se pasa a una función, se \"degrada\" a un puntero al primer elemento. Esto significa que `sizeof` dentro de la función devuelve el tamaño de un puntero, no el tamaño total del arreglo.",
+      "lines": 28,
+      "sizeBytes": 570,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "largo",
+        "imprime",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic decay.c -o decay",
+      "diagrams": [],
+      "tags": [
+        "4_secuencias",
+        "c",
+        "Arreglos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "4_secuencias/degradacion.c",
+      "path": "4_secuencias/degradacion.c",
+      "name": "degradacion.c",
+      "title": "Degradacion",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "Arreglos",
+      "language": "c",
+      "extension": "c",
+      "description": "Otro ejemplo de degradación de arreglos. La función `generador` recibe un arreglo de caracteres y al imprimir su `sizeof` se observa que es el tamaño de un puntero. La función modifica el primer carácter del arreglo, demostrando que el cambio se refleja en el `main`.",
+      "lines": 18,
+      "sizeBytes": 325,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "generador",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic degradacion.c -o degradacion",
+      "diagrams": [],
+      "tags": [
+        "4_secuencias",
+        "c",
+        "Arreglos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "4_secuencias/imprimidor.c",
+      "path": "4_secuencias/imprimidor.c",
+      "name": "imprimidor.c",
+      "title": "Imprimidor",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "Arreglos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo muestra una función `imprimidor` que imprime los caracteres de una cadena junto con su índice, hasta que encuentra el carácter nulo.",
+      "lines": 26,
+      "sizeBytes": 480,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "imprimidor",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic imprimidor.c -o imprimidor",
+      "diagrams": [],
+      "tags": [
+        "4_secuencias",
+        "c",
+        "Arreglos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "4_secuencias/limites.c",
+      "path": "4_secuencias/limites.c",
+      "name": "limites.c",
+      "title": "Limites",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "Arreglos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo explora el comportamiento de los arreglos cuando se accede a índices fuera de sus límites definidos. El lazo `for` itera más allá del tamaño del arreglo para mostrar la importancia de un manejo cuidadoso de los límites. TODO: REVISAR",
+      "lines": 18,
+      "sizeBytes": 312,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic limites.c -o limites",
+      "diagrams": [],
+      "tags": [
+        "4_secuencias",
+        "c",
+        "Arreglos"
+      ],
+      "hasTodo": true
+    },
+    {
+      "id": "4_secuencias/ordenamiento.c",
+      "path": "4_secuencias/ordenamiento.c",
+      "name": "ordenamiento.c",
+      "title": "Ordenamiento",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Algoritmos de ordenamiento simples",
+      "lines": 79,
+      "sizeBytes": 1634,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "imprimir_arreglo",
+        "ordenar_seleccion",
+        "ordenar_insercion",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic ordenamiento.c -o ordenamiento",
+      "diagrams": [],
+      "tags": [
+        "4_secuencias",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "4_secuencias/side.c",
+      "path": "4_secuencias/side.c",
+      "name": "side.c",
+      "title": "Side",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "Arreglos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo presenta una función `maximo` que, además de encontrar el valor máximo en un arreglo, utiliza el primer elemento del mismo para almacenar dicho máximo. El `main` muestra el estado del arreglo antes y después de la llamada para ilustrar este interesante efecto secundario.",
+      "lines": 35,
+      "sizeBytes": 666,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "maximo",
+        "imprime",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic side.c -o side",
+      "diagrams": [],
+      "tags": [
+        "4_secuencias",
+        "c",
+        "Arreglos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "4_secuencias/size_of.c",
+      "path": "4_secuencias/size_of.c",
+      "name": "size_of.c",
+      "title": "Size of",
+      "category": "4_secuencias",
+      "categoryTitle": "4. Secuencias, arreglos y cadenas",
+      "subfolder": "",
+      "section": "Arreglos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo imprime el tamaño en bytes de varios tipos de datos fundamentales en C: `char`, `int`, `float`, `double` y `long long`. Es útil para entender cómo se almacena cada tipo en la memoria.",
+      "lines": 13,
+      "sizeBytes": 364,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic size_of.c -o size_of",
+      "diagrams": [],
+      "tags": [
+        "4_secuencias",
+        "c",
+        "Arreglos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/Makefile",
+      "path": "5_compilacion/Makefile",
+      "name": "Makefile",
+      "title": "Makefile",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "makefile",
+      "extension": "sin-ext",
+      "description": "Variables generales",
+      "lines": 48,
+      "sizeBytes": 1015,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "makefile"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/definir.c",
+      "path": "5_compilacion/definir.c",
+      "name": "definir.c",
+      "title": "Definir",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "Preprocesador",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo muestra el uso de las directivas de preprocesador `#define` y `#ifndef`. Define una constante `MAXIMUS` y luego define `MAX` solo si no ha sido definido antes.",
+      "lines": 12,
+      "sizeBytes": 195,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "cd 5_compilacion && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c",
+        "Preprocesador"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/ejercicio.c",
+      "path": "5_compilacion/ejercicio.c",
+      "name": "ejercicio.c",
+      "title": "Ejercicio",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "Make",
+      "language": "c",
+      "extension": "c",
+      "description": "Contiene la función `suma_lenta`, que suma dos números usando lazos `while` en lugar del operador `+`. Es parte de un ejemplo de `Makefile` para un trabajo práctico.",
+      "lines": 31,
+      "sizeBytes": 674,
+      "includes": [],
+      "functions": [
+        "suma_lenta"
+      ],
+      "compileCmd": "cd 5_compilacion && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c",
+        "Make"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/ejercicio.h",
+      "path": "5_compilacion/ejercicio.h",
+      "name": "ejercicio.h",
+      "title": "Ejercicio",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "c-header",
+      "extension": "h",
+      "description": "Trabajo Practico 1 - Ejercicio Profesor Martín René Vilugrón - mrvilugron@unrn.edu.ar Programación 1 - Ingenieria en Computación - UNRN Andina Cohorte 2024",
+      "lines": 24,
+      "sizeBytes": 733,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c-header"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/expandido.s",
+      "path": "5_compilacion/expandido.s",
+      "name": "expandido.s",
+      "title": "Expandido",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "asm",
+      "extension": "s",
+      "description": "Archivo ASM en 5_compilacion.",
+      "lines": 114,
+      "sizeBytes": 7638,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "asm"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/funciones.c",
+      "path": "5_compilacion/funciones.c",
+      "name": "funciones.c",
+      "title": "Funciones",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "Make",
+      "language": "c",
+      "extension": "c",
+      "description": "Una función `saludar` simple, diseñada para ser compilada por separado y enlazada con un `main` como parte de un ejemplo de `Makefile` de complejidad media.",
+      "lines": 7,
+      "sizeBytes": 105,
+      "includes": [
+        "\"funciones.h\"",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "saludar"
+      ],
+      "compileCmd": "cd 5_compilacion && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c",
+        "Make"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/funciones.h",
+      "path": "5_compilacion/funciones.h",
+      "name": "funciones.h",
+      "title": "Funciones",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "c-header",
+      "extension": "h",
+      "description": "Archivo C-HEADER en 5_compilacion.",
+      "lines": 6,
+      "sizeBytes": 65,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c-header"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/guarda.h",
+      "path": "5_compilacion/guarda.h",
+      "name": "guarda.h",
+      "title": "Guarda",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "c-header",
+      "extension": "h",
+      "description": "Archivo C-HEADER en 5_compilacion.",
+      "lines": 10,
+      "sizeBytes": 184,
+      "includes": [
+        "\"sin_guarda.h\""
+      ],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c-header"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/hola.c",
+      "path": "5_compilacion/hola.c",
+      "name": "hola.c",
+      "title": "Hola",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "Base",
+      "language": "c",
+      "extension": "c",
+      "description": "Una versión modificada de \"Hola Mundo\" donde la llamada a `printf` está comentada. Se utiliza para mostrar cómo el compilador puede generar un ejecutable que realiza operaciones internas sin producir salida visible.",
+      "lines": 9,
+      "sizeBytes": 105,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "cd 5_compilacion && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c",
+        "Base"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/hola.s",
+      "path": "5_compilacion/hola.s",
+      "name": "hola.s",
+      "title": "Hola",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "asm",
+      "extension": "s",
+      "description": "Archivo ASM en 5_compilacion.",
+      "lines": 42,
+      "sizeBytes": 632,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "asm"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/loop.c",
+      "path": "5_compilacion/loop.c",
+      "name": "loop.c",
+      "title": "Loop",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "Preprocesador",
+      "language": "c",
+      "extension": "c",
+      "description": "Un ejemplo simple de un lazo que suma los elementos de un arreglo. Se usa para demostrar la diferencia en el código ensamblador generado con y sin optimizaciones del compilador.",
+      "lines": 24,
+      "sizeBytes": 384,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "cd 5_compilacion && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c",
+        "Preprocesador"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/macros.c",
+      "path": "5_compilacion/macros.c",
+      "name": "macros.c",
+      "title": "Macros",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Macros del preprocesador",
+      "lines": 78,
+      "sizeBytes": 2073,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "cd 5_compilacion && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/main.c",
+      "path": "5_compilacion/main.c",
+      "name": "main.c",
+      "title": "Main",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Trabajo Practico 1 - Ejercicio Profesor Martín René Vilugrón - mrvilugron@unrn.edu.ar Programación 1 - Ingenieria en Computación - UNRN Andina Cohorte 2024",
+      "lines": 42,
+      "sizeBytes": 944,
+      "includes": [
+        "\"ejercicio.h\"",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "cd 5_compilacion && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/maradona.c",
+      "path": "5_compilacion/maradona.c",
+      "name": "maradona.c",
+      "title": "Maradona",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "Compilación",
+      "language": "c",
+      "extension": "c",
+      "description": "Un ejemplo de código ofuscado en C. Usa macros `#define` para reemplazar palabras clave de C con la letra \"e\" repetida, mostrando las capacidades del preprocesador de una forma creativa.",
+      "lines": 21,
+      "sizeBytes": 587,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [],
+      "compileCmd": "cd 5_compilacion && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c",
+        "Compilación"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/modular/Makefile",
+      "path": "5_compilacion/modular/Makefile",
+      "name": "Makefile",
+      "title": "Makefile",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "modular",
+      "section": "",
+      "language": "makefile",
+      "extension": "sin-ext",
+      "description": "Makefile para compilación modular",
+      "lines": 31,
+      "sizeBytes": 622,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "makefile"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/modular/main.c",
+      "path": "5_compilacion/modular/main.c",
+      "name": "main.c",
+      "title": "Main",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "modular",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Ejemplo de compilación modular Este es el archivo principal",
+      "lines": 32,
+      "sizeBytes": 853,
+      "includes": [
+        "\"matematica.h\"",
+        "\"utilidades.h\"",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "cd 5_compilacion/modular && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/modular/matematica.c",
+      "path": "5_compilacion/modular/matematica.c",
+      "name": "matematica.c",
+      "title": "Matematica",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "modular",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Implementación de funciones matemáticas",
+      "lines": 28,
+      "sizeBytes": 413,
+      "includes": [
+        "\"matematica.h\""
+      ],
+      "functions": [
+        "sumar",
+        "restar",
+        "multiplicar",
+        "dividir"
+      ],
+      "compileCmd": "cd 5_compilacion/modular && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/modular/matematica.h",
+      "path": "5_compilacion/modular/matematica.h",
+      "name": "matematica.h",
+      "title": "Matematica",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "modular",
+      "section": "",
+      "language": "c-header",
+      "extension": "h",
+      "description": "Archivo de cabecera para funciones matemáticas",
+      "lines": 12,
+      "sizeBytes": 255,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c-header"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/modular/utilidades.c",
+      "path": "5_compilacion/modular/utilidades.c",
+      "name": "utilidades.c",
+      "title": "Utilidades",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "modular",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Implementación de utilidades",
+      "lines": 49,
+      "sizeBytes": 752,
+      "includes": [
+        "\"utilidades.h\"",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "saludar",
+        "imprimir_arreglo",
+        "maximo",
+        "minimo"
+      ],
+      "compileCmd": "cd 5_compilacion/modular && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/modular/utilidades.h",
+      "path": "5_compilacion/modular/utilidades.h",
+      "name": "utilidades.h",
+      "title": "Utilidades",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "modular",
+      "section": "",
+      "language": "c-header",
+      "extension": "h",
+      "description": "Archivo de cabecera para utilidades",
+      "lines": 12,
+      "sizeBytes": 263,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c-header"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/normal.s",
+      "path": "5_compilacion/normal.s",
+      "name": "normal.s",
+      "title": "Normal",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "asm",
+      "extension": "s",
+      "description": "Archivo ASM en 5_compilacion.",
+      "lines": 71,
+      "sizeBytes": 4661,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "asm"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/optimiza.c",
+      "path": "5_compilacion/optimiza.c",
+      "name": "optimiza.c",
+      "title": "Optimiza",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "Preprocesador",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo demuestra el concepto de código inalcanzable. La función `suma` tiene una sentencia `printf` después de la declaración `return`, mostrando que cualquier código después de un `return` en una función no será ejecutado.",
+      "lines": 16,
+      "sizeBytes": 208,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "funcion",
+        "main"
+      ],
+      "compileCmd": "cd 5_compilacion && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c",
+        "Preprocesador"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/optimiza.s",
+      "path": "5_compilacion/optimiza.s",
+      "name": "optimiza.s",
+      "title": "Optimiza",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "asm",
+      "extension": "s",
+      "description": "Archivo ASM en 5_compilacion.",
+      "lines": 34,
+      "sizeBytes": 581,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "asm"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/optimiza_base.s",
+      "path": "5_compilacion/optimiza_base.s",
+      "name": "optimiza_base.s",
+      "title": "Optimiza base",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "asm",
+      "extension": "s",
+      "description": "Archivo ASM en 5_compilacion.",
+      "lines": 47,
+      "sizeBytes": 786,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "asm"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/optimiza_optimo.s",
+      "path": "5_compilacion/optimiza_optimo.s",
+      "name": "optimiza_optimo.s",
+      "title": "Optimiza optimo",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "asm",
+      "extension": "s",
+      "description": "Archivo ASM en 5_compilacion.",
+      "lines": 36,
+      "sizeBytes": 641,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "asm"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/preproc.c",
+      "path": "5_compilacion/preproc.c",
+      "name": "preproc.c",
+      "title": "Preproc",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "Compilación",
+      "language": "c",
+      "extension": "c",
+      "description": "Este archivo muestra la salida del preprocesador de C. Las directivas `#` al principio indican el archivo original y el número de línea.",
+      "lines": 12,
+      "sizeBytes": 179,
+      "includes": [],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "cd 5_compilacion && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c",
+        "Compilación"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/preproc.s",
+      "path": "5_compilacion/preproc.s",
+      "name": "preproc.s",
+      "title": "Preproc",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "asm",
+      "extension": "s",
+      "description": "Archivo ASM en 5_compilacion.",
+      "lines": 40,
+      "sizeBytes": 594,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "asm"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/proyecto/main.c",
+      "path": "5_compilacion/proyecto/main.c",
+      "name": "main.c",
+      "title": "Main",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "proyecto",
+      "section": "Base",
+      "language": "c",
+      "extension": "c",
+      "description": "Estos archivos demuestran la importancia de las guardas de inclusión en los archivos de cabecera. Incluyen `guarda.h` (que tiene guardas) y `sin_guarda.h` (que no las tiene) dos veces, lo que permite observar cómo las guardas previenen errores de doble inclusión.",
+      "lines": 11,
+      "sizeBytes": 154,
+      "includes": [
+        "\"guarda.h\"",
+        "\"sin_guarda.h\""
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic main.c -o main",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c",
+        "Base"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/proyecto/matematicas.c",
+      "path": "5_compilacion/proyecto/matematicas.c",
+      "name": "matematicas.c",
+      "title": "Matematicas",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "proyecto",
+      "section": "Preprocesador",
+      "language": "c",
+      "extension": "c",
+      "description": "Estos archivos demuestran la importancia de las guardas de inclusión en los archivos de cabecera. Incluyen `guarda.h` (que tiene guardas) y `sin_guarda.h` (que no las tiene) dos veces, lo que permite observar cómo las guardas previenen errores de doble inclusión.",
+      "lines": 11,
+      "sizeBytes": 154,
+      "includes": [
+        "\"guarda.h\"",
+        "\"sin_guarda.h\""
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic matematicas.c -o matematicas",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c",
+        "Preprocesador"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/proyecto/matematicas.h",
+      "path": "5_compilacion/proyecto/matematicas.h",
+      "name": "matematicas.h",
+      "title": "Matematicas",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "proyecto",
+      "section": "",
+      "language": "c-header",
+      "extension": "h",
+      "description": "Archivo C-HEADER en 5_compilacion.",
+      "lines": 4,
+      "sizeBytes": 62,
+      "includes": [
+        "\"guarda.h\""
+      ],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c-header"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/prueba.c",
+      "path": "5_compilacion/prueba.c",
+      "name": "prueba.c",
+      "title": "Prueba",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "Make",
+      "language": "c",
+      "extension": "c",
+      "description": "Otro `main` para el trabajo práctico, que llama a `suma_lenta` con un solo par de valores.",
+      "lines": 23,
+      "sizeBytes": 460,
+      "includes": [
+        "\"ejercicio.h\"",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "cd 5_compilacion && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c",
+        "Make"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/separado.c",
+      "path": "5_compilacion/separado.c",
+      "name": "separado.c",
+      "title": "Separado",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "Preprocesador",
+      "language": "c",
+      "extension": "c",
+      "description": "Estos archivos demuestran la importancia de las guardas de inclusión en los archivos de cabecera. Incluyen `guarda.h` (que tiene guardas) y `sin_guarda.h` (que no las tiene) dos veces, lo que permite observar cómo las guardas previenen errores de doble inclusión.",
+      "lines": 11,
+      "sizeBytes": 154,
+      "includes": [
+        "\"guarda.h\"",
+        "\"sin_guarda.h\""
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "cd 5_compilacion && make",
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c",
+        "Preprocesador"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/separado.s",
+      "path": "5_compilacion/separado.s",
+      "name": "separado.s",
+      "title": "Separado",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "asm",
+      "extension": "s",
+      "description": "Archivo ASM en 5_compilacion.",
+      "lines": 23,
+      "sizeBytes": 419,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "asm"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "5_compilacion/sin_guarda.h",
+      "path": "5_compilacion/sin_guarda.h",
+      "name": "sin_guarda.h",
+      "title": "Sin guarda",
+      "category": "5_compilacion",
+      "categoryTitle": "5. Proceso de compilación",
+      "subfolder": "",
+      "section": "",
+      "language": "c-header",
+      "extension": "h",
+      "description": "Archivo C-HEADER en 5_compilacion.",
+      "lines": 4,
+      "sizeBytes": 62,
+      "includes": [
+        "\"guarda.h\""
+      ],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "5_compilacion",
+        "c-header"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "6_matrices/aritmetica.c",
+      "path": "6_matrices/aritmetica.c",
+      "name": "aritmetica.c",
+      "title": "Aritmetica",
+      "category": "6_matrices",
+      "categoryTitle": "6. Matrices",
+      "subfolder": "",
+      "section": "Matrices",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo muestra cómo acceder a los elementos de una matriz utilizando aritmética de punteros en lugar de la sintaxis de corchetes `[][]`.",
+      "lines": 34,
+      "sizeBytes": 924,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic aritmetica.c -o aritmetica",
+      "diagrams": [],
+      "tags": [
+        "6_matrices",
+        "c",
+        "Matrices"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "6_matrices/matri.c",
+      "path": "6_matrices/matri.c",
+      "name": "matri.c",
+      "title": "Matri",
+      "category": "6_matrices",
+      "categoryTitle": "6. Matrices",
+      "subfolder": "",
+      "section": "Matrices",
+      "language": "c",
+      "extension": "c",
+      "description": "Un ejemplo simple que inicializa una matriz de 3x3 con valores del 0 al 8 y luego la imprime en la consola.",
+      "lines": 23,
+      "sizeBytes": 393,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic matri.c -o matri",
+      "diagrams": [],
+      "tags": [
+        "6_matrices",
+        "c",
+        "Matrices"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "6_matrices/matrix_1.c",
+      "path": "6_matrices/matrix_1.c",
+      "name": "matrix_1.c",
+      "title": "Matrix 1",
+      "category": "6_matrices",
+      "categoryTitle": "6. Matrices",
+      "subfolder": "",
+      "section": "Matrices",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo define una función `imprimir_matriz` que toma una matriz como argumento. Para que funcione, el tamaño de la columna debe ser una constante de preprocesador.",
+      "lines": 37,
+      "sizeBytes": 659,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "imprimir_matriz",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic matrix_1.c -o matrix_1",
+      "diagrams": [],
+      "tags": [
+        "6_matrices",
+        "c",
+        "Matrices"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "6_matrices/matrix_2.c",
+      "path": "6_matrices/matrix_2.c",
+      "name": "matrix_2.c",
+      "title": "Matrix 2",
+      "category": "6_matrices",
+      "categoryTitle": "6. Matrices",
+      "subfolder": "",
+      "section": "Matrices",
+      "language": "c",
+      "extension": "c",
+      "description": "Similar a `matrix_1.c`, pero la función `imprimir_matriz` toma el número de columnas como un argumento, lo que es una característica de C99 (arreglos de longitud variable). También muestra una forma alternativa de imprimir la matriz tratándola como un solo arreglo unidimensional.",
+      "lines": 45,
+      "sizeBytes": 891,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "imprimir_matriz",
+        "imprimir_matriz_2",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic matrix_2.c -o matrix_2",
+      "diagrams": [],
+      "tags": [
+        "6_matrices",
+        "c",
+        "Matrices"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "6_matrices/operaciones.c",
+      "path": "6_matrices/operaciones.c",
+      "name": "operaciones.c",
+      "title": "Operaciones",
+      "category": "6_matrices",
+      "categoryTitle": "6. Matrices",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Operaciones con matrices",
+      "lines": 97,
+      "sizeBytes": 1913,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "imprimir_matriz",
+        "sumar_matrices",
+        "multiplicar_escalar",
+        "transponer",
+        "traza",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic operaciones.c -o operaciones",
+      "diagrams": [],
+      "tags": [
+        "6_matrices",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "6_matrices/sizes.c",
+      "path": "6_matrices/sizes.c",
+      "name": "sizes.c",
+      "title": "Sizes",
+      "category": "6_matrices",
+      "categoryTitle": "6. Matrices",
+      "subfolder": "",
+      "section": "Matrices",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo demuestra cómo calcular el número de filas, columnas y elementos totales de una matriz utilizando el operador `sizeof`.",
+      "lines": 31,
+      "sizeBytes": 954,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic sizes.c -o sizes",
+      "diagrams": [],
+      "tags": [
+        "6_matrices",
+        "c",
+        "Matrices"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/abuso.c",
+      "path": "7_punteros/abuso.c",
+      "name": "abuso.c",
+      "title": "Abuso",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 7_punteros.",
+      "lines": 52,
+      "sizeBytes": 1950,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic abuso.c -o abuso",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/constantes.c",
+      "path": "7_punteros/constantes.c",
+      "name": "constantes.c",
+      "title": "Constantes",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Archivo C en 7_punteros.",
+      "lines": 16,
+      "sizeBytes": 407,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic constantes.c -o constantes",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/doble_puntero.c",
+      "path": "7_punteros/doble_puntero.c",
+      "name": "doble_puntero.c",
+      "title": "Doble puntero",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Punteros a punteros (doble indirección)",
+      "lines": 64,
+      "sizeBytes": 1479,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "asignar_memoria",
+        "intercambiar_punteros",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic doble_puntero.c -o doble_puntero",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/give.c",
+      "path": "7_punteros/give.c",
+      "name": "give.c",
+      "title": "Give",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "Punteros",
+      "language": "c",
+      "extension": "c",
+      "description": "Estos ejemplos muestran una técnica para \"esconder\" una cadena de texto dentro de números enteros de 64 bits. Luego, al convertir la dirección de las variables a un puntero a `char`, se puede imprimir la cadena.",
+      "lines": 11,
+      "sizeBytes": 236,
+      "includes": [
+        "<stdint.h>",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic give.c -o give",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c",
+        "Punteros"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/give2.c",
+      "path": "7_punteros/give2.c",
+      "name": "give2.c",
+      "title": "Give2",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "Punteros",
+      "language": "c",
+      "extension": "c",
+      "description": "Estos ejemplos muestran una técnica para \"esconder\" una cadena de texto dentro de números enteros de 64 bits. Luego, al convertir la dirección de las variables a un puntero a `char`, se puede imprimir la cadena.",
+      "lines": 13,
+      "sizeBytes": 278,
+      "includes": [
+        "<stdint.h>",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic give2.c -o give2",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c",
+        "Punteros"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/indirecto.c",
+      "path": "7_punteros/indirecto.c",
+      "name": "indirecto.c",
+      "title": "Indirecto",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "Punteros",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo demuestra el uso de punteros dobles para modificar punteros en una función. La función `indirecto` toma dos punteros dobles y hace que el primero apunte a lo que apunta el segundo.",
+      "lines": 21,
+      "sizeBytes": 356,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "indirecto",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic indirecto.c -o indirecto",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c",
+        "Punteros"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/mazazo.c",
+      "path": "7_punteros/mazazo.c",
+      "name": "mazazo.c",
+      "title": "Mazazo",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "Punteros",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo explora el acceso a la memoria más allá de los límites reservados con `malloc`. Se reserva un solo byte y luego se itera mucho más allá de ese límite para observar el comportamiento del programa en esta situación. TODO: REVISAR",
+      "lines": 16,
+      "sizeBytes": 295,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic mazazo.c -o mazazo",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c",
+        "Punteros"
+      ],
+      "hasTodo": true
+    },
+    {
+      "id": "7_punteros/ptr.c",
+      "path": "7_punteros/ptr.c",
+      "name": "ptr.c",
+      "title": "Ptr",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "Punteros",
+      "language": "c",
+      "extension": "c",
+      "description": "Un ejemplo simple de punteros. Muestra cómo declarar un puntero, asignarle la dirección de una variable y cómo modificar el valor de la variable a través del puntero.",
+      "lines": 18,
+      "sizeBytes": 418,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic ptr.c -o ptr",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c",
+        "Punteros"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/puntero.c",
+      "path": "7_punteros/puntero.c",
+      "name": "puntero.c",
+      "title": "Puntero",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "Punteros a Funciones",
+      "language": "c",
+      "extension": "c",
+      "description": "Un ejemplo de punteros a funciones. Define un tipo `f_operacion_t` para un puntero a una función que toma dos enteros y devuelve un entero. La función `selectora` devuelve un puntero a `suma` o `resta` según el carácter de entrada.",
+      "lines": 60,
+      "sizeBytes": 923,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "operar",
+        "imprime",
+        "suma",
+        "resta",
+        "selectora",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic puntero.c -o puntero",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c",
+        "Punteros a Funciones"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/puntero2.c",
+      "path": "7_punteros/puntero2.c",
+      "name": "puntero2.c",
+      "title": "Puntero2",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "Punteros a Funciones",
+      "language": "c",
+      "extension": "c",
+      "description": "Un ejemplo más simple de puntero a función. Un puntero a función se asigna directamente a la dirección de la función `resta` y luego se usa para llamar a la función.",
+      "lines": 35,
+      "sizeBytes": 496,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "operar",
+        "imprime",
+        "suma",
+        "resta",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic puntero2.c -o puntero2",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c",
+        "Punteros a Funciones"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/qsort.c",
+      "path": "7_punteros/qsort.c",
+      "name": "qsort.c",
+      "title": "Qsort",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "Punteros a Funciones",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo muestra cómo usar la función `qsort` de la biblioteca estándar para ordenar un arreglo. Se definen dos funciones de comparación, `compara_menor_mayor` y `compara_mayor_menor`, que se pasan a `qsort` para controlar el orden.",
+      "lines": 33,
+      "sizeBytes": 621,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "compara_menor_mayor",
+        "compara_mayor_menor",
+        "muestra",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic qsort.c -o qsort",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c",
+        "Punteros a Funciones"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/senales.c",
+      "path": "7_punteros/senales.c",
+      "name": "senales.c",
+      "title": "Senales",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "Punteros a Funciones",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo demuestra el manejo de señales en C. La función `signal` se usa para registrar un \"manejador\" (`handler`) para la señal `SIGUSR1`. El programa entra en un lazo infinito y cuando recibe la señal `SIGUSR1`, se ejecuta el manejador.",
+      "lines": 26,
+      "sizeBytes": 430,
+      "includes": [
+        "<signal.h>",
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<unistd.h>"
+      ],
+      "functions": [
+        "main",
+        "handler"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic senales.c -o senales",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c",
+        "Punteros a Funciones"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "7_punteros/swap_generico.c",
+      "path": "7_punteros/swap_generico.c",
+      "name": "swap_generico.c",
+      "title": "Swap generico",
+      "category": "7_punteros",
+      "categoryTitle": "7. Punteros y memoria",
+      "subfolder": "",
+      "section": "Punteros",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo contiene una función `swap` genérica que puede intercambiar los valores de dos variables de cualquier tipo. Usa `memcpy` y `malloc` para realizar el intercambio. El `main` de este archivo parece no estar relacionado y muestra el alcance de las variables. TODO: REVISAR",
+      "lines": 32,
+      "sizeBytes": 472,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>",
+        "<stdio.h>",
+        "<stdio.h>"
+      ],
+      "functions": [
+        "swap",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic swap_generico.c -o swap_generico",
+      "diagrams": [],
+      "tags": [
+        "7_punteros",
+        "c",
+        "Punteros"
+      ],
+      "hasTodo": true
+    },
+    {
+      "id": "8_archivos/archivo",
+      "path": "8_archivos/archivo",
+      "name": "archivo",
+      "title": "Archivo",
+      "category": "8_archivos",
+      "categoryTitle": "8. Manejo de archivos",
+      "subfolder": "",
+      "section": "",
+      "language": "text",
+      "extension": "sin-ext",
+      "description": "Archivo TEXT en 8_archivos.",
+      "lines": 3,
+      "sizeBytes": 87,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "8_archivos",
+        "text"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "8_archivos/archivos.c",
+      "path": "8_archivos/archivos.c",
+      "name": "archivos.c",
+      "title": "Archivos",
+      "category": "8_archivos",
+      "categoryTitle": "8. Manejo de archivos",
+      "subfolder": "",
+      "section": "Archivos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo muestra cómo abrir y leer un archivo carácter por carácter. Además, demuestra el uso de `perror` y `errno` para un manejo robusto de archivos.",
+      "lines": 25,
+      "sizeBytes": 477,
+      "includes": [
+        "<errno.h>",
+        "<stdio.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic archivos.c -o archivos",
+      "diagrams": [],
+      "tags": [
+        "8_archivos",
+        "c",
+        "Archivos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "8_archivos/archivos1.c",
+      "path": "8_archivos/archivos1.c",
+      "name": "archivos1.c",
+      "title": "Archivos1",
+      "category": "8_archivos",
+      "categoryTitle": "8. Manejo de archivos",
+      "subfolder": "",
+      "section": "Archivos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo demuestra cómo abrir un archivo en modo escritura, interactuando con el usuario para recibir datos. Incluye un manejo de errores para `fopen`, mostrando cómo asegurar que el archivo se abra correctamente.",
+      "lines": 19,
+      "sizeBytes": 299,
+      "includes": [
+        "<errno.h>",
+        "<math.h>",
+        "<stdio.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic archivos1.c -o archivos1",
+      "diagrams": [],
+      "tags": [
+        "8_archivos",
+        "c",
+        "Archivos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "8_archivos/archivos2.c",
+      "path": "8_archivos/archivos2.c",
+      "name": "archivos2.c",
+      "title": "Archivos2",
+      "category": "8_archivos",
+      "categoryTitle": "8. Manejo de archivos",
+      "subfolder": "",
+      "section": "Archivos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo ilustra el comportamiento del sistema de archivos al intentar escribir en un archivo de solo lectura. Demuestra cómo `errno` y `strerror` pueden usarse para obtener información detallada sobre el estado de las operaciones.",
+      "lines": 19,
+      "sizeBytes": 328,
+      "includes": [
+        "<errno.h>",
+        "<math.h>",
+        "<stdio.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic archivos2.c -o archivos2",
+      "diagrams": [],
+      "tags": [
+        "8_archivos",
+        "c",
+        "Archivos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "8_archivos/archivos3.c",
+      "path": "8_archivos/archivos3.c",
+      "name": "archivos3.c",
+      "title": "Archivos3",
+      "category": "8_archivos",
+      "categoryTitle": "8. Manejo de archivos",
+      "subfolder": "",
+      "section": "Archivos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo abre un archivo en modo escritura y escribe un mensaje en él. Incluye manejo de errores tanto para la apertura como para la escritura en el archivo.",
+      "lines": 22,
+      "sizeBytes": 453,
+      "includes": [
+        "<errno.h>",
+        "<math.h>",
+        "<stdio.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic archivos3.c -o archivos3",
+      "diagrams": [],
+      "tags": [
+        "8_archivos",
+        "c",
+        "Archivos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "8_archivos/binario.c",
+      "path": "8_archivos/binario.c",
+      "name": "binario.c",
+      "title": "Binario",
+      "category": "8_archivos",
+      "categoryTitle": "8. Manejo de archivos",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Trabajo con archivos binarios",
+      "lines": 105,
+      "sizeBytes": 2388,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "escribir_empleados",
+        "leer_empleados",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic binario.c -o binario",
+      "diagrams": [],
+      "tags": [
+        "8_archivos",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "8_archivos/csv.c",
+      "path": "8_archivos/csv.c",
+      "name": "csv.c",
+      "title": "Csv",
+      "category": "8_archivos",
+      "categoryTitle": "8. Manejo de archivos",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Lectura y escritura de archivos CSV",
+      "lines": 114,
+      "sizeBytes": 2421,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "escribir_csv",
+        "leer_csv",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic csv.c -o csv",
+      "diagrams": [],
+      "tags": [
+        "8_archivos",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "8_archivos/entrada",
+      "path": "8_archivos/entrada",
+      "name": "entrada",
+      "title": "Entrada",
+      "category": "8_archivos",
+      "categoryTitle": "8. Manejo de archivos",
+      "subfolder": "",
+      "section": "",
+      "language": "text",
+      "extension": "sin-ext",
+      "description": "Archivo TEXT en 8_archivos.",
+      "lines": 0,
+      "sizeBytes": 0,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "8_archivos",
+        "text"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "8_archivos/errores.txt",
+      "path": "8_archivos/errores.txt",
+      "name": "errores.txt",
+      "title": "Errores",
+      "category": "8_archivos",
+      "categoryTitle": "8. Manejo de archivos",
+      "subfolder": "",
+      "section": "",
+      "language": "text",
+      "extension": "txt",
+      "description": "Archivo TEXT en 8_archivos.",
+      "lines": 0,
+      "sizeBytes": 0,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "8_archivos",
+        "text"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "8_archivos/lectura",
+      "path": "8_archivos/lectura",
+      "name": "lectura",
+      "title": "Lectura",
+      "category": "8_archivos",
+      "categoryTitle": "8. Manejo de archivos",
+      "subfolder": "",
+      "section": "",
+      "language": "text",
+      "extension": "sin-ext",
+      "description": "Archivo TEXT en 8_archivos.",
+      "lines": 2,
+      "sizeBytes": 22,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "8_archivos",
+        "text"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "8_archivos/salida",
+      "path": "8_archivos/salida",
+      "name": "salida",
+      "title": "Salida",
+      "category": "8_archivos",
+      "categoryTitle": "8. Manejo de archivos",
+      "subfolder": "",
+      "section": "",
+      "language": "text",
+      "extension": "sin-ext",
+      "description": "Archivo TEXT en 8_archivos.",
+      "lines": 4,
+      "sizeBytes": 164,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [],
+      "tags": [
+        "8_archivos",
+        "text"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "9_argumentos/argumentos.c",
+      "path": "9_argumentos/argumentos.c",
+      "name": "argumentos.c",
+      "title": "Argumentos",
+      "category": "9_argumentos",
+      "categoryTitle": "9. Argumentos de línea de comandos",
+      "subfolder": "",
+      "section": "Argumentos",
+      "language": "c",
+      "extension": "c",
+      "description": "Un ejemplo más avanzado de manejo de argumentos. Muestra cómo convertir un argumento de cadena a un número usando `strtol`, e incluye validación de la conversión. También demuestra una función `implacable` que procesa una cadena.",
+      "lines": 51,
+      "sizeBytes": 958,
+      "includes": [
+        "<ctype.h>",
+        "<errno.h>",
+        "<stdio.h>",
+        "<stdlib.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "implacable",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic argumentos.c -o argumentos",
+      "diagrams": [],
+      "tags": [
+        "9_argumentos",
+        "c",
+        "Argumentos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "9_argumentos/argumentos_base.c",
+      "path": "9_argumentos/argumentos_base.c",
+      "name": "argumentos_base.c",
+      "title": "Argumentos base",
+      "category": "9_argumentos",
+      "categoryTitle": "9. Argumentos de línea de comandos",
+      "subfolder": "",
+      "section": "Argumentos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este es un ejemplo básico de cómo acceder a los argumentos de la línea de comandos. Itera sobre `argv` y muestra cada argumento.",
+      "lines": 12,
+      "sizeBytes": 195,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic argumentos_base.c -o argumentos_base",
+      "diagrams": [],
+      "tags": [
+        "9_argumentos",
+        "c",
+        "Argumentos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "9_argumentos/bandera.c",
+      "path": "9_argumentos/bandera.c",
+      "name": "bandera.c",
+      "title": "Bandera",
+      "category": "9_argumentos",
+      "categoryTitle": "9. Argumentos de línea de comandos",
+      "subfolder": "",
+      "section": "Argumentos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo muestra cómo implementar una bandera simple, en este caso `--help`. El programa revisa los argumentos y si encuentra `--help`, muestra un mensaje de ayuda y termina.",
+      "lines": 16,
+      "sizeBytes": 403,
+      "includes": [
+        "<stdio.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic bandera.c -o bandera",
+      "diagrams": [],
+      "tags": [
+        "9_argumentos",
+        "c",
+        "Argumentos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "9_argumentos/environ.c",
+      "path": "9_argumentos/environ.c",
+      "name": "environ.c",
+      "title": "Environ",
+      "category": "9_argumentos",
+      "categoryTitle": "9. Argumentos de línea de comandos",
+      "subfolder": "",
+      "section": "Argumentos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo enseña cómo acceder a las variables de entorno del sistema. Itera sobre el arreglo `envp` y muestra todas las variables de entorno.",
+      "lines": 13,
+      "sizeBytes": 213,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic environ.c -o environ",
+      "diagrams": [],
+      "tags": [
+        "9_argumentos",
+        "c",
+        "Argumentos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "9_argumentos/muestra.c",
+      "path": "9_argumentos/muestra.c",
+      "name": "muestra.c",
+      "title": "Muestra",
+      "category": "9_argumentos",
+      "categoryTitle": "9. Argumentos de línea de comandos",
+      "subfolder": "",
+      "section": "Argumentos",
+      "language": "c",
+      "extension": "c",
+      "description": "Un ejemplo simple que muestra el número total de argumentos pasados al programa y luego los lista.",
+      "lines": 13,
+      "sizeBytes": 223,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic muestra.c -o muestra",
+      "diagrams": [],
+      "tags": [
+        "9_argumentos",
+        "c",
+        "Argumentos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "9_argumentos/numeros.c",
+      "path": "9_argumentos/numeros.c",
+      "name": "numeros.c",
+      "title": "Numeros",
+      "category": "9_argumentos",
+      "categoryTitle": "9. Argumentos de línea de comandos",
+      "subfolder": "",
+      "section": "Arreglos",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo toma dos números como argumentos de línea de comandos, los convierte a enteros usando `atoi`, los suma y muestra el resultado. Incluye manejo de errores para la cantidad de argumentos.",
+      "lines": 20,
+      "sizeBytes": 447,
+      "includes": [
+        "<stdio.h>",
+        "<stdlib.h>"
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic numeros.c -o numeros",
+      "diagrams": [],
+      "tags": [
+        "9_argumentos",
+        "c",
+        "Arreglos"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "9_argumentos/opciones_largas.c",
+      "path": "9_argumentos/opciones_largas.c",
+      "name": "opciones_largas.c",
+      "title": "Opciones largas",
+      "category": "9_argumentos",
+      "categoryTitle": "9. Argumentos de línea de comandos",
+      "subfolder": "",
+      "section": "",
+      "language": "c",
+      "extension": "c",
+      "description": "Procesamiento de opciones largas (estilo --opcion)",
+      "lines": 108,
+      "sizeBytes": 2584,
+      "includes": [
+        "<stdbool.h>",
+        "<stdio.h>",
+        "<string.h>"
+      ],
+      "functions": [
+        "mostrar_ayuda",
+        "procesar_argumentos",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic opciones_largas.c -o opciones_largas",
+      "diagrams": [],
+      "tags": [
+        "9_argumentos",
+        "c"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "benchmark.c",
+      "path": "benchmark.c",
+      "name": "benchmark.c",
+      "title": "Benchmark",
+      "category": "general",
+      "categoryTitle": "General y varios",
+      "subfolder": "",
+      "section": "Benchmark",
+      "language": "c",
+      "extension": "c",
+      "description": "Este es un programa de benchmark simple. Realiza un cálculo intensivo en un lazo anidado para medir el rendimiento. Toma un número de la línea de comandos y lo usa en los cálculos.",
+      "lines": 18,
+      "sizeBytes": 677,
+      "includes": [
+        "\"stdint.h\"",
+        "\"stdio.h\"",
+        "\"stdlib.h\""
+      ],
+      "functions": [
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic benchmark.c -o benchmark",
+      "diagrams": [],
+      "tags": [
+        "general",
+        "c",
+        "Benchmark"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "verificacion.c",
+      "path": "verificacion.c",
+      "name": "verificacion.c",
+      "title": "Verificacion",
+      "category": "general",
+      "categoryTitle": "General y varios",
+      "subfolder": "",
+      "section": "Varios",
+      "language": "c",
+      "extension": "c",
+      "description": "Este ejemplo contiene una función para sumar la diagonal principal de una matriz cuadrada. La función `sumar_diagonal_principal` toma una matriz y su dimensión como entrada y devuelve la suma de los elementos de la diagonal.",
+      "lines": 25,
+      "sizeBytes": 568,
+      "includes": [
+        "<stdio.h>"
+      ],
+      "functions": [
+        "sumar_diagonal_principal",
+        "main"
+      ],
+      "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic verificacion.c -o verificacion",
+      "diagrams": [],
+      "tags": [
+        "general",
+        "c",
+        "Varios"
+      ],
+      "hasTodo": false
+    }
+  ]
+}
