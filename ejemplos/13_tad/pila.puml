@@ -1,0 +1,21 @@
+@startuml
+title Operaciones básicas de una Pila (LIFO)
+actor Usuario
+participant "pila_t" as Pila
+database "Arreglo / Nodos" as Mem
+
+Usuario -> Pila : pila_crear()
+activate Pila
+Pila -> Mem : reservar memoria
+Mem --> Pila : puntero válido
+Pila --> Usuario : pila*
+
+Usuario -> Pila : pila_apilar(p, 42)
+Pila -> Mem : insertar en tope
+Pila --> Usuario : true
+
+Usuario -> Pila : pila_desapilar(p)
+Pila -> Mem : leer y decrementar tope
+Mem --> Pila : 42
+Pila --> Usuario : 42
+@enduml

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T15:25:17.559486+00:00",
-  "totalExamples": 150,
+  "generatedAt": "2026-12-02T15:26:06.221219+00:00",
+  "totalExamples": 154,
   "categories": [
     {
       "id": "1_base",
@@ -65,7 +65,7 @@
     {
       "id": "13_tad",
       "title": "13. Tipos Abstractos de Datos (TAD)",
-      "count": 5
+      "count": 7
     },
     {
       "id": "14_estructuras",
@@ -76,6 +76,11 @@
       "id": "15_recursividad",
       "title": "15. Recursividad",
       "count": 7
+    },
+    {
+      "id": "diagramas",
+      "title": "Diagramas (Dibu y PlantUML)",
+      "count": 2
     },
     {
       "id": "general",
@@ -1060,10 +1065,49 @@
         "main"
       ],
       "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic lista_enlazada.c -o lista_enlazada",
-      "diagrams": [],
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "13_tad/lista_enlazada.dibu",
+          "title": "lista_enlazada.dibu (dibu)"
+        }
+      ],
       "tags": [
         "13_tad",
-        "c"
+        "c",
+        "dibu"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "13_tad/lista_enlazada.dibu",
+      "path": "13_tad/lista_enlazada.dibu",
+      "name": "lista_enlazada.dibu",
+      "title": "Lista enlazada",
+      "category": "13_tad",
+      "categoryTitle": "13. Tipos Abstractos de Datos (TAD)",
+      "subfolder": "",
+      "section": "",
+      "language": "dibu",
+      "extension": "dibu",
+      "description": "Diagrama de lista simplemente enlazada con nodos en heap",
+      "lines": 12,
+      "sizeBytes": 331,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "13_tad/lista_enlazada.dibu",
+          "title": "lista_enlazada"
+        }
+      ],
+      "tags": [
+        "13_tad",
+        "dibu"
       ],
       "hasTodo": false
     },
@@ -1097,10 +1141,49 @@
         "main"
       ],
       "compileCmd": "gcc -Wall -Wextra -std=c11 -pedantic pila.c -o pila",
-      "diagrams": [],
+      "diagrams": [
+        {
+          "engine": "plantuml",
+          "sourceType": "file",
+          "path": "13_tad/pila.puml",
+          "title": "pila.puml (plantuml)"
+        }
+      ],
       "tags": [
         "13_tad",
-        "c"
+        "c",
+        "plantuml"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "13_tad/pila.puml",
+      "path": "13_tad/pila.puml",
+      "name": "pila.puml",
+      "title": "Pila",
+      "category": "13_tad",
+      "categoryTitle": "13. Tipos Abstractos de Datos (TAD)",
+      "subfolder": "",
+      "section": "",
+      "language": "plantuml",
+      "extension": "puml",
+      "description": "Diagrama PlantUML: Operaciones básicas de una Pila (LIFO)",
+      "lines": 21,
+      "sizeBytes": 482,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [
+        {
+          "engine": "plantuml",
+          "sourceType": "file",
+          "path": "13_tad/pila.puml",
+          "title": "pila"
+        }
+      ],
+      "tags": [
+        "13_tad",
+        "plantuml"
       ],
       "hasTodo": false
     },
@@ -4487,6 +4570,68 @@
         "general",
         "c",
         "Benchmark"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "diagramas/compilacion_c.puml",
+      "path": "diagramas/compilacion_c.puml",
+      "name": "compilacion_c.puml",
+      "title": "Compilacion c",
+      "category": "diagramas",
+      "categoryTitle": "Diagramas (Dibu y PlantUML)",
+      "subfolder": "",
+      "section": "",
+      "language": "plantuml",
+      "extension": "puml",
+      "description": "Diagrama PlantUML: Proceso de compilación en C",
+      "lines": 23,
+      "sizeBytes": 509,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [
+        {
+          "engine": "plantuml",
+          "sourceType": "file",
+          "path": "diagramas/compilacion_c.puml",
+          "title": "compilacion_c"
+        }
+      ],
+      "tags": [
+        "diagramas",
+        "plantuml"
+      ],
+      "hasTodo": false
+    },
+    {
+      "id": "diagramas/estructuras_memoria.dibu",
+      "path": "diagramas/estructuras_memoria.dibu",
+      "name": "estructuras_memoria.dibu",
+      "title": "Estructuras memoria",
+      "category": "diagramas",
+      "categoryTitle": "Diagramas (Dibu y PlantUML)",
+      "subfolder": "",
+      "section": "",
+      "language": "dibu",
+      "extension": "dibu",
+      "description": "Ejemplos de diagramas con dibu: arreglo con punteros y pila",
+      "lines": 13,
+      "sizeBytes": 338,
+      "includes": [],
+      "functions": [],
+      "compileCmd": null,
+      "diagrams": [
+        {
+          "engine": "dibu",
+          "sourceType": "file",
+          "path": "diagramas/estructuras_memoria.dibu",
+          "title": "estructuras_memoria"
+        }
+      ],
+      "tags": [
+        "diagramas",
+        "dibu"
       ],
       "hasTodo": false
     },

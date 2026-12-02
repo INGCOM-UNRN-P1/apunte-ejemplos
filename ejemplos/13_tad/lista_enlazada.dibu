@@ -1,0 +1,12 @@
+# Diagrama de lista simplemente enlazada con nodos en heap
+- id: lista-enlazada-ejemplo
+  type: linked_list
+  title: Lista simplemente enlazada (nodo_t)
+  variant: singly
+  values: [10, 20, 30]
+  addresses: ["@N1", "@N2", "@N3"]
+  nodeType: nodo_t
+  pointers: "primero:0, actual:1"
+  zones:
+    stack: "Stack: main"
+    heap: Heap

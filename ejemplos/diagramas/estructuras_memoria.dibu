@@ -1,0 +1,13 @@
+# Ejemplos de diagramas con dibu: arreglo con punteros y pila
+- id: arreglo-punteros
+  type: array
+  title: Arreglo y aritmética de punteros
+  values: [10, 20, 30, 40]
+  pointers: "p:0, q:2"
+  showAddresses: true
+  showOffsets: true
+
+- id: pila-llamadas
+  type: stack
+  title: Pila de ejecución (LIFO)
+  values: [main, suma, factorial]

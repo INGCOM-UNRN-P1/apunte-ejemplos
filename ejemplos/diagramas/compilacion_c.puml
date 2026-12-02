@@ -1,0 +1,23 @@
+@startuml
+title Proceso de compilación en C
+skinparam monochrome false
+
+file "programa.c" as src
+component "Preprocesador\n(cpp)" as cpp
+file "programa.i" as prep
+component "Compilador\n(gcc -S)" as cc
+file "programa.s" as asm
+component "Ensamblador\n(as)" as asmb
+file "programa.o" as obj
+component "Enlazador\n(ld)" as ld
+file "programa (ejecutable)" as bin
+
+src --> cpp : "#include / #define"
+cpp --> prep
+prep --> cc
+cc --> asm
+asm --> asmb
+asmb --> obj
+obj --> ld : "libc / otros .o"
+ld --> bin
+@enduml
