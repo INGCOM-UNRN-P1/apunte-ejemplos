@@ -1,15 +1,18 @@
+/** @description: Implementación del TAD Cola (FIFO) mediante lista enlazada con punteros al frente y al final para encolar y desencolar en O(1). */
 // TAD Cola (Queue) - Implementación con lista enlazada
 
 #include <stdbool.h>
 #include <stdio.h>
 #include <stdlib.h>
 
+// Nodo de la lista enlazada que almacena un entero
 typedef struct Nodo
 {
     int dato;
     struct Nodo *siguiente;
 } Nodo;
 
+// Estructura de control de la cola con acceso O(1) a ambos extremos
 typedef struct
 {
     Nodo *frente;
@@ -57,11 +60,13 @@ bool cola_encolar(Cola *cola, int dato)
 
     if (cola_vacia(cola))
     {
+        // Si estaba vacía, el nuevo nodo es tanto el frente como el final
         cola->frente = nuevo;
         cola->final = nuevo;
     }
     else
     {
+        // Se enlaza al final actual y se actualiza el puntero final
         cola->final->siguiente = nuevo;
         cola->final = nuevo;
     }
@@ -82,6 +87,7 @@ bool cola_desencolar(Cola *cola, int *dato)
     *dato = a_eliminar->dato;
     cola->frente = cola->frente->siguiente;
 
+    // Si era el único elemento, la cola queda vacía y final debe ser NULL
     if (cola->frente == NULL)
     {
         cola->final = NULL;

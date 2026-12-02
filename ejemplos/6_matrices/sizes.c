@@ -1,3 +1,5 @@
+/** @description: Cálculo de dimensiones (filas, columnas y total de elementos) de una matriz estática usando sizeof. */
+
 #include <stdio.h>
 
 int main()

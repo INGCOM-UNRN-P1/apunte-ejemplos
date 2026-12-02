@@ -1,3 +1,4 @@
+/** @description: Simulación de retorno múltiple en C mediante punteros usados como parámetros de salida. */
 // Simulando retorno múltiple con punteros
 
 #include <stdbool.h>

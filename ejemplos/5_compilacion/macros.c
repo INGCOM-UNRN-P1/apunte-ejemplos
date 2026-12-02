@@ -1,19 +1,21 @@
+/** @description: Demostración de macros del preprocesador: constantes, parámetros, multilínea, condicionales, stringificación y concatenación. */
+
 // Macros del preprocesador
 
 #include <stdio.h>
 
-// Macros simples
+// Macros simples (sustitución textual directa)
 #define PI 3.14159
 #define MAX_BUFFER 1024
 #define VERDADERO 1
 #define FALSO 0
 
-// Macros con parámetros
+// Macros con parámetros (los paréntesis evitan problemas de precedencia al expandir)
 #define CUADRADO(x) ((x) * (x))
 #define MAX(a, b) ((a) > (b) ? (a) : (b))
 #define MIN(a, b) ((a) < (b) ? (a) : (b))
 
-// Macro multilínea
+// Macro multilínea envuelta en do { ... } while (0) para comportarse como una sola sentencia segura
 #define SWAP(a, b, tipo)                                                      \
     do                                                                        \
     {                                                                         \
@@ -22,18 +24,18 @@
         (b) = temp;                                                           \
     } while (0)
 
-// Macros condicionales
+// Macros condicionales (solo emite código si se compila con -DDEBUG)
 #ifdef DEBUG
 #define LOG(msg) printf("DEBUG: %s\n", msg)
 #else
 #define LOG(msg)
 #endif
 
-// Stringificación
+// Stringificación: # convierte el argumento en literal de cadena; TOSTRING fuerza expansión previa
 #define STRINGIFY(x) #x
 #define TOSTRING(x) STRINGIFY(x)
 
-// Concatenación
+// Concatenación: ## une dos tokens en un único identificador
 #define CONCAT(a, b) a##b
 
 int main(void)

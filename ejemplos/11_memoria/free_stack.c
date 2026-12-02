@@ -1,3 +1,5 @@
+/** @description: Ejemplo del error grave de invocar free() sobre una dirección perteneciente al stack en lugar del heap. */
+
 #include <stdio.h>
 #include <stdlib.h> // Necesario para 'free'
 

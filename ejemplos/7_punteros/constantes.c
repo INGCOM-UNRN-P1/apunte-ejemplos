@@ -1,3 +1,5 @@
+/** @description: Ejemplo de puntero constante a dato constante (const int *const) que falla intencionalmente al intentar modificar el valor apuntado. */
+
 #include <stdio.h>
 
 int main()

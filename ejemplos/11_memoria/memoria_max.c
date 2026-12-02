@@ -1,3 +1,5 @@
+/** @description: Búsqueda binaria con malloc() y free() para determinar el bloque contiguo máximo asignable en el heap. */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

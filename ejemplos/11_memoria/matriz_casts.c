@@ -1,3 +1,5 @@
+/** @description: Explicación de compatibilidad de punteros con matrices 2D: int ** vs int (*)[N] vs puntero plano int *. */
+
 #include <stdio.h>
 
 #define FILAS 3

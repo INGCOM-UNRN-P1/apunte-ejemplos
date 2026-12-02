@@ -1,3 +1,5 @@
+/** @description: Implementación de las operaciones aritméticas básicas declaradas en matematica.h. */
+
 // Implementación de funciones matemáticas
 
 #include "matematica.h"

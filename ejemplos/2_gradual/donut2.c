@@ -1,3 +1,4 @@
+/** @description: Programa ofuscado en C estilo K&R que renderiza una dona 3D giratoria en ASCII con fondo animado. */
 _, x, y, o, N;
 char b[1840];
 p(n, c)

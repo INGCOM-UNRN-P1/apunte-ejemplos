@@ -1,3 +1,4 @@
+/** @description: Implementación del TAD Secuencia mediante un arreglo dinámico que duplica su capacidad automáticamente con realloc al llenarse. */
 // TAD Secuencia - Implementación Dinámica
 // Usa memoria dinámica con redimensionamiento automático
 
@@ -7,6 +8,7 @@
 
 #define CAPACIDAD_INICIAL 4
 
+// Estructura que encapsula el arreglo dinámico, su longitud actual y capacidad reservada
 typedef struct
 {
     int *elementos;
@@ -45,10 +47,11 @@ void secuencia_destruir(Secuencia *sec)
     }
 }
 
-// Redimensiona la capacidad interna
+// Redimensiona la capacidad interna duplicándola (garantiza O(1) amortizado al agregar)
 static bool secuencia_redimensionar(Secuencia *sec)
 {
     int nueva_capacidad = sec->capacidad * 2;
+    // Se usa puntero auxiliar para no perder la referencia original si realloc falla
     int *nuevos_elementos =
         realloc(sec->elementos, nueva_capacidad * sizeof(int));
 
@@ -65,6 +68,7 @@ static bool secuencia_redimensionar(Secuencia *sec)
 // Agrega un elemento al final
 bool secuencia_agregar(Secuencia *sec, int valor)
 {
+    // Si se alcanzó la capacidad máxima, se duplica el tamaño antes de insertar
     if (sec->longitud >= sec->capacidad)
     {
         if (!secuencia_redimensionar(sec))

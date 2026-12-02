@@ -1,3 +1,4 @@
+/** @description: Ejemplos de lazos en C (for, while, do-while), control de flujo con break/continue y lazos anidados. */
 // Lazos (lazos) en C
 
 #include <stdio.h>

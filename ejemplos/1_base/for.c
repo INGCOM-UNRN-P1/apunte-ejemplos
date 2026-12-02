@@ -1,3 +1,4 @@
+/** @description: Variantes del lazo for en C: básico, múltiples variables de control, sin cuerpo y lazo infinito con break. */
 #include <stdio.h>
 
 int main()

@@ -1,3 +1,4 @@
+/** @description: Implementación del TAD Lista Enlazada Simple con inserción al inicio y al final, eliminación al inicio, impresión y liberación de memoria. */
 // TAD Lista Enlazada Simple
 // Estructura de datos dinámica básica
 
@@ -32,7 +33,7 @@ Lista *lista_crear(void)
     return lista;
 }
 
-// Agrega un elemento al inicio
+// Agrega un elemento al inicio (operación O(1))
 bool lista_agregar_inicio(Lista *lista, int dato)
 {
     Nodo *nuevo = malloc(sizeof(Nodo));
@@ -42,13 +43,13 @@ bool lista_agregar_inicio(Lista *lista, int dato)
     }
 
     nuevo->dato = dato;
-    nuevo->siguiente = lista->cabeza;
+    nuevo->siguiente = lista->cabeza; // El nuevo nodo apunta a la antigua cabeza
     lista->cabeza = nuevo;
     lista->longitud++;
     return true;
 }
 
-// Agrega un elemento al final
+// Agrega un elemento al final (operación O(n) al recorrer hasta el último nodo)
 bool lista_agregar_final(Lista *lista, int dato)
 {
     Nodo *nuevo = malloc(sizeof(Nodo));
@@ -66,6 +67,7 @@ bool lista_agregar_final(Lista *lista, int dato)
     }
     else
     {
+        // Avanza hasta encontrar el último nodo (siguiente == NULL)
         Nodo *actual = lista->cabeza;
         while (actual->siguiente != NULL)
         {

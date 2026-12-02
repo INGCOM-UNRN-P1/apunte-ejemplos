@@ -1,6 +1,8 @@
+/** @description: Demuestra recursividad mediante el cálculo del factorial y una función suma que traza el apilamiento y desapilamiento de llamadas. */
 #include <stdio.h>
 #include <stdlib.h>
 
+// Calcula n! recursivamente; caso base n == 1
 unsigned long long factorial(int n)
 {
     if (n == 1)
@@ -13,13 +15,16 @@ unsigned long long factorial(int n)
     }
 }
 
+// Suma los enteros de 1 a n imprimiendo la ida {n}, el caso base <1> y la vuelta [resultado]
 int suma(int n)
 {
+    // Caso base: suma(1) = 1
     if (n == 1)
     {
         printf("<1>");
         return 1;
     }
+    // Caso recursivo: n + suma(n - 1)
     else
     {
         printf("{%d}", n);

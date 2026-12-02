@@ -1,6 +1,9 @@
+/** @description: Programa principal de ejemplo de compilación modular que utiliza los módulos matematica y utilidades. */
+
 // Ejemplo de compilación modular
 // Este es el archivo principal
 
+// Cabeceras de los módulos locales
 #include "matematica.h"
 #include "utilidades.h"
 #include <stdio.h>

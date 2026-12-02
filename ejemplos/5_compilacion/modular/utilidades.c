@@ -1,3 +1,5 @@
+/** @description: Implementación de funciones utilitarias de saludo y recorrido de arreglos declaradas en utilidades.h. */
+
 // Implementación de utilidades
 
 #include "utilidades.h"

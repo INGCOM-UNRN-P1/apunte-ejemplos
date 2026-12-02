@@ -1,5 +1,8 @@
+/** @description: Archivo de cabecera del módulo matematica con guardas de inclusión y prototipos aritméticos. */
+
 // Archivo de cabecera para funciones matemáticas
 
+// Guardas de inclusión para evitar múltiples declaraciones
 #ifndef MATEMATICA_H
 #define MATEMATICA_H
 

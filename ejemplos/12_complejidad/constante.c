@@ -1,3 +1,4 @@
+/** @description: Ejemplifica operaciones de complejidad temporal constante O(1) mediante acceso indexado, asignación directa y suma aritmética. */
 // Operaciones de tiempo constante - O(1)
 // Demuestra complejidad constante
 

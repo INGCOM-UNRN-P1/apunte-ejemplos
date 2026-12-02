@@ -1,5 +1,8 @@
+/** @description: Pasaje de matrices usando VLA en parámetros (C99+) y recorrido lineal mediante cast a puntero simple (int *). */
+
 #include <stdio.h>
 
+// Parámetro con tamaño de columna variable (VLA): 'columnas' debe declararse antes que 'matriz'
 void imprimir_matriz(int filas, int columnas, int matriz[][columnas])
 {
     for (int i = 0; i < filas; i++)
@@ -12,8 +15,10 @@ void imprimir_matriz(int filas, int columnas, int matriz[][columnas])
     }
 }
 
+// Aprovecha que una matriz 2D en C ocupa un bloque contiguo de memoria (row-major order)
 void imprimir_matriz_2(int filas, int columnas, int matriz[][columnas])
 {
+    // Reinterpreta la matriz 2D como un arreglo unidimensional de filas * columnas enteros
     int *magia = (int *)matriz;
     for (int i = 0; i < filas * columnas; i++)
     {

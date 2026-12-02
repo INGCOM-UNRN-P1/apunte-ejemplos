@@ -1,3 +1,5 @@
+/** @description: Inspección y ordenamiento de direcciones de memoria según su segmento (Text, R/O Data, Data, BSS, Heap y Stack). */
+
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -7,6 +9,7 @@ typedef struct
     const char *descripcion;
 } informacion_t;
 
+// Función comparadora para qsort que ordena direcciones de memoria de menor a mayor
 int compara_direcciones(const void *izq, const void *der)
 {
     const informacion_t *izquierda = (const informacion_t *)izq;
@@ -28,21 +31,23 @@ int compara_direcciones(const void *izq, const void *der)
     }
 }
 
+// Retorna la dirección de una variable estática local (alojada en el segmento Data)
 void *obtener_direccion_estatica(void)
 {
     static int func_static = 100;
     return (void *)&func_static;
 }
 
-int global = 20;
-int global_no_inic;
-const char *literal = "Cadena de solo lectura";
+// Variables globales y literal para observar sus segmentos
+int global = 20;                    // Segmento Data (inicializada)
+int global_no_inic;                 // Segmento BSS (no inicializada)
+const char *literal = "Cadena de solo lectura"; // Segmento R/O Data
 
 int main(void)
 {
-    int local = 30;
-    static int estatica = 25;
-    int *dinamica = (int *)malloc(sizeof(int));
+    int local = 30;                                  // Segmento Stack
+    static int estatica = 25;                        // Segmento Data
+    int *dinamica = (int *)malloc(sizeof(int));      // Segmento Heap
 
     informacion_t direcciones[8];
     int count = 0;

@@ -1,3 +1,5 @@
+/** @description: Demostración de acceso a elementos de una matriz bidimensional usando aritmética de punteros. */
+
 #include <stdio.h>
 
 #define FILAS 3

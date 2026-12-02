@@ -1,3 +1,4 @@
+/** @description: Ordenamiento burbuja de caracteres en una cadena mutable vs. intento inválido de modificar un literal de cadena (solo lectura). */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -38,6 +39,7 @@ int main()
     printf("Cadena ordenada: \"%s\"\n", mi_cadena);
 
     // ademas, ¿en donde modificamos la cadena?
+    // PELIGRO: un literal de cadena reside en memoria de solo lectura; intentar ordenarlo in-place produce comportamiento indefinido (segfault)
     ordena_caracteres("ejemplo de cadena desordenada");
 
     return 0;

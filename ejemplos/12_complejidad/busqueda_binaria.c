@@ -1,3 +1,4 @@
+/** @description: Implementación iterativa de búsqueda binaria en un arreglo ordenado y medición de su tiempo de ejecución para demostrar complejidad O(log n). */
 // Búsqueda binaria - O(log n)
 // Demuestra una complejidad temporal logarítmica
 
@@ -10,8 +11,10 @@ int busqueda_binaria(int arreglo[], int n, int objetivo)
     int izq = 0;
     int der = n - 1;
 
+    // En cada iteración se descarta la mitad del espacio de búsqueda
     while (izq <= der)
     {
+        // Se calcula el punto medio evitando posible desbordamiento de enteros
         int medio = izq + (der - izq) / 2;
 
         if (arreglo[medio] == objetivo)
@@ -19,6 +22,7 @@ int busqueda_binaria(int arreglo[], int n, int objetivo)
             return medio;
         }
 
+        // Si el objetivo es mayor, se busca en la mitad derecha; si no, en la izquierda
         if (arreglo[medio] < objetivo)
         {
             izq = medio + 1;

@@ -1,3 +1,4 @@
+/** @description: Recopila direcciones de memoria de los distintos segmentos del programa (Text, R/O Data, Data, BSS, Heap y Stack) y las ordena con qsort para visualizar el mapa de memoria. */
 #include <stdio.h>
 #include <stdlib.h>
 

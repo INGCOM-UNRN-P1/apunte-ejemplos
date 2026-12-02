@@ -1,3 +1,5 @@
+/** @description: Implementación de operaciones básicas sobre matrices cuadradas: suma, producto por escalar, transpuesta y traza. */
+
 // Operaciones con matrices
 
 #include <stdio.h>

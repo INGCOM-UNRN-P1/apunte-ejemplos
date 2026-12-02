@@ -1,3 +1,5 @@
+/** @description: Demostración de puntero colgante (dangling pointer) tras llamar a free() y cómo prevenirlo asignando NULL. */
+
 #include <stdio.h>
 #include <stdlib.h>
 

@@ -1,3 +1,4 @@
+/** @description: Parseo manual de opciones largas de línea de comandos (--help, --verbose, --input, --output) sobre argc/argv. */
 // Procesamiento de opciones largas (estilo --opcion)
 
 #include <stdbool.h>

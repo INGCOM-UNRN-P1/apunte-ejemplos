@@ -1,7 +1,10 @@
+/** @description: Experimentos de desbordamiento de puntero en el stack y ejemplos con VLA, malloc, memcpy y memset. */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
+// Rellena el arreglo con enteros secuenciales a partir de 10
 void rellena(int largo, int arreglo[])
 {
     int i = 0;
@@ -12,6 +15,7 @@ void rellena(int largo, int arreglo[])
     }
 }
 
+// Imprime los elementos de un arreglo de enteros
 void imprime(int largo, int arreglo[])
 {
     int i = 0;
@@ -23,6 +27,7 @@ void imprime(int largo, int arreglo[])
     printf("\n");
 }
 
+// Recursión infinita usando un VLA en el stack en cada llamada
 void alvin(int cantidad, int i)
 {
     char cadena[cantidad];
@@ -35,6 +40,7 @@ int main()
 {
     int j = 1;
     int *ptr = &j;
+    // Bucle que decrementa ptr sin límite escribiendo fuera del marco de stack hasta provocar fallo de segmentación
     while (1)
     {
         *ptr = 0;
@@ -49,6 +55,7 @@ int main()
     memoria = (int *)malloc(largo_patron * sizeof(int));
     if (memoria != NULL)
     {
+        // Copia el patrón al bloque dinámico y luego sobrescribe sus bytes con memset
         memoria = memcpy(memoria, patron, sizeof(patron));
         imprime(largo_patron, memoria);
         memoria = memset(memoria, 999, sizeof(patron));

@@ -1,3 +1,4 @@
+/** @description: Resolución recursiva del problema de las Torres de Hanoi mostrando cada movimiento y verificando la cantidad total 2^n - 1 (complejidad O(2^n)). */
 // Torres de Hanoi - Ejemplo clásico de recursión
 
 #include <stdio.h>
@@ -5,8 +6,10 @@
 // Contador de movimientos
 static int movimientos = 0;
 
+// Mueve n discos desde origen hasta destino usando auxiliar
 void hanoi(int n, char origen, char destino, char auxiliar)
 {
+    // Caso base: un único disco se mueve directamente de origen a destino
     if (n == 1)
     {
         movimientos++;

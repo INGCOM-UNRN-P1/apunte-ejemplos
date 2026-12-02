@@ -1,8 +1,11 @@
+/** @description: Suma de dos enteros recibidos como argumentos de línea de comandos usando argc, argv y atoi. */
+
 #include <stdio.h>
 #include <stdlib.h> // Para atoi() y EXIT_FAILURE
 
 int main(int argc, char *argv[])
 {
+    // Exige exactamente el nombre del programa y 2 operandos (argc == 3)
     if (argc != 3)
     {
         fprintf(stderr, "Uso: %s <número1> <número2>\n", argv[0]);

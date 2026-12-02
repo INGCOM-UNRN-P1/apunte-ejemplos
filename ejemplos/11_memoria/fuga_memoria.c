@@ -1,3 +1,4 @@
+/** @description: Comparación entre fugas de memoria (memory leaks) y liberación correcta en bloques simples y estructuras anidadas. */
 // Ejemplo de fuga de memoria (memory leak)
 
 #include <stdio.h>

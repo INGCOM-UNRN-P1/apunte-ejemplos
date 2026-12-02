@@ -1,3 +1,5 @@
+/** @description: Demostración de punteros a punteros (doble indirección) para reservar memoria, intercambiar punteros y manejar arreglos de cadenas. */
+
 // Punteros a punteros (doble indirección)
 
 #include <stdio.h>

@@ -1,3 +1,4 @@
+/** @description: Demostración de estructuras condicionales en C (if/else if/else, operador ternario y switch con fall-through). */
 // Estructuras de control condicionales
 
 #include <stdio.h>

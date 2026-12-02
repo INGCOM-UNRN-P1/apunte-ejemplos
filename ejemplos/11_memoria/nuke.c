@@ -1,9 +1,12 @@
+/** @description: Bucle infinito de reservas con malloc() sin free() para agotar la memoria del sistema (fuga masiva). */
+
 #include <stdio.h>
 #include <stdlib.h>
 
 int main()
 {
     unsigned long long int contador = 1;
+    // Bucle infinito que reserva bloques exponenciales en el heap sin liberarlos nunca
     while (1)
     {
         contador = contador * 2;

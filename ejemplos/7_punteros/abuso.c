@@ -1,3 +1,5 @@
+/** @description: Demostración de comportamiento indefinido al leer y modificar variables vecinas en el stack mediante aritmética de punteros. */
+
 #include <stdio.h>
 
 int main()

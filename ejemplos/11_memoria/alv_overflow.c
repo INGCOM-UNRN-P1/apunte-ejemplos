@@ -1,8 +1,12 @@
+/** @description: Provoca un desbordamiento de pila (stack overflow) mediante recursión infinita con arreglos de tamaño variable (VLA). */
+
 #include <stdio.h>
 #include <stdlib.h>
 
+// Cada llamada recursiva reserva un VLA creciente en el stack hasta agotarlo
 void consumi_stack(long long counter)
 {
+    // VLA (Variable Length Array) asignado en el stack; su tamaño crece con cada nivel de recursión
     char stack_eater[counter * 1024];
     stack_eater[0] =
         'a'; // por si el compilador quiere optimizar la creación del arreglo.

@@ -1,3 +1,5 @@
+# Makefile para compilar el programa principal (ejercicio.c + main.c -> programa) y el ejecutable de pruebas (ejercicio.c + prueba.c -> test).
+
 # Variables generales
 CC = gcc
 CFLAGS = -Wall -Wextra -g

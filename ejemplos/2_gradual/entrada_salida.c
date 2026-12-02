@@ -1,3 +1,4 @@
+/** @description: Ejemplo de entrada y salida estándar en C combinando fgets para cadenas y scanf para números, con limpieza del buffer stdin. */
 // Entrada y salida básica en C
 
 #include <stdio.h>

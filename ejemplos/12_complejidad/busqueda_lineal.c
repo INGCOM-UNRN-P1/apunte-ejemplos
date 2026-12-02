@@ -1,12 +1,14 @@
+/** @description: Implementación de búsqueda lineal secuencial y medición de su tiempo de ejecución para demostrar complejidad temporal O(n). */
 // Búsqueda lineal - O(n)
 // Demuestra una complejidad temporal lineal
 
 #include <stdio.h>
 #include <time.h>
 
-// Búsqueda lineal simple
+// Búsqueda lineal simple: recorre el arreglo elemento por elemento hasta hallar el objetivo
 int busqueda_lineal(int arreglo[], int n, int objetivo)
 {
+    // En el peor caso realiza n comparaciones (elemento al final o ausente)
     for (int i = 0; i < n; i++)
     {
         if (arreglo[i] == objetivo)

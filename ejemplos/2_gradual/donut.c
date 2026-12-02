@@ -1,3 +1,4 @@
+/** @description: Implementación ofuscada clásica (donut.c) en C estilo K&R que dibuja una dona 3D giratoria en consola usando z-buffer y secuencias ANSI. */
 k;
 double sin(), cos();
 main()

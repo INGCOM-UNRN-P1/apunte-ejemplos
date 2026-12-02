@@ -1,9 +1,12 @@
+/** @description: Detección de una bandera de línea de comandos (--help) mediante argc, argv y strcmp. */
+
 #include <stdio.h>
 #include <string.h> // Para strcmp()
 
 int main(int argc, char *argv[])
 {
     // Si se pasa el argumento "--help", muestra un mensaje de ayuda
+    // strcmp devuelve 0 cuando ambas cadenas son idénticas
     if (argc == 2 && strcmp(argv[1], "--help") == 0)
     {
         printf("Este programa es un ejemplo.\n");

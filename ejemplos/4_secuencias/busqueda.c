@@ -1,3 +1,4 @@
+/** @description: Algoritmos básicos sobre arreglos: búsqueda lineal, verificación de orden, conteo de ocurrencias e índice del máximo. */
 // Búsqueda en arreglos
 
 #include <stdbool.h>

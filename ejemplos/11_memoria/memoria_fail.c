@@ -1,3 +1,5 @@
+/** @description: Prueba de asignación de memoria grande con malloc, inicialización con memset y demostración de doble free(). */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -12,6 +14,7 @@ int main()
     void *mem = malloc(size_bytes);
     //    void *mem = malloc(0);
 
+    // Si el sistema no tiene memoria disponible (o hay límite ulimit), malloc retorna NULL
     if (mem == NULL)
     {
         perror("malloc falló");
@@ -24,6 +27,7 @@ int main()
     memset(mem, 0,
            size_bytes); // Usamos la memoria para asegurar que se materialice
     free(mem);
+    // ERROR: Llamar a free() dos veces sobre el mismo puntero (double free) provoca comportamiento indefinido/aborto
     free(mem);
     return 0;
 }

@@ -1,6 +1,10 @@
+/** @description: Ejemplo de definición de constantes simbólicas y compilación condicional con macros del preprocesador. */
+
 #include <stdio.h>
+// Define una constante simbólica mediante macro del preprocesador
 #define MAXIMUS 10
 
+// Compilación condicional: solo define MAX si no fue definida previamente (ej. por -DMAX=...)
 #ifndef MAX
 #define MAX 20
 #endif

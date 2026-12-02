@@ -1,3 +1,4 @@
+/** @description: Ejemplo de uso de enum para representar los días de la semana y operar sobre ellos con funciones auxiliares. */
 // Uso práctico de enumeraciones: días de la semana
 
 #include <stdbool.h>

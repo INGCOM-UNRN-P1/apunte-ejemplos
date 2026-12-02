@@ -1,3 +1,4 @@
+/** @description: Serialización y deserialización de arreglos de structs en archivos binarios usando fwrite, fread, fseek y ftell. */
 // Trabajo con archivos binarios
 
 #include <stdio.h>

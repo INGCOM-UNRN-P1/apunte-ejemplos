@@ -1,3 +1,4 @@
+/** @description: Calculadora de expresiones en Notación Polaca Inversa (RPN) implementada sobre una pila estática de números reales. */
 // Calculadora RPN usando una pila
 
 #include <ctype.h>
@@ -7,27 +8,32 @@
 
 #define MAX_PILA 100
 
+// Pila estática: tope == -1 indica que está vacía
 typedef struct
 {
     double elementos[MAX_PILA];
     int tope;
 } Pila;
 
+// Inicializa la pila en estado vacío
 void pila_inicializar(Pila *p)
 {
     p->tope = -1;
 }
 
+// Verifica si no hay elementos apilados
 int pila_vacia(const Pila *p)
 {
     return p->tope == -1;
 }
 
+// Verifica si se alcanzó la capacidad máxima de la pila
 int pila_llena(const Pila *p)
 {
     return p->tope >= MAX_PILA - 1;
 }
 
+// Inserta un valor en el tope (push); retorna 0 si hay desbordamiento
 int pila_push(Pila *p, double valor)
 {
     if (pila_llena(p))
@@ -38,6 +44,7 @@ int pila_push(Pila *p, double valor)
     return 1;
 }
 
+// Extrae el valor del tope (pop); retorna 0 si la pila está vacía
 int pila_pop(Pila *p, double *valor)
 {
     if (pila_vacia(p))

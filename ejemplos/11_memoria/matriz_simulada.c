@@ -1,3 +1,5 @@
+/** @description: Simulación de una matriz 2D dinámica en un único bloque contiguo de memoria mediante un puntero simple int *. */
+
 #include <stdio.h>
 #include <stdlib.h>
 

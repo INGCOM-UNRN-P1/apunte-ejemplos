@@ -1,5 +1,8 @@
+/** @description: Archivo de cabecera del módulo utilidades con guardas de inclusión y prototipos auxiliares. */
+
 // Archivo de cabecera para utilidades
 
+// Guardas de inclusión para evitar múltiples declaraciones
 #ifndef UTILIDADES_H
 #define UTILIDADES_H
 

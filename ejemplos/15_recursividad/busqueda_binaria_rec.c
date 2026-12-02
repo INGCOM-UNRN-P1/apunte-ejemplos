@@ -1,7 +1,9 @@
+/** @description: Implementación recursiva de algoritmos divide y vencerás: búsqueda binaria O(log n) y ordenamiento MergeSort O(n log n). */
 // Búsqueda binaria recursiva
 
 #include <stdio.h>
 
+/** @description: Implementación recursiva de algoritmos divide y vencerás: búsqueda binaria O(log n) y ordenamiento MergeSort O(n log n). */
 // Búsqueda binaria recursiva
 int busqueda_binaria_rec(int arr[], int izq, int der, int objetivo)
 {
@@ -35,12 +37,14 @@ int buscar(int arr[], int n, int objetivo)
     return busqueda_binaria_rec(arr, 0, n - 1, objetivo);
 }
 
-// MergeSort recursivo
+// MergeSort recursivo - O(n log n)
+// Combina dos subarreglos ordenados arr[izq..medio] y arr[medio+1..der]
 void merge(int arr[], int izq, int medio, int der)
 {
     int n1 = medio - izq + 1;
     int n2 = der - medio;
 
+    // Arreglos temporales para copiar ambas mitades
     int L[n1], R[n2];
 
     for (int i = 0; i < n1; i++)
@@ -50,6 +54,7 @@ void merge(int arr[], int izq, int medio, int der)
 
     int i = 0, j = 0, k = izq;
 
+    // Intercala en orden el menor elemento de cada mitad
     while (i < n1 && j < n2)
     {
         if (L[i] <= R[j])
@@ -62,18 +67,21 @@ void merge(int arr[], int izq, int medio, int der)
         }
     }
 
+    // Copia los elementos remanentes de L o R si quedaron
     while (i < n1)
         arr[k++] = L[i++];
     while (j < n2)
         arr[k++] = R[j++];
 }
 
+// Divide el arreglo recursivamente hasta subarreglos de 1 elemento (caso base izq >= der)
 void merge_sort(int arr[], int izq, int der)
 {
     if (izq < der)
     {
         int medio = izq + (der - izq) / 2;
 
+        // Ordena mitad izquierda y mitad derecha, luego las fusiona
         merge_sort(arr, izq, medio);
         merge_sort(arr, medio + 1, der);
         merge(arr, izq, medio, der);

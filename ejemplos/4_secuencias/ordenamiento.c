@@ -1,3 +1,4 @@
+/** @description: Implementación de los algoritmos de ordenamiento por selección y por inserción sobre arreglos de enteros. */
 // Algoritmos de ordenamiento simples
 
 #include <stdio.h>

@@ -1,7 +1,10 @@
+/** @description: Efecto de la reutilización de marcos del stack sobre variables locales no inicializadas entre llamadas a funciones. */
+
 #include <stdio.h>
 
 long func_2(int a, long b);
 
+// m y n no están inicializadas: toman valores basura que quedaron en el stack
 int func_1(int a, int b, long c)
 {
     int m;
@@ -13,6 +16,7 @@ int func_1(int a, int b, long c)
     return a + b + c;
 }
 
+// x e y también usan memoria sin inicializar dentro de su propio marco de stack
 long func_2(int a, long b)
 {
     int x;
@@ -29,6 +33,7 @@ int main()
     int uno = 2;
     int dos = 10;
     int tres = 100;
+    // 'cuatro' tampoco se inicializa; su valor es indeterminado
     long cuatro;
 
     int calculo_uno;

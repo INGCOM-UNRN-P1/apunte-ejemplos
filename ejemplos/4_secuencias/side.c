@@ -1,3 +1,4 @@
+/** @description: Ejemplo de efecto secundario no deseado: maximo() modifica arreglo[0] in-place alterando el arreglo original en main. */
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -7,6 +8,7 @@ int maximo(int arreglo[], size_t largo)
     {
         if (arreglo[i] > arreglo[0])
         {
+            // Efecto secundario: sobrescribe arreglo[0] en vez de usar una variable local
             arreglo[0] = arreglo[i];
         }
     }

@@ -1,3 +1,4 @@
+/** @description: Demostración de paso de parámetros por valor, múltiples argumentos, valores de retorno y recursión simple. */
 // Paso de parámetros por valor
 
 #include <stdio.h>

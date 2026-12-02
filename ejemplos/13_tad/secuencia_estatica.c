@@ -1,3 +1,4 @@
+/** @description: Implementación del TAD Secuencia con capacidad fija mediante un arreglo estático y control de límites. */
 // TAD Secuencia - Implementación Estática
 // Usa un arreglo de tamaño fijo
 
@@ -6,6 +7,7 @@
 
 #define MAX_CAPACIDAD 100
 
+// Estructura con almacenamiento contiguo de tamaño fijo en memoria
 typedef struct
 {
     int elementos[MAX_CAPACIDAD];

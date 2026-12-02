@@ -1,3 +1,4 @@
+/** @description: Archivo de cabecera con la declaración del prototipo de suma_lenta y su documentación. */
 
 /*
  * Trabajo Practico 1 - Ejercicio

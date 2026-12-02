@@ -1,9 +1,11 @@
+/** @description: Ejemplo que ilustra código inalcanzable: toda instrucción posterior a un return dentro de una función no se ejecuta. */
 
 #include <stdio.h>
 
 int suma(int op1, int op2)
 {
     return op1 + op2;
+    // Código inalcanzable: la función termina en el return anterior y este printf nunca se ejecuta
     printf("Hola mundo!!\n");
 }
 

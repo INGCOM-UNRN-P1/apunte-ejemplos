@@ -1,3 +1,5 @@
+/** @description: Creación y liberación ordenada de una matriz irregular (jagged array) dinámica usando un arreglo de punteros int **. */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h> // Para generar números aleatorios

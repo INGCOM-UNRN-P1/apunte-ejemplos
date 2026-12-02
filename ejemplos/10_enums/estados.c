@@ -1,3 +1,4 @@
+/** @description: Implementación de una máquina de estados finitos para un dispositivo utilizando enum y struct. */
 // Enumeraciones para máquinas de estado
 
 #include <stdbool.h>

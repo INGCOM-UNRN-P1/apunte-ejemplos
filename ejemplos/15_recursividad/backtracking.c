@@ -1,3 +1,4 @@
+/** @description: Ejemplos de recursividad con backtracking: generación de combinaciones, permutaciones y resolución del problema de las N reinas. */
 // Backtracking: Generación de combinaciones
 
 #include <stdbool.h>
@@ -37,6 +38,7 @@ void combinaciones(int arr[], int n, int k, int inicio, int actual[], int pos)
 // Genera todas las permutaciones de un arreglo
 void permutar(int arr[], int n, int inicio)
 {
+    // Caso base: cuando solo queda el último elemento fijo, se imprime la permutación
     if (inicio == n - 1)
     {
         imprimir_arreglo(arr, n);
@@ -61,6 +63,7 @@ void permutar(int arr[], int n, int inicio)
 }
 
 // Resuelve el problema de las N reinas
+// Verifica si es seguro colocar una reina en (fila, col) respecto de las filas previas
 bool es_seguro(int tablero[], int fila, int col)
 {
     for (int i = 0; i < fila; i++)
@@ -77,6 +80,7 @@ bool es_seguro(int tablero[], int fila, int col)
 
 void n_reinas(int tablero[], int n, int fila, int *soluciones)
 {
+    // Caso base: se ubicaron reinas válidas en todas las filas (0 .. n-1)
     if (fila == n)
     {
         (*soluciones)++;
@@ -85,6 +89,7 @@ void n_reinas(int tablero[], int n, int fila, int *soluciones)
         return;
     }
 
+    // Caso recursivo: prueba cada columna de la fila actual y avanza si es segura
     for (int col = 0; col < n; col++)
     {
         if (es_seguro(tablero, fila, col))

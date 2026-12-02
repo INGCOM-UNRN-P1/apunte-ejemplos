@@ -1,15 +1,18 @@
+/** @description: Implementación del TAD Pila (LIFO) mediante lista enlazada con operaciones apilar, desapilar y consultar tope en O(1). */
 // TAD Pila (Stack) - Implementación con lista enlazada
 
 #include <stdbool.h>
 #include <stdio.h>
 #include <stdlib.h>
 
+// Nodo de la pila enlazada
 typedef struct Nodo
 {
     int dato;
     struct Nodo *siguiente;
 } Nodo;
 
+// Estructura de la pila: mantiene el puntero al tope y la cantidad de elementos
 typedef struct
 {
     Nodo *tope;
@@ -41,7 +44,7 @@ int pila_tamano(const Pila *pila)
     return pila->tamano;
 }
 
-// Apila un elemento (push)
+// Apila un elemento (push) en O(1)
 bool pila_apilar(Pila *pila, int dato)
 {
     Nodo *nuevo = malloc(sizeof(Nodo));
@@ -51,13 +54,13 @@ bool pila_apilar(Pila *pila, int dato)
     }
 
     nuevo->dato = dato;
-    nuevo->siguiente = pila->tope;
+    nuevo->siguiente = pila->tope; // El nuevo nodo pasa a estar encima del tope anterior
     pila->tope = nuevo;
     pila->tamano++;
     return true;
 }
 
-// Desapila un elemento (pop)
+// Desapila un elemento (pop) en O(1)
 bool pila_desapilar(Pila *pila, int *dato)
 {
     if (pila_vacia(pila))

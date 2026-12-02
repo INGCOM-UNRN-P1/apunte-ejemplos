@@ -1,3 +1,5 @@
+/** @description: Simulación de fragmentación del heap mediante asignaciones alternadas y liberación parcial antes de pedir un bloque grande. */
+
 #include <stdio.h>
 #include <stdlib.h>
 

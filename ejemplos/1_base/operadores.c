@@ -1,3 +1,4 @@
+/** @description: Demostración de operadores aritméticos, relacionales, lógicos (stdbool.h) y de pre/post incremento y decremento. */
 // Operadores aritméticos, lógicos y relacionales
 
 #include <stdbool.h>

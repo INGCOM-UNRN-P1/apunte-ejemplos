@@ -1,3 +1,5 @@
+/** @description: Uso de enumeraciones con potencias de dos como máscara de bits (bitmask) para gestionar permisos con operadores &, | y ~. */
+
 #include <stdio.h>
 
 // Definición de la Bitmask usando un enum

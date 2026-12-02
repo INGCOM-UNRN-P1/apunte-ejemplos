@@ -1,3 +1,5 @@
+/** @description: Salida generada por el preprocesador de C (gcc -E) sobre hola.c, con marcadores de línea (# <n> "<archivo>"). */
+// Nota: este archivo refleja código ya preprocesado y no código fuente C estándar sin procesar.
 # 0 "hola.c"
 # 0 "<built-in>"
 # 0 "<command-line>"

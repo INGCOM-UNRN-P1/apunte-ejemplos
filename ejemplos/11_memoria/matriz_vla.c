@@ -1,3 +1,5 @@
+/** @description: Asignación dinámica de una matriz 2D contigua usando puntero a VLA (int (*)[columnas]) y liberación con un solo free(). */
+
 #include <stdio.h>
 #include <stdlib.h>
 

@@ -1,3 +1,4 @@
+/** @description: Declaración, inicialización, formato de impresión (printf) y tamaño en bytes (sizeof) de tipos primitivos en C. */
 // Tipos de datos básicos y variables en C
 
 #include <stdio.h>

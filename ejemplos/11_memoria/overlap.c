@@ -1,3 +1,5 @@
+/** @description: Demostración de desbordamiento en el heap (heap overflow) con strcpy sobrescribiendo un bloque contiguo. */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

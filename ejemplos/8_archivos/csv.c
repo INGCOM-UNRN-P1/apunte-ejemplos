@@ -1,3 +1,4 @@
+/** @description: Escritura y lectura de registros de personas en formato CSV usando fprintf, fgets y strtok. */
 // Lectura y escritura de archivos CSV
 
 #include <stdio.h>
